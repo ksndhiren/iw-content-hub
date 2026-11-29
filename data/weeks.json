@@ -15666,6 +15666,58 @@
           }
         }
       ]
+    },
+    {
+      "id": "week27",
+      "label": "Week 27",
+      "weekCommencing": "2026-11-30",
+      "builtAt": 1795965457,
+      "posts": [
+        {
+          "id": "week27-mon-news",
+          "day": "Mon 30 Nov",
+          "lane": "news",
+          "title": "UK Firm Boosts Trainee Success",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "A UK IT and cybersecurity company is making waves by investing in the next generation of talent. Currently, they employ ten individuals who started with the company through trainee or apprenticeship schemes. This initiative underscores the significant role that such programs play in bridging the gap between education and employment.\n\nFor students and recent graduates, this is a reminder that traditional degree routes aren't the only path to a rewarding career. Apprenticeships and traineeships provide hands-on experience, which is increasingly valued by employers.\n\nInternship opportunities, like those on Internwise, offer similar benefits, allowing you to apply classroom knowledge in real-world settings, making you a more attractive candidate to future employers.\n\nSource: FE News.",
+          "hashtags": [
+            "#ukjobs",
+            "#careers",
+            "#internships",
+            "#training",
+            "#futuretalent"
+          ],
+          "captions": {
+            "ig-fb": "A UK IT and cybersecurity company is making waves by investing in the next generation of talent. Currently, they employ ten individuals who started with the company through trainee or apprenticeship schemes. This initiative underscores the significant role that such programs play in bridging the gap between education and employment.\n\nFor students and recent graduates, this is a reminder that traditional degree routes aren't the only path to a rewarding career. Apprenticeships and traineeships provide hands-on experience, which is increasingly valued by employers.\n\nInternship opportunities, like those on Internwise, offer similar benefits, allowing you to apply classroom knowledge in real-world settings, making you a more attractive candidate to future employers.\n\nSource: FE News.",
+            "linkedin": "In a move that's gaining attention, a UK-based IT and cybersecurity firm is championing the development of new talent. This company employs ten staff members who joined through traineeships and apprenticeships, demonstrating the effectiveness of these programs in nurturing career growth.\n\nFor students and graduates, this highlights the importance of practical experiences alongside theoretical knowledge. Employers are increasingly valuing the skills and insights gained from hands-on training, making it a viable pathway to secure employment.\n\nInternwise offers a range of internships that provide similar opportunities to apply theoretical learning in real-world environments, enhancing your employability and confidence in your chosen field.\n\nSource: FE News.",
+            "x": "A UK IT firm is boosting careers by hiring through trainee and apprenticeship programs, with 10 current employees starting this way. It shows the power of hands-on training. Internships are key to gaining essential experience. (Source: FE News)",
+            "threads": "A UK IT firm is making a mark with their trainee and apprenticeship schemes, currently employing ten who started as trainees. This highlights the value of hands-on experience for students and grads. Internwise provides similar pathways to gain real-world skills. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#careers",
+              "#internships",
+              "#training",
+              "#futuretalent"
+            ],
+            "linkedin": [
+              "#ukcareers",
+              "#graduatejobs",
+              "#internships"
+            ],
+            "x": [
+              "#ukjobs",
+              "#careerpathways"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
