@@ -15671,7 +15671,7 @@
       "id": "week27",
       "label": "Week 27",
       "weekCommencing": "2026-11-30",
-      "builtAt": 1795965457,
+      "builtAt": 1796064217,
       "posts": [
         {
           "id": "week27-mon-news",
@@ -15714,6 +15714,50 @@
             "x": [
               "#ukjobs",
               "#careerpathways"
+            ]
+          }
+        },
+        {
+          "id": "week27-tue-news",
+          "day": "Tue 1 Dec",
+          "lane": "news",
+          "title": "UK Scheme Fast-Tracks Care Leavers to Jobs",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "Young people leaving care in the UK will now have the assurance of a fully funded job from the moment they begin claiming Universal Credit. This is a move by the government to revamp support systems for these individuals, ensuring they have a smoother transition into the workforce.\n\nThis initiative is crucial for students and graduates to understand the value of structured support in easing the path to employment. As a student or recent grad, knowing that there are systems in place to support transitions into work can be reassuring.\n\nFor those not in care, internships can act as a similar support mechanism. They provide hands-on experience, help you build skills, and make you more appealing to future employers. Internwise offers a platform where you can find internships to kickstart your career.\n\nSource: GOV.UK.",
+          "hashtags": [
+            "#ukjobs",
+            "#careleavers",
+            "#internships",
+            "#youthemployment",
+            "#careersupport"
+          ],
+          "captions": {
+            "ig-fb": "Young people leaving care in the UK will now have the assurance of a fully funded job from the moment they begin claiming Universal Credit. This is a move by the government to revamp support systems for these individuals, ensuring they have a smoother transition into the workforce.\n\nThis initiative is crucial for students and graduates to understand the value of structured support in easing the path to employment. As a student or recent grad, knowing that there are systems in place to support transitions into work can be reassuring.\n\nFor those not in care, internships can act as a similar support mechanism. They provide hands-on experience, help you build skills, and make you more appealing to future employers. Internwise offers a platform where you can find internships to kickstart your career.\n\nSource: GOV.UK.",
+            "linkedin": "In an effort to support young people leaving care, the UK government is offering them guaranteed fully funded jobs from the start of their Universal Credit claims. This scheme aims to provide a stable foundation as they transition into adult life and the workforce.\n\nFor students and recent graduates, this development underscores the importance of having structured pathways to employment. It demonstrates how targeted job schemes can significantly impact career beginnings.\n\nInternships can serve a similar purpose for those not in care. By participating in internships, you gain valuable work experience and skills that enhance your employability. Using platforms like Internwise can be a great starting point for building your career.\n\nSource: GOV.UK.",
+            "x": "Care leavers in the UK now have a job guarantee as they start claiming Universal Credit, offering them vital support into adulthood. For students, it's a reminder of the importance of structured entry into the workforce. Internships offer similar benefits. (Source: GOV.UK)",
+            "threads": "UK care leavers get guaranteed jobs when they start claiming Universal Credit, aiding their transition to work. This highlights the power of structured support. For students, internships offer similar benefits. Find opportunities at www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#careleavers",
+              "#internships",
+              "#youthemployment",
+              "#careersupport"
+            ],
+            "linkedin": [
+              "#ukemployment",
+              "#careleavers",
+              "#careerdevelopment"
+            ],
+            "x": [
+              "#ukjobs",
+              "#careleavers"
             ]
           }
         }
