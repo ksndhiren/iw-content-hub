@@ -15671,8 +15671,579 @@
       "id": "week27",
       "label": "Week 27",
       "weekCommencing": "2026-11-30",
-      "builtAt": 1796064217,
+      "builtAt": 1796136010,
       "posts": [
+        {
+          "id": "week27-sat-quote",
+          "day": "Sat 5 Dec",
+          "lane": "quote",
+          "title": "Quote: Thomas Carlyle",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Ever felt the rush of doing something you truly love? That's the kind of blessedness Thomas Carlyle was talking about. Finding work that excites you is like discovering a hidden part of yourself. Let your work be your passion, and let passion shape your career. 🌟 Ready to find your perfect fit? Head over to www.internwise.co.uk to discover internships that resonate with your ambitions.",
+          "hashtags": [
+            "#careergoals",
+            "#internship",
+            "#findyourpassion",
+            "#workwithpurpose",
+            "#internwiseuk"
+          ],
+          "captions": {
+            "ig-fb": "Ever felt the rush of doing something you truly love? That's the kind of blessedness Thomas Carlyle was talking about. Finding work that excites you is like discovering a hidden part of yourself. Let your work be your passion, and let passion shape your career. 🌟 Ready to find your perfect fit? Head over to www.internwise.co.uk to discover internships that resonate with your ambitions.",
+            "linkedin": "Thomas Carlyle once said, 'Blessed is he who has found his work; let him ask no other blessedness.' There's a unique satisfaction in finding work that aligns with your passion and skills. Whether you're just starting out or looking to pivot, finding fulfilling work can be transformative. Explore opportunities that inspire you at internwise.co.uk.",
+            "x": "Thomas Carlyle knew the power of meaningful work: 'Blessed is he who has found his work; let him ask no other blessedness.' Ready to find yours? Discover internships at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careergoals",
+              "#internship",
+              "#findyourpassion",
+              "#workwithpurpose",
+              "#internwiseuk"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internships",
+              "#worklife"
+            ],
+            "x": [
+              "#careerjourney",
+              "#internships"
+            ]
+          },
+          "quoteId": "q048",
+          "world": "minimal",
+          "movedFrom": "week27-mon-quote"
+        },
+        {
+          "id": "week27-sat-education",
+          "day": "Sat 5 Dec",
+          "lane": "education",
+          "title": "Make Your Internship CV Shine",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Crafting a standout CV for internships can be challenging, but with the right focus, you can make a memorable impact. Highlight the skills and achievements that matter. Ensure your CV is clear and easy to read. Ready to get noticed? Head over to www.internwise.co.uk for more insights.",
+          "hashtags": [
+            "#internshipcv",
+            "#careertips",
+            "#studentlife",
+            "#jobhunt",
+            "#cvadvice"
+          ],
+          "captions": {
+            "ig-fb": "Crafting a standout CV for internships can be challenging, but with the right focus, you can make a memorable impact. Highlight the skills and achievements that matter. Ensure your CV is clear and easy to read. Ready to get noticed? Head over to www.internwise.co.uk for more insights.",
+            "linkedin": "Your internship CV needs to make an impression fast. Focus on relevant coursework and projects to showcase your skills. A clear and concise format can significantly boost your CV's impact. Ready to refine your approach? Visit internwise.co.uk for more tips.",
+            "x": "Struggling to make your internship CV stand out? Highlight relevant skills and keep it clear. More tips at internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#internshipcv",
+              "#careertips",
+              "#studentlife",
+              "#jobhunt",
+              "#cvadvice"
+            ],
+            "linkedin": [
+              "#internshipcv",
+              "#careeradvice",
+              "#jobsearch"
+            ],
+            "x": [
+              "#internshipcv",
+              "#careertips"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "CV Tips",
+            "headline": "Make Your Internship CV Shine",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Quick Review",
+                "title": "Catch Attention Fast",
+                "body": "Recruiters scan CVs in seconds. Make yours count!"
+              },
+              {
+                "tag": "Highlight Skills",
+                "title": "Showcase Relevant Skills",
+                "body": "Focus on coursework and projects that display key skills."
+              },
+              {
+                "tag": "Keep It Clear",
+                "title": "Format for Impact",
+                "body": "A clean, concise layout boosts readability and impression."
+              }
+            ],
+            "points": null,
+            "cta": "Apply these tips to boost your CV and land that internship."
+          },
+          "world": "strip",
+          "poses": {
+            "cover": "nuno_cv_proof_highlight",
+            "cta": "nuno_dothis_2"
+          },
+          "movedFrom": "week27-mon-education"
+        },
+        {
+          "id": "week27-tue-quote",
+          "day": "Tue 1 Dec",
+          "lane": "quote",
+          "title": "Quote: Ralph Waldo Emerson",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Feeling a bit stuck in your job hunt? Remember, as Emerson said, 'Nothing great was ever achieved without enthusiasm.' Let your passion guide you to roles that truly excite you. Explore opportunities that align with your interests at www.internwise.co.uk.",
+          "hashtags": [
+            "#careergoals",
+            "#internshipopportunity",
+            "#passiondriven",
+            "#workwithpurpose",
+            "#jobsearch"
+          ],
+          "captions": {
+            "ig-fb": "Feeling a bit stuck in your job hunt? Remember, as Emerson said, 'Nothing great was ever achieved without enthusiasm.' Let your passion guide you to roles that truly excite you. Explore opportunities that align with your interests at www.internwise.co.uk.",
+            "linkedin": "Ralph Waldo Emerson once said, 'Nothing great was ever achieved without enthusiasm.' This is especially true when stepping into the world of work. Your enthusiasm can set you apart and drive you towards roles that truly inspire you. Whether you’re starting out or looking to pivot, find internships that ignite your passion at internwise.co.uk.",
+            "x": "Embrace Emerson's wisdom: 'Nothing great was ever achieved without enthusiasm.' Let your passion lead the way to roles that excite at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careergoals",
+              "#internshipopportunity",
+              "#passiondriven",
+              "#workwithpurpose",
+              "#jobsearch"
+            ],
+            "linkedin": [
+              "#careergrowth",
+              "#internshipopportunities",
+              "#enthusiasm"
+            ],
+            "x": [
+              "#careeradvice",
+              "#internships"
+            ]
+          },
+          "quoteId": "q049",
+          "world": "band"
+        },
+        {
+          "id": "week27-tue-education",
+          "day": "Tue 1 Dec",
+          "lane": "education",
+          "title": "Master Interviews with AI",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Thinking AI can help you crack interviews? You're spot on. AI simulates real interview scenarios, helping you practise with precision. Personalised preparation is the key to boosting your confidence and performance. Plus, AI feedback fine-tunes your responses to perfection. Ready to make AI your interview ally? Visit www.internwise.co.uk for more insights.",
+          "hashtags": [
+            "#aiinterviews",
+            "#jobhunt",
+            "#careertips",
+            "#gradjobs",
+            "#ukstudents"
+          ],
+          "captions": {
+            "ig-fb": "Thinking AI can help you crack interviews? You're spot on. AI simulates real interview scenarios, helping you practise with precision. Personalised preparation is the key to boosting your confidence and performance. Plus, AI feedback fine-tunes your responses to perfection. Ready to make AI your interview ally? Visit www.internwise.co.uk for more insights.",
+            "linkedin": "Struggling with interviews despite using AI? It's time to change your approach. AI can simulate realistic interview scenarios, allowing you to practise effectively. Personalised preparation will enhance your confidence and performance. Use AI feedback to refine your answers further. Ready to make AI work for you? Find out more at internwise.co.uk.",
+            "x": "Failing interviews despite AI help? Learn to personalise and rehearse with AI for better results. Check internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#aiinterviews",
+              "#jobhunt",
+              "#careertips",
+              "#gradjobs",
+              "#ukstudents"
+            ],
+            "linkedin": [
+              "#aiinterviews",
+              "#careerdevelopment",
+              "#graduatejobs"
+            ],
+            "x": [
+              "#aiinterviews",
+              "#careertips"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "AI Interviews",
+            "headline": "Master Interviews with AI",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Practice",
+                "title": "Simulate Interviews",
+                "body": "AI can create realistic scenarios for practice."
+              },
+              {
+                "tag": "Personalise",
+                "title": "Tailor Your Prep",
+                "body": "Personalised prep boosts your confidence and performance."
+              },
+              {
+                "tag": "Refine",
+                "title": "Get Feedback",
+                "body": "Use AI feedback to refine and improve your answers."
+              }
+            ],
+            "points": null,
+            "cta": "Use AI to personalise practice and land that interview call."
+          },
+          "world": "cream",
+          "poses": {
+            "cover": "nuno_authority_2",
+            "cta": "nuno_dothis_4"
+          }
+        },
+        {
+          "id": "week27-wed-quote",
+          "day": "Wed 2 Dec",
+          "lane": "quote",
+          "title": "Quote: Henry David Thoreau",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Being busy is one thing, but what are you busy about? Thoreau challenges us to focus our energy wisely. Are you putting your efforts where they matter most? Whether it's a career goal or a personal project, make sure your hard work is aligned with your passions and goals. Ready to channel your industrious nature into something meaningful? Discover internships that match your aspirations at www.internwise.co.uk.",
+          "hashtags": [
+            "#careerfocus",
+            "#internshipgoals",
+            "#thoreauwisdom",
+            "#paidinternships",
+            "#internwiseuk"
+          ],
+          "captions": {
+            "ig-fb": "Being busy is one thing, but what are you busy about? Thoreau challenges us to focus our energy wisely. Are you putting your efforts where they matter most? Whether it's a career goal or a personal project, make sure your hard work is aligned with your passions and goals. Ready to channel your industrious nature into something meaningful? Discover internships that match your aspirations at www.internwise.co.uk.",
+            "linkedin": "Henry David Thoreau once said, 'It is not enough to be industrious; so are the ants. What are you industrious about?' This is a reminder to focus our efforts wisely. In the professional world, it’s crucial to align your hard work with your career goals. Whether you’re just starting out or looking to pivot, make sure your efforts are directed towards opportunities that matter. Find internships that suit your ambitions at internwise.co.uk.",
+            "x": "Thoreau reminds us: It's not just about being busy, but what you're busy with. Direct your efforts wisely. Explore internships at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careerfocus",
+              "#internshipgoals",
+              "#thoreauwisdom",
+              "#paidinternships",
+              "#internwiseuk"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internships",
+              "#professionalgrowth"
+            ],
+            "x": [
+              "#careeradvice",
+              "#internships"
+            ]
+          },
+          "quoteId": "q050",
+          "world": "bubble"
+        },
+        {
+          "id": "week27-wed-education",
+          "day": "Wed 2 Dec",
+          "lane": "education",
+          "title": "Decode Graduate Schemes 2027",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Feeling lost in the world of graduate schemes? We’ve got your back! Discover how to decode scheme offerings for 2027 and find the perfect fit for your career path. Planning early can give you a significant advantage, as many schemes recruit a year in advance. Explore different sectors and align with your career goals. Ready to take control? Visit www.internwise.co.uk.",
+          "hashtags": [
+            "#graduateschemes",
+            "#careerplanning",
+            "#2027opportunities",
+            "#careeradvice",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Feeling lost in the world of graduate schemes? We’ve got your back! Discover how to decode scheme offerings for 2027 and find the perfect fit for your career path. Planning early can give you a significant advantage, as many schemes recruit a year in advance. Explore different sectors and align with your career goals. Ready to take control? Visit www.internwise.co.uk.",
+            "linkedin": "Graduate schemes for 2027 may seem daunting, but with the right approach, you can navigate them successfully. These schemes offer structured training and career progression but require early planning, as many recruit a year ahead. Explore various sectors to find schemes that align with your career goals. Ready to take the next step in your career journey? Visit internwise.co.uk.",
+            "x": "Navigate 2027 graduate schemes with confidence. Plan early and align with your career goals. Visit internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#graduateschemes",
+              "#careerplanning",
+              "#2027opportunities",
+              "#careeradvice",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#graduateschemes",
+              "#careerdevelopment",
+              "#internwise"
+            ],
+            "x": [
+              "#graduateschemes",
+              "#careeradvice"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Job Schemes",
+            "headline": "Decode Graduate Schemes 2027",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Why Plan",
+                "title": "Start Early",
+                "body": "Schemes recruit early. Planning ahead gives you an edge."
+              },
+              {
+                "tag": "Explore Options",
+                "title": "Sector Choices",
+                "body": "Different sectors offer unique benefits. Find your fit."
+              },
+              {
+                "tag": "Career Goals",
+                "title": "Align Your Path",
+                "body": "Choose schemes that match your career ambitions."
+              }
+            ],
+            "points": null,
+            "cta": "Identify the right scheme and take charge of your career path."
+          },
+          "world": "slate",
+          "poses": {
+            "cover": "nuno_planning_2",
+            "cta": "nuno_offers_1"
+          }
+        },
+        {
+          "id": "week27-thu-quote",
+          "day": "Thu 3 Dec",
+          "lane": "quote",
+          "title": "Quote: Mark Twain",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Mark Twain had it right - doing the right thing isn't just about personal integrity. It's about standing out and making an impact. Whether you're in class, at work, or on a new career path, your choices shape the world around you. So, why not start with an internship that aligns with your values? Find internships that matter at www.internwise.co.uk.",
+          "hashtags": [
+            "#marktwainwisdom",
+            "#careeradvice",
+            "#internshipjourney",
+            "#dotherightthing",
+            "#internwiseuk"
+          ],
+          "captions": {
+            "ig-fb": "Mark Twain had it right - doing the right thing isn't just about personal integrity. It's about standing out and making an impact. Whether you're in class, at work, or on a new career path, your choices shape the world around you. So, why not start with an internship that aligns with your values? Find internships that matter at www.internwise.co.uk.",
+            "linkedin": "Mark Twain once said, 'Always do right. This will gratify some people, and astonish the rest.' In your career journey, doing the right thing can set you apart. It shows integrity, builds trust, and can open doors you never knew existed. Start your path with an internship that reflects your values and aspirations. Explore opportunities at internwise.co.uk.",
+            "x": "Mark Twain reminds us to 'Always do right.' This not only gratifies some but astonishes others. Take the first step in your career with a meaningful internship. Discover opportunities at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#marktwainwisdom",
+              "#careeradvice",
+              "#internshipjourney",
+              "#dotherightthing",
+              "#internwiseuk"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#ethicalleadership",
+              "#internwise"
+            ],
+            "x": [
+              "#marktwainquote",
+              "#internwise"
+            ]
+          },
+          "quoteId": "q054",
+          "world": "notebook"
+        },
+        {
+          "id": "week27-thu-education",
+          "day": "Thu 3 Dec",
+          "lane": "education",
+          "title": "Write an Accounting Cover Letter",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Struggling with your accounting cover letter? You're not alone! Crafting a standout letter can open doors to your dream job. Start with a strong opening that grabs attention. Highlight your accounting skills and showcase any relevant experience you have. Don't forget to mention any industry-specific software you're familiar with. Tailor your letter to each job to show employers you're serious. Ready to get started? Visit www.internwise.co.uk for more tips.",
+          "hashtags": [
+            "#accountingjobs",
+            "#coverlettertips",
+            "#graduateadvice",
+            "#careergrowth",
+            "#internwiseuk"
+          ],
+          "captions": {
+            "ig-fb": "Struggling with your accounting cover letter? You're not alone! Crafting a standout letter can open doors to your dream job. Start with a strong opening that grabs attention. Highlight your accounting skills and showcase any relevant experience you have. Don't forget to mention any industry-specific software you're familiar with. Tailor your letter to each job to show employers you're serious. Ready to get started? Visit www.internwise.co.uk for more tips.",
+            "linkedin": "Writing an accounting cover letter doesn't have to be daunting. Start with a strong opening sentence that captures attention. Highlight your key accounting skills and showcase your relevant experience. Mention any industry-specific software knowledge you possess, as this can set you apart. Tailor each cover letter to the specific job you're applying for to demonstrate your genuine interest. Need more guidance? Head over to internwise.co.uk for expert advice.",
+            "x": "Make your accounting cover letter stand out. Highlight skills, experience, and software knowledge. Need tips? Visit internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#accountingjobs",
+              "#coverlettertips",
+              "#graduateadvice",
+              "#careergrowth",
+              "#internwiseuk"
+            ],
+            "linkedin": [
+              "#accountingcareers",
+              "#coverletterwriting",
+              "#internwiseuk"
+            ],
+            "x": [
+              "#accountingjobs",
+              "#internwiseuk"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Cover Letters",
+            "headline": "Write an Accounting Cover Letter",
+            "tone": "practical",
+            "slides": null,
+            "points": [
+              "Start with a strong opening.",
+              "Highlight your accounting skills.",
+              "Showcase relevant experience.",
+              "Mention any software you know.",
+              "Tailor your letter to the job."
+            ],
+            "cta": "Polish your cover letter and boost your job hunt."
+          },
+          "world": "memo"
+        },
+        {
+          "id": "week27-fri-quote",
+          "day": "Fri 4 Dec",
+          "lane": "quote",
+          "title": "Quote: George Eliot",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Ever felt like pure motivation isn't enough? George Eliot reminds us that ambition needs a sidekick - that special something that sets you apart. Whether it's a unique skill or a fresh perspective, bringing more to the table can lead to incredible achievements. Ready to discover what makes you stand out? Find internships that match your aspirations at www.internwise.co.uk.",
+          "hashtags": [
+            "#aimhigh",
+            "#careergoals",
+            "#internshipsuk",
+            "#georgeeliot",
+            "#futureready"
+          ],
+          "captions": {
+            "ig-fb": "Ever felt like pure motivation isn't enough? George Eliot reminds us that ambition needs a sidekick - that special something that sets you apart. Whether it's a unique skill or a fresh perspective, bringing more to the table can lead to incredible achievements. Ready to discover what makes you stand out? Find internships that match your aspirations at www.internwise.co.uk.",
+            "linkedin": "George Eliot once said, 'High achievements demand some other unusual qualification besides an unusual desire for high prizes.' This quote speaks volumes about the journey to success. While ambition is crucial, it's those extra qualities - be it innovation, resilience, or a unique skill set - that truly make a difference. Are you ready to identify and develop what makes you extraordinary? Explore opportunities that align with your ambitions at internwise.co.uk.",
+            "x": "George Eliot reminds us: ambition alone isn't enough. It's that extra quality that sets you apart. Ready to find what makes you unique? internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#aimhigh",
+              "#careergoals",
+              "#internshipsuk",
+              "#georgeeliot",
+              "#futureready"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internshipsuk",
+              "#professionalgrowth"
+            ],
+            "x": [
+              "#careeradvice",
+              "#internshipsuk"
+            ]
+          },
+          "quoteId": "q055",
+          "world": "marquee"
+        },
+        {
+          "id": "week27-fri-education",
+          "day": "Fri 4 Dec",
+          "lane": "education",
+          "title": "Boost Your MBA Profile",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Wondering how to enhance your LinkedIn profile as an MBA? Let’s dive into some practical tips to make your profile shine. First, highlight your leadership and strategic skills. These are key to standing out. Demonstrate your impact by discussing projects you led or contributed to. A professional photo and a compelling summary are non-negotiables. They set the tone for how potential employers and connections perceive you. Don’t forget to list relevant coursework to show your expertise in specific areas. With a well-crafted profile, you can attract the right opportunities. Ready to shine? Head to www.internwise.co.uk.",
+          "hashtags": [
+            "#mbalinkedin",
+            "#careertips",
+            "#leadership",
+            "#mbajourney",
+            "#networking"
+          ],
+          "captions": {
+            "ig-fb": "Wondering how to enhance your LinkedIn profile as an MBA? Let’s dive into some practical tips to make your profile shine. First, highlight your leadership and strategic skills. These are key to standing out. Demonstrate your impact by discussing projects you led or contributed to. A professional photo and a compelling summary are non-negotiables. They set the tone for how potential employers and connections perceive you. Don’t forget to list relevant coursework to show your expertise in specific areas. With a well-crafted profile, you can attract the right opportunities. Ready to shine? Head to www.internwise.co.uk.",
+            "linkedin": "Enhancing your LinkedIn profile as an MBA is crucial for networking. Start by showcasing leadership and strategic skills. Highlight projects where you made a significant impact. Use a professional photo and write a strong summary to capture attention. Listing relevant coursework can also help demonstrate your expertise. A well-crafted profile can attract potential employers and valuable connections. For more insights, visit internwise.co.uk.",
+            "x": "Maximise your MBA potential on LinkedIn. Showcase leadership, highlight projects, and use a professional photo. More tips at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#mbalinkedin",
+              "#careertips",
+              "#leadership",
+              "#mbajourney",
+              "#networking"
+            ],
+            "linkedin": [
+              "#mbalinkedin",
+              "#careerdevelopment",
+              "#networking"
+            ],
+            "x": [
+              "#mbalinkedin",
+              "#careertips"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "LinkedIn Tips",
+            "headline": "Boost Your MBA Profile",
+            "tone": "practical",
+            "slides": null,
+            "points": [
+              "Showcase leadership skills",
+              "Highlight strategic projects",
+              "Use a professional photo",
+              "Craft a strong summary",
+              "List relevant coursework"
+            ],
+            "cta": "Elevate your LinkedIn profile to stand out now."
+          },
+          "world": "scorecard"
+        },
         {
           "id": "week27-mon-news",
           "day": "Mon 30 Nov",
@@ -15760,6 +16331,471 @@
               "#careleavers"
             ]
           }
+        },
+        {
+          "id": "week27-tue-employerguide",
+          "day": "Tue 1 Dec",
+          "lane": "employer_guide",
+          "title": "Where to Advertise an Internship: 5 Places That Work",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "Where to advertise an internship: 5 places students and graduates actually look. Save it for your next hire. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#internships",
+            "#smallbusinessuk",
+            "#recruitment"
+          ],
+          "captions": {
+            "linkedin": "Hiring an intern? Where you advertise decides who applies. Five places students and graduates actually look:\n\n1. Internship job boards: put the role, dates and location up front\n2. University careers services: most list employer vacancies and run fairs\n3. LinkedIn: post on your company page and ask your team to share\n4. Your own network: your website, staff contacts, local colleges\n5. Student societies: newsletters, socials and employer talks\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "Where to advertise an internship: 5 places students and graduates actually look. Save it for your next hire. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#internships",
+              "#hiring",
+              "#earlycareers"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#internships",
+              "#smallbusinessuk",
+              "#recruitment"
+            ]
+          },
+          "altText": "Employer guide carousel styled as paste-up posters on a brick wall: five places to advertise an internship.",
+          "world": "posters",
+          "guide": "where-to-advertise-an-internship",
+          "searchQuery": "advertise internships"
+        },
+        {
+          "id": "week27-wed-employerguide",
+          "day": "Wed 2 Dec",
+          "lane": "employer_guide",
+          "title": "Social Media Intern Job Description Template",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "Social media intern job description template, section by section. Save it for when you hire. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#socialmediaintern",
+            "#jobdescription",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "Hiring a social media intern? Here's a job description template, section by section:\n\n1. Role summary: who you are, what they'll help with, where and when\n2. What they'll do: plan posts, make short videos and graphics, track results\n3. Skills to ask for: clear writing, an eye for visuals, curiosity about trends\n4. What they'll learn: content planning, analytics, working in a marketing team\n5. How to apply: a CV, sample posts and a closing date\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "Social media intern job description template, section by section. Save it for when you hire. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#socialmedia",
+              "#internships",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#socialmediaintern",
+              "#jobdescription",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a social media profile and posts: a social media intern job description template.",
+          "world": "feed",
+          "guide": "social-media-intern-job-description",
+          "searchQuery": "social media intern job description"
+        },
+        {
+          "id": "week27-thu-employerguide",
+          "day": "Thu 3 Dec",
+          "lane": "employer_guide",
+          "title": "Internship vs Graduate Scheme: Which Should You Offer?",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "Internship vs graduate scheme: 5 checks to decide which your business should offer. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#graduatescheme",
+            "#internships",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "Internship or graduate scheme? Five quick checks for employers:\n\n1. Who it's for: students and recent grads vs grads ready for a first full-time role\n2. How long: weeks or months vs one to two years\n3. Commitment: a set project vs a permanent role with training\n4. What it needs from you: a manager and check-ins vs a full training plan\n5. Best when: you want to try out a role vs you need a steady flow of graduates\n\nSmall team? An internship is often the best place to start. Post yours at internwise.co.uk/employers",
+            "ig-fb": "Internship vs graduate scheme: 5 checks to decide which your business should offer. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#earlycareers",
+              "#graduatejobs",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#graduatescheme",
+              "#internships",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a split-screen versus card comparing an internship with a graduate scheme across five checks.",
+          "world": "versus",
+          "guide": "internship-vs-graduate-scheme",
+          "searchQuery": "internship vs graduate program"
+        },
+        {
+          "id": "week27-fri-employerguide",
+          "day": "Fri 4 Dec",
+          "lane": "employer_guide",
+          "title": "What to Put in an Intern Welcome Pack",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "What to put in an intern welcome pack: 5 things that make day one easy. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#onboarding",
+            "#internships",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "A good welcome pack makes an intern's first day easy. What to include:\n\n1. A welcome letter from their manager and a plan for week one\n2. The practical bits: access, Wi-Fi, logins, hours\n3. A who's who of the team, plus a buddy\n4. A first project they can finish in week one\n5. A few extras: a notebook, lunch with the team, a way to share feedback\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "What to put in an intern welcome pack: 5 things that make day one easy. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#onboarding",
+              "#internships",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#onboarding",
+              "#internships",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a gift box with tags and ribbon: what to put in an intern welcome pack.",
+          "world": "giftbox",
+          "guide": "intern-welcome-pack",
+          "searchQuery": "intern welcome kit"
+        },
+        {
+          "id": "week27-sat-employerguide",
+          "day": "Sat 5 Dec",
+          "lane": "employer_guide",
+          "title": "Summer 2027 Internships: Your Hiring Timeline",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "Summer 2027 interns: your month-by-month hiring timeline, starting now. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#summerinternship",
+            "#internships",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "Want a summer intern in 2027? The planning starts now. A month-by-month timeline:\n\nDec to Jan: plan the role, the dates and the manager\nJan to Feb: advertise on job boards, careers services and LinkedIn\nMar: shortlist and interview, and reply to everyone\nApr to May: send offers, do right to work checks, plan week one\nJun: welcome them with a pack, logins and lunch with the team\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "Summer 2027 interns: your month-by-month hiring timeline, starting now. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#summerinternship",
+              "#hiring",
+              "#earlycareers"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#summerinternship",
+              "#internships",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a mission control countdown: a month-by-month timeline for hiring summer 2027 interns.",
+          "world": "countdown",
+          "guide": "summer-internship-hiring-timeline",
+          "searchQuery": "when to advertise summer internships"
+        },
+        {
+          "id": "week27-tue-infographic",
+          "day": "Tue 1 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Architecture Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "architecture",
+          "caption": "What does an architecture intern actually do all day?\n\nPinning up drawings, building scale models by hand, 3D modelling, measuring up on site and presenting ideas to the team. Part designer, part maker, part problem solver.\n\nSave this if architecture is on your list, and share it with a friend who is curious.\n\nFind architecture internships: link in bio.",
+          "hashtags": [
+            "#architecturestudent",
+            "#architecturejobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does an architecture intern actually do all day?\n\nPinning up drawings, building scale models by hand, 3D modelling, measuring up on site and presenting ideas to the team. Part designer, part maker, part problem solver.\n\nSave this if architecture is on your list, and share it with a friend who is curious.\n\nFind architecture internships: link in bio.",
+            "linkedin": "What does an architecture intern actually do all day?\n\nDrawings at 9, a hand-built scale model at 10:30, 3D modelling by noon, a site visit at 2, then presenting the design to the team. AutoCAD, SketchUp and Revit do the heavy lifting.\n\nIf you are considering architecture, this is the job behind the job title.\n\nhttps://www.internwise.co.uk",
+            "x": "Drawings, models, site visits and design reviews. A day in the life of an architecture intern.\n\ninternwise.co.uk",
+            "threads": "What does an architecture intern actually do all day?\n\nPinning up drawings, building scale models by hand, 3D modelling, measuring up on site and presenting ideas to the team. Part designer, part maker, part problem solver.\n\nSave this if architecture is on your list, and share it with a friend who is curious.\n\nFind architecture internships: internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#architecturestudent",
+              "#architecturejobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#architecture",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one architecture intern's day from morning to evening: pin up drawings at 09:00; build a model at 10:30; 3D modelling at 12:00; site visit at 14:00; present ideas at 16:30. Tools: AutoCAD, SketchUp, Revit."
+        },
+        {
+          "id": "week27-wed-infographic",
+          "day": "Wed 2 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Charity Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "charity",
+          "caption": "What does a charity intern actually do all day?\n\nSorting donations, planning fundraising campaigns, running community stalls, sharing stories online and tracking the total. Work that changes something real.\n\nSave this if charity work is on your list, and share it with a friend who is curious.\n\nFind charity internships: link in bio.",
+          "hashtags": [
+            "#charityjobs",
+            "#thirdsector",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does a charity intern actually do all day?\n\nSorting donations, planning fundraising campaigns, running community stalls, sharing stories online and tracking the total. Work that changes something real.\n\nSave this if charity work is on your list, and share it with a friend who is curious.\n\nFind charity internships: link in bio.",
+            "linkedin": "What does a charity intern actually do all day?\n\nDonations sorted at 9, a fundraising campaign planned at 10:30, a community stall at noon, social posts from the food parcel team at 2, then the fundraising tracker updated. Canva, Excel and Mailchimp do the heavy lifting.\n\nIf you are considering the charity sector, this is the job behind the job title.\n\nhttps://www.internwise.co.uk",
+            "x": "Donations, campaigns, community events and fundraising. A day in the life of a charity intern.\n\ninternwise.co.uk",
+            "threads": "What does a charity intern actually do all day?\n\nSorting donations, planning fundraising campaigns, running community stalls, sharing stories online and tracking the total. Work that changes something real.\n\nSave this if charity work is on your list, and share it with a friend who is curious.\n\nFind charity internships: internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#charityjobs",
+              "#thirdsector",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#charity",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one charity intern's day from morning to evening: sort donations at 09:00; plan a campaign at 10:30; run a stall at 12:00; share the story at 14:00; track the total at 16:30. Tools: Canva, Excel, Mailchimp."
+        },
+        {
+          "id": "week27-thu-infographic",
+          "day": "Thu 3 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Finance Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "finance",
+          "caption": "What does a finance intern actually do all day?\n\nChecking the markets, building spreadsheet models, joining team meetings, preparing reports and walking a manager through the numbers. Turning data into decisions.\n\nSave this if finance is on your list, and share it with a friend who is curious.\n\nFind finance internships: link in bio.",
+          "hashtags": [
+            "#financejobs",
+            "#financecareers",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does a finance intern actually do all day?\n\nChecking the markets, building spreadsheet models, joining team meetings, preparing reports and walking a manager through the numbers. Turning data into decisions.\n\nSave this if finance is on your list, and share it with a friend who is curious.\n\nFind finance internships: link in bio.",
+            "linkedin": "What does a finance intern actually do all day?\n\nMarkets checked at 9, a spreadsheet forecast at 10:30, a team meeting at noon, a report built at 2, then findings presented to a manager. Excel, PowerPoint and Bloomberg do the heavy lifting.\n\nIf you are considering finance, this is the job behind the job title.\n\nhttps://www.internwise.co.uk",
+            "x": "Markets, models, meetings and reports. A day in the life of a finance intern.\n\ninternwise.co.uk",
+            "threads": "What does a finance intern actually do all day?\n\nChecking the markets, building spreadsheet models, joining team meetings, preparing reports and walking a manager through the numbers. Turning data into decisions.\n\nSave this if finance is on your list, and share it with a friend who is curious.\n\nFind finance internships: internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#financejobs",
+              "#financecareers",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#finance",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one finance intern's day from morning to evening: check the markets at 09:00; build a model at 10:30; team meeting at 12:00; prep a report at 14:00; present findings at 16:30. Tools: Excel, PowerPoint, Bloomberg."
+        },
+        {
+          "id": "week27-fri-infographic",
+          "day": "Fri 4 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Engineering Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "engineering",
+          "caption": "What does an engineering intern actually do all day?\n\nA morning safety briefing, designing parts in CAD, bench testing, inspecting machines on the shop floor and writing up results. Hands on, every day.\n\nSave this if engineering is on your list, and share it with a friend who is curious.\n\nFind engineering internships: link in bio.",
+          "hashtags": [
+            "#engineeringjobs",
+            "#engineeringstudent",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does an engineering intern actually do all day?\n\nA morning safety briefing, designing parts in CAD, bench testing, inspecting machines on the shop floor and writing up results. Hands on, every day.\n\nSave this if engineering is on your list, and share it with a friend who is curious.\n\nFind engineering internships: link in bio.",
+            "linkedin": "What does an engineering intern actually do all day?\n\nA team briefing at 9, a part designed in CAD at 10:30, bench testing at noon, a machine inspection at 2, then results written up while a part prints. SolidWorks, MATLAB and Excel do the heavy lifting.\n\nIf you are considering engineering, this is the job behind the job title.\n\nhttps://www.internwise.co.uk",
+            "x": "CAD, testing, inspections and write-ups. A day in the life of an engineering intern.\n\ninternwise.co.uk",
+            "threads": "What does an engineering intern actually do all day?\n\nA morning safety briefing, designing parts in CAD, bench testing, inspecting machines on the shop floor and writing up results. Hands on, every day.\n\nSave this if engineering is on your list, and share it with a friend who is curious.\n\nFind engineering internships: internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#engineeringjobs",
+              "#engineeringstudent",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#engineering",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one engineering intern's day from morning to evening: team briefing at 09:00; design a part at 10:30; bench testing at 12:00; inspect kit at 14:00; write it up at 16:30. Tools: SolidWorks, MATLAB, Excel."
+        },
+        {
+          "id": "week27-sat-infographic",
+          "day": "Sat 5 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Music Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "music",
+          "caption": "What does a music industry intern actually do all day?\n\nListening to demos, planning releases, helping in the studio, filming behind-the-scenes content and getting ready for a gig. The business behind the music.\n\nSave this if music is on your list, and share it with a friend who is curious.\n\nFind music internships: link in bio.",
+          "hashtags": [
+            "#musicindustry",
+            "#musicjobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does a music industry intern actually do all day?\n\nListening to demos, planning releases, helping in the studio, filming behind-the-scenes content and getting ready for a gig. The business behind the music.\n\nSave this if music is on your list, and share it with a friend who is curious.\n\nFind music internships: link in bio.",
+            "linkedin": "What does a music intern actually do all day?\n\nDemos at 9, a release plan at 10:30, a studio session at noon, behind-the-scenes filming at 2, then merch and the guest list before a gig. Logic Pro, Instagram and Excel do the heavy lifting.\n\nIf you are considering the music industry, this is the job behind the job title.\n\nhttps://www.internwise.co.uk",
+            "x": "Demos, releases, studio time and gigs. A day in the life of a music industry intern.\n\ninternwise.co.uk",
+            "threads": "What does a music industry intern actually do all day?\n\nListening to demos, planning releases, helping in the studio, filming behind-the-scenes content and getting ready for a gig. The business behind the music.\n\nSave this if music is on your list, and share it with a friend who is curious.\n\nFind music internships: internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#musicindustry",
+              "#musicjobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#musicindustry",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one music industry intern's day from morning to evening: demo listening at 09:00; plan a release at 10:30; studio session at 12:00; film content at 14:00; gig prep at 17:30. Tools: Logic Pro, Instagram, Excel."
         }
       ]
     }

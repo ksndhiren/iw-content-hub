@@ -265,8 +265,8 @@ def cta(g):
     return t
 
 
-def render_guide(slug, out_dir):
-    g = json.load(open(os.path.join(SPECS, slug + ".json")))
+def render_guide(slug, out_dir, g=None):
+    g = g or json.load(open(os.path.join(SPECS, slug + ".json")))
     world = g.get("world", "playbook")
     if world == "playbook":
         fc, fs, fe = cover, step, cta
@@ -278,13 +278,14 @@ def render_guide(slug, out_dir):
 
 
 LANE, TIME = "employer_guide", "10:00"
-DAYS = ["mon", "tue", "wed", "thu", "fri"]
+DAYS = ["mon", "tue", "wed", "thu", "fri", "sat"]
 
 
-def add_to_week(wid, slugs, upload=True):
+def add_to_week(wid, slugs, upload=True, start=0):
     """Render one guide per weekday into images/<wid>/ and write them into the week's
     entry in data/weeks.json as `in-review` posts. The guides are prepared ahead of
-    the Saturday batch, which preserves this lane when it rewrites the week."""
+    the Saturday batch, which preserves this lane when it rewrites the week.
+    start=1 begins on Tuesday (a late week that runs Tue-Sat)."""
     import datetime
     os.environ["WEEK_ID"] = wid
     import build_week as B
@@ -293,8 +294,8 @@ def add_to_week(wid, slugs, upload=True):
     posts = []
     for di, slug in enumerate(slugs):
         g = json.load(open(os.path.join(SPECS, slug + ".json")))
-        day = mon + datetime.timedelta(days=di)
-        pid = f"{wid}-{DAYS[di]}-employerguide"
+        day = mon + datetime.timedelta(days=start + di)
+        pid = f"{wid}-{DAYS[start + di]}-employerguide"
         paths = render_guide(slug, os.path.join(img, pid))
         caps, tags = g["captions"], g["hashtags"]
         posts.append({"id": pid, "day": day.strftime("%a %-d %b"), "lane": LANE, "title": g["post_title"],
@@ -324,7 +325,11 @@ def add_to_week(wid, slugs, upload=True):
 
 if __name__ == "__main__":
     if sys.argv[1] == "week":            # lane_employer_guide.py week week25 slug-mon slug-tue ...
-        add_to_week(sys.argv[2], sys.argv[3:])
+        args = sys.argv[3:]               # optional --start N (1 = Tuesday) before the slugs
+        start = 0
+        if args[:1] == ["--start"]:
+            start, args = int(args[1]), args[2:]
+        add_to_week(sys.argv[2], args, start=start)
     else:
         slug = sys.argv[1]
         out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(L.BASE, "test_output_employer_guide", slug)

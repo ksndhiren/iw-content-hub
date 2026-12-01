@@ -1,0 +1,95 @@
+{
+  "article": "an",
+  "role_line1": "Architecture",
+  "role_line2": "Intern",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Pin up drawings",
+      "body": "Put the latest plans up for review.",
+      "target": [
+        511,
+        1230
+      ],
+      "card": [
+        22,
+        1007,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Build a model",
+      "body": "Make a scale model by hand.",
+      "target": [
+        520,
+        1060
+      ],
+      "card": [
+        820,
+        854,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "3D modelling",
+      "body": "Work up the design in 3D software.",
+      "target": [
+        520,
+        927
+      ],
+      "card": [
+        22,
+        734,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:00",
+      "title": "Site visit",
+      "body": "Measure up on a live building site.",
+      "target": [
+        492,
+        795
+      ],
+      "card": [
+        820,
+        616,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "16:30",
+      "title": "Present ideas",
+      "body": "Walk the team through the design.",
+      "target": [
+        473,
+        634
+      ],
+      "card": [
+        22,
+        471,
+        250
+      ],
+      "accent": "coral"
+    }
+  ],
+  "tools": [
+    "AutoCAD",
+    "SketchUp",
+    "Revit"
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "cta": "Find architecture internships",
+  "title_width": 440
+}

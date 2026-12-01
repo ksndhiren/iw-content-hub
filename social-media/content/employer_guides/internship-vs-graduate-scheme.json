@@ -1,0 +1,93 @@
+{
+  "slug": "internship-vs-graduate-scheme",
+  "query": "internship vs graduate program",
+  "world": "versus",
+  "kicker": "EMPLOYER GUIDE · EARLY CAREERS",
+  "title_pre": "Internship",
+  "title_hi": "vs",
+  "title_post": "Graduate Scheme",
+  "sub": "Which should your business offer?",
+  "badge": [
+    "5",
+    "CHECKS"
+  ],
+  "unit": "check",
+  "cover_photo": "12903299",
+  "cover_inset": "12903030",
+  "steps": [
+    {
+      "title": "Who it's for",
+      "hi": "for",
+      "icon": "users",
+      "points": [],
+      "tip": "Many businesses use internships to find their future graduate hires.",
+      "photo": "12903299",
+      "a": "Students and recent graduates",
+      "b": "Graduates ready for a first full-time role"
+    },
+    {
+      "title": "How long it lasts",
+      "hi": "long",
+      "icon": "calendar",
+      "points": [],
+      "tip": "Short and fixed suits a project. Long and structured suits a career.",
+      "photo": "12903299",
+      "a": "Usually a few weeks to a few months",
+      "b": "Often one to two years, sometimes with rotations"
+    },
+    {
+      "title": "What you commit to",
+      "hi": "commit",
+      "icon": "handshake",
+      "points": [],
+      "tip": "An internship has an end date. A graduate scheme is a permanent job.",
+      "photo": "12903299",
+      "a": "A set project with a clear end date",
+      "b": "A permanent role with a training programme"
+    },
+    {
+      "title": "What it needs from you",
+      "hi": "needs",
+      "icon": "clipboard",
+      "points": [],
+      "tip": "Even a short internship needs one named person to support the intern.",
+      "photo": "12903299",
+      "a": "A manager, a project and regular check-ins",
+      "b": "A training plan, mentors and long-term planning"
+    },
+    {
+      "title": "Best when",
+      "hi": "Best",
+      "icon": "target",
+      "points": [],
+      "tip": "Small team? Start with an internship. Schemes suit steady, larger hiring.",
+      "photo": "12903299",
+      "a": "You want to try out a role or get a project done",
+      "b": "You need a steady flow of trained graduates"
+    }
+  ],
+  "cta_title": "Starting with an internship?",
+  "cta_hi": "internship",
+  "cta_icon": "rocket",
+  "cta_sub": "Post it where students and graduates are looking.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "Internship vs Graduate Scheme: Which Should You Offer?",
+  "captions": {
+    "linkedin": "Internship or graduate scheme? Five quick checks for employers:\n\n1. Who it's for: students and recent grads vs grads ready for a first full-time role\n2. How long: weeks or months vs one to two years\n3. Commitment: a set project vs a permanent role with training\n4. What it needs from you: a manager and check-ins vs a full training plan\n5. Best when: you want to try out a role vs you need a steady flow of graduates\n\nSmall team? An internship is often the best place to start. Post yours at internwise.co.uk/employers",
+    "ig-fb": "Internship vs graduate scheme: 5 checks to decide which your business should offer. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#earlycareers",
+      "#graduatejobs",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#graduatescheme",
+      "#internships",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a split-screen versus card comparing an internship with a graduate scheme across five checks."
+}

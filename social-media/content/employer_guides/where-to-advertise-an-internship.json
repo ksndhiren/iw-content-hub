@@ -1,0 +1,103 @@
+{
+  "slug": "where-to-advertise-an-internship",
+  "query": "advertise internships",
+  "world": "posters",
+  "kicker": "EMPLOYER GUIDE · ADVERTISING",
+  "title_pre": "Where to",
+  "title_hi": "Advertise",
+  "title_post": "Your Internship",
+  "sub": "5 places students and graduates actually look",
+  "badge": [
+    "5",
+    "PLACES"
+  ],
+  "unit": "place",
+  "cover_photo": "7888935",
+  "cover_inset": "6913213",
+  "steps": [
+    {
+      "title": "Internship job boards",
+      "hi": "job boards",
+      "icon": "megaphone",
+      "points": [
+        "Students search specialist boards first",
+        "Reach candidates across the UK",
+        "Put the role, dates and location up front"
+      ],
+      "tip": "A plain job title gets found. 'Marketing Intern', not 'Brand Ninja'.",
+      "photo": "7888935"
+    },
+    {
+      "title": "University careers services",
+      "hi": "careers",
+      "icon": "flag",
+      "points": [
+        "Most universities list employer vacancies",
+        "Many run careers fairs and employer talks",
+        "Pick courses that match the role"
+      ],
+      "tip": "Get in touch early. Fairs and talks are booked months ahead.",
+      "photo": "6913213"
+    },
+    {
+      "title": "LinkedIn",
+      "hi": "LinkedIn",
+      "icon": "phone",
+      "points": [
+        "Post the role on your company page",
+        "Ask your team to share it",
+        "Add the location and 'internship' to the post"
+      ],
+      "tip": "Shares from your team usually reach further than the company page alone.",
+      "photo": "7888935"
+    },
+    {
+      "title": "Your own network",
+      "hi": "network",
+      "icon": "users",
+      "points": [
+        "Your website and careers page",
+        "Ask staff to share with their contacts",
+        "Local colleges and community groups"
+      ],
+      "tip": "Advertise openly too, so every candidate gets a fair chance.",
+      "photo": "6913213"
+    },
+    {
+      "title": "Student societies",
+      "hi": "societies",
+      "icon": "star",
+      "points": [
+        "Societies linked to the subject",
+        "Their newsletters and social channels",
+        "Speak at one of their events"
+      ],
+      "tip": "One talk to the right society can beat a hundred cold posts.",
+      "photo": "7888935"
+    }
+  ],
+  "cta_title": "Ready to advertise your internship?",
+  "cta_hi": "advertise",
+  "cta_icon": "megaphone",
+  "cta_sub": "Save this list for your next intern hire.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "Where to Advertise an Internship: 5 Places That Work",
+  "captions": {
+    "linkedin": "Hiring an intern? Where you advertise decides who applies. Five places students and graduates actually look:\n\n1. Internship job boards: put the role, dates and location up front\n2. University careers services: most list employer vacancies and run fairs\n3. LinkedIn: post on your company page and ask your team to share\n4. Your own network: your website, staff contacts, local colleges\n5. Student societies: newsletters, socials and employer talks\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "Where to advertise an internship: 5 places students and graduates actually look. Save it for your next hire. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#internships",
+      "#hiring",
+      "#earlycareers"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#internships",
+      "#smallbusinessuk",
+      "#recruitment"
+    ]
+  },
+  "altText": "Employer guide carousel styled as paste-up posters on a brick wall: five places to advertise an internship."
+}

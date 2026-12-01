@@ -1,0 +1,108 @@
+{
+  "slug": "summer-internship-hiring-timeline",
+  "query": "when to advertise summer internships",
+  "world": "countdown",
+  "kicker": "EMPLOYER GUIDE · PLANNING",
+  "title_pre": "Summer 2027 Interns:",
+  "title_hi": "Your Hiring",
+  "title_post": "Timeline",
+  "sub": "Month by month, from now to day one",
+  "badge": [
+    "7",
+    "MONTHS"
+  ],
+  "unit": "stage",
+  "cover_photo": "12903299",
+  "cover_inset": "12903030",
+  "steps": [
+    {
+      "title": "Plan the role",
+      "hi": "Plan",
+      "icon": "target",
+      "points": [
+        "Agree the project and the team",
+        "Set the dates and a manager",
+        "Write the job description"
+      ],
+      "tip": "Decide what success looks like before you advertise.",
+      "photo": "12903299",
+      "when": "DEC - JAN"
+    },
+    {
+      "title": "Advertise",
+      "hi": "Advertise",
+      "icon": "megaphone",
+      "points": [
+        "Post on internship job boards",
+        "Tell university careers services",
+        "Share it on LinkedIn"
+      ],
+      "tip": "Many students line up summer roles by spring, so post early.",
+      "photo": "12903299",
+      "when": "JAN - FEB"
+    },
+    {
+      "title": "Shortlist and interview",
+      "hi": "interview",
+      "icon": "magnifier",
+      "points": [
+        "Review applications every week",
+        "Ask everyone the same questions",
+        "Reply to every candidate"
+      ],
+      "tip": "A quick yes or no keeps good candidates from accepting elsewhere.",
+      "photo": "12903299",
+      "when": "MAR"
+    },
+    {
+      "title": "Offer and prepare",
+      "hi": "Offer",
+      "icon": "pen",
+      "points": [
+        "Send a written offer",
+        "Agree start date and hours",
+        "Plan the first week"
+      ],
+      "tip": "Do right to work checks before their first day.",
+      "photo": "12903299",
+      "when": "APR - MAY"
+    },
+    {
+      "title": "Welcome them",
+      "hi": "Welcome",
+      "icon": "handshake",
+      "points": [
+        "Send a welcome pack",
+        "Set up logins and a desk",
+        "Book lunch with the team"
+      ],
+      "tip": "Put a halfway review in the diary on day one.",
+      "photo": "12903299",
+      "when": "JUN"
+    }
+  ],
+  "cta_title": "Start your summer hiring now",
+  "cta_hi": "now",
+  "cta_icon": "calendar",
+  "cta_sub": "Students are already looking for summer 2027 roles.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "Summer 2027 Internships: Your Hiring Timeline",
+  "captions": {
+    "linkedin": "Want a summer intern in 2027? The planning starts now. A month-by-month timeline:\n\nDec to Jan: plan the role, the dates and the manager\nJan to Feb: advertise on job boards, careers services and LinkedIn\nMar: shortlist and interview, and reply to everyone\nApr to May: send offers, do right to work checks, plan week one\nJun: welcome them with a pack, logins and lunch with the team\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "Summer 2027 interns: your month-by-month hiring timeline, starting now. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#summerinternship",
+      "#hiring",
+      "#earlycareers"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#summerinternship",
+      "#internships",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a mission control countdown: a month-by-month timeline for hiring summer 2027 interns."
+}

@@ -261,13 +261,15 @@ def w_bubble(q, src=None):
     card = (f"<div style='position:absolute;left:60px;right:110px;top:280px;background:#FBFCFE;border-radius:30px;"
             f"box-shadow:0 34px 70px rgba(0,0,0,.32);padding:52px 52px 46px;'>"
             f"<div style='font-family:IWSerif,Georgia,serif;font-weight:700;font-size:120px;line-height:.4;color:{AMBER};height:66px;'>{Q}</div>"
-            f"<div style=\"font-family:Inter;font-weight:800;font-size:62px;line-height:1.12;letter-spacing:-1.3px;color:#1c2740;word-break:keep-all;\">{q['text']}</div></div>")
-    tail = f"<div style='position:absolute;left:150px;top:606px;width:56px;height:56px;background:#FBFCFE;transform:rotate(45deg);box-shadow:0 34px 70px rgba(0,0,0,.10);'></div>"
+            f"<div style=\"font-family:Inter;font-weight:800;font-size:62px;line-height:1.12;letter-spacing:-1.3px;color:#1c2740;word-break:keep-all;\">{q['text']}</div>"
+            # The tail hangs off the card's own bottom edge, so a 4-line quote no
+            # longer runs into it (it used to sit at a fixed top:606px).
+            f"<div style='position:absolute;left:90px;bottom:-26px;width:56px;height:56px;background:#FBFCFE;transform:rotate(45deg);'></div></div>")
     author = (f"<div style='position:absolute;left:60px;bottom:150px;display:flex;align-items:center;gap:14px;'>"
               f"<div style='width:44px;height:44px;border-radius:50%;background:{AMBER};display:flex;align-items:center;justify-content:center;'>{L.svg('user',TEAL,24)}</div>"
               f"<span style=\"font-family:'DM Sans';font-weight:800;font-size:32px;color:#fff;letter-spacing:-.3px;\">{q['author']}</span></div>")
     cta = (f"<div style=\"position:absolute;left:60px;bottom:64px;font-family:Inter;font-weight:700;font-size:25px;color:rgba(255,255,255,.85);\">{q['cta']}</div>")
-    return bg + dots + wm + _logo(WHT) + kicker + card + tail + author + cta
+    return bg + dots + wm + _logo(WHT) + kicker + card + author + cta
 
 
 # ---- World 11: marquee (dark plaque, amber double-frame + bulbs) ----

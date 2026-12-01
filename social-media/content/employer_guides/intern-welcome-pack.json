@@ -1,0 +1,103 @@
+{
+  "slug": "intern-welcome-pack",
+  "query": "intern welcome kit",
+  "world": "giftbox",
+  "kicker": "EMPLOYER GUIDE · ONBOARDING",
+  "title_pre": "What to Put in an",
+  "title_hi": "Intern Welcome Pack",
+  "title_post": "",
+  "sub": "5 things that make day one easy",
+  "badge": [
+    "5",
+    "ITEMS"
+  ],
+  "unit": "item",
+  "cover_photo": "7580986",
+  "cover_inset": "12903030",
+  "steps": [
+    {
+      "title": "A welcome letter",
+      "hi": "letter",
+      "icon": "mail",
+      "points": [
+        "A short note from their manager",
+        "What the first week looks like",
+        "Who to ask for help"
+      ],
+      "tip": "Handwritten beats printed, and it takes five minutes.",
+      "photo": "7580986"
+    },
+    {
+      "title": "The practical bits",
+      "hi": "practical",
+      "icon": "idcard",
+      "points": [
+        "Building access and Wi-Fi details",
+        "Logins for email and key tools",
+        "Hours, breaks and dress code"
+      ],
+      "tip": "Set up logins before day one so nothing waits on IT.",
+      "photo": "12903030"
+    },
+    {
+      "title": "A who's who",
+      "hi": "who",
+      "icon": "users",
+      "points": [
+        "Names and photos of the team",
+        "Who does what",
+        "A buddy for their first month"
+      ],
+      "tip": "Pick a buddy who isn't their manager. It makes asking easier.",
+      "photo": "7580986"
+    },
+    {
+      "title": "Their first project",
+      "hi": "project",
+      "icon": "clipboard",
+      "points": [
+        "A small task they can finish in week one",
+        "What good looks like",
+        "When you'll check in"
+      ],
+      "tip": "An early win builds confidence faster than any induction.",
+      "photo": "12903030"
+    },
+    {
+      "title": "A few extras",
+      "hi": "extras",
+      "icon": "heart",
+      "points": [
+        "A company notebook and pen",
+        "Lunch with the team on day one",
+        "How to share feedback with you"
+      ],
+      "tip": "Small touches tell an intern they are part of the team.",
+      "photo": "7580986"
+    }
+  ],
+  "cta_title": "Welcoming an intern soon?",
+  "cta_hi": "intern",
+  "cta_icon": "heart",
+  "cta_sub": "Save this list for their first day.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "What to Put in an Intern Welcome Pack",
+  "captions": {
+    "linkedin": "A good welcome pack makes an intern's first day easy. What to include:\n\n1. A welcome letter from their manager and a plan for week one\n2. The practical bits: access, Wi-Fi, logins, hours\n3. A who's who of the team, plus a buddy\n4. A first project they can finish in week one\n5. A few extras: a notebook, lunch with the team, a way to share feedback\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "What to put in an intern welcome pack: 5 things that make day one easy. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#onboarding",
+      "#internships",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#onboarding",
+      "#internships",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a gift box with tags and ribbon: what to put in an intern welcome pack."
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "social-media-intern-job-description",
+  "query": "social media intern job description",
+  "world": "feed",
+  "kicker": "EMPLOYER GUIDE · TEMPLATES",
+  "title_pre": "Social Media Intern",
+  "title_hi": "Job Description",
+  "title_post": "",
+  "sub": "A ready-to-use template, section by section",
+  "badge": [
+    "5",
+    "SECTIONS"
+  ],
+  "unit": "section",
+  "cover_photo": "7243203",
+  "cover_inset": "7676494",
+  "steps": [
+    {
+      "title": "Role summary",
+      "hi": "summary",
+      "icon": "idcard",
+      "points": [
+        "Who you are and what you do",
+        "What the intern will help with",
+        "Where and when they will work"
+      ],
+      "tip": "Keep it to three lines. Candidates skim this part first.",
+      "photo": "7243203"
+    },
+    {
+      "title": "What they'll do",
+      "hi": "do",
+      "icon": "clipboard",
+      "points": [
+        "Plan and schedule posts across channels",
+        "Make short videos, graphics and captions",
+        "Reply to comments and track results"
+      ],
+      "tip": "List real weekly tasks, not 'manage all our social media'.",
+      "photo": "7676494"
+    },
+    {
+      "title": "Skills to ask for",
+      "hi": "Skills",
+      "icon": "star",
+      "points": [
+        "Clear writing and an eye for visuals",
+        "Basic design or video editing tools",
+        "Curiosity about trends and audiences"
+      ],
+      "tip": "Ask for a couple of sample posts instead of years of experience.",
+      "photo": "7243203"
+    },
+    {
+      "title": "What they'll learn",
+      "hi": "learn",
+      "icon": "chart",
+      "points": [
+        "Planning content for a real brand",
+        "Reading analytics and reporting",
+        "Working inside a marketing team"
+      ],
+      "tip": "Interns pick roles where they can grow, so spell it out.",
+      "photo": "7676494"
+    },
+    {
+      "title": "How to apply",
+      "hi": "apply",
+      "icon": "mail",
+      "points": [
+        "What to send: a CV and sample posts",
+        "The closing date",
+        "Who to contact with questions"
+      ],
+      "tip": "One link to work they're proud of says more than a cover letter.",
+      "photo": "7243203"
+    }
+  ],
+  "cta_title": "Got a social media role to fill?",
+  "cta_hi": "social media",
+  "cta_icon": "phone",
+  "cta_sub": "Copy this template, then post your role.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "Social Media Intern Job Description Template",
+  "captions": {
+    "linkedin": "Hiring a social media intern? Here's a job description template, section by section:\n\n1. Role summary: who you are, what they'll help with, where and when\n2. What they'll do: plan posts, make short videos and graphics, track results\n3. Skills to ask for: clear writing, an eye for visuals, curiosity about trends\n4. What they'll learn: content planning, analytics, working in a marketing team\n5. How to apply: a CV, sample posts and a closing date\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "Social media intern job description template, section by section. Save it for when you hire. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#socialmedia",
+      "#internships",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#socialmediaintern",
+      "#jobdescription",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a social media profile and posts: a social media intern job description template."
+}

@@ -844,6 +844,56 @@
       "lane": "edu_single",
       "week": "week26",
       "world": "splitcard"
+    },
+    {
+      "lane": "quote",
+      "week": "week27",
+      "world": "minimal"
+    },
+    {
+      "lane": "quote",
+      "week": "week27",
+      "world": "band"
+    },
+    {
+      "lane": "quote",
+      "week": "week27",
+      "world": "bubble"
+    },
+    {
+      "lane": "quote",
+      "week": "week27",
+      "world": "notebook"
+    },
+    {
+      "lane": "quote",
+      "week": "week27",
+      "world": "marquee"
+    },
+    {
+      "lane": "edu_carousel",
+      "week": "week27",
+      "world": "strip"
+    },
+    {
+      "lane": "edu_carousel",
+      "week": "week27",
+      "world": "cream"
+    },
+    {
+      "lane": "edu_carousel",
+      "week": "week27",
+      "world": "slate"
+    },
+    {
+      "lane": "edu_single",
+      "week": "week27",
+      "world": "memo"
+    },
+    {
+      "lane": "edu_single",
+      "week": "week27",
+      "world": "scorecard"
     }
   ]
 }

@@ -1,0 +1,95 @@
+{
+  "article": "an",
+  "role_line1": "Engineering",
+  "role_line2": "Intern",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Team briefing",
+      "body": "Start the day with the safety briefing.",
+      "target": [
+        458,
+        1195
+      ],
+      "card": [
+        22,
+        976,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Design a part",
+      "body": "Model a component in CAD.",
+      "target": [
+        466,
+        1037
+      ],
+      "card": [
+        820,
+        833,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Bench testing",
+      "body": "Test a motor with a multimeter.",
+      "target": [
+        474,
+        879
+      ],
+      "card": [
+        22,
+        691,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:00",
+      "title": "Inspect kit",
+      "body": "Check a machine on the shop floor.",
+      "target": [
+        498,
+        696
+      ],
+      "card": [
+        820,
+        526,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "16:30",
+      "title": "Write it up",
+      "body": "Log results while a part prints.",
+      "target": [
+        490,
+        538
+      ],
+      "card": [
+        22,
+        384,
+        250
+      ],
+      "accent": "coral"
+    }
+  ],
+  "tools": [
+    "SolidWorks",
+    "MATLAB",
+    "Excel"
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "cta": "Find engineering internships",
+  "title_width": 440
+}

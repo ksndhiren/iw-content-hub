@@ -512,3 +512,5 @@ from employer_guide_worlds_b import WORLDS_B  # noqa: E402
 WORLDS.update(WORLDS_B)
 from employer_guide_worlds_c import WORLDS_C  # noqa: E402
 WORLDS.update(WORLDS_C)
+from employer_guide_worlds_d import WORLDS_D  # noqa: E402
+WORLDS.update(WORLDS_D)

@@ -1,0 +1,95 @@
+{
+  "article": "a",
+  "role_line1": "Music",
+  "role_line2": "Intern",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Demo listening",
+      "body": "Listen through new tracks sent in.",
+      "target": [
+        543,
+        1260
+      ],
+      "card": [
+        22,
+        1034,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Plan a release",
+      "body": "Map out dates for the next single.",
+      "target": [
+        520,
+        1099
+      ],
+      "card": [
+        820,
+        889,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Studio session",
+      "body": "Help out at the mixing desk.",
+      "target": [
+        497,
+        938
+      ],
+      "card": [
+        22,
+        744,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:00",
+      "title": "Film content",
+      "body": "Shoot behind-the-scenes clips.",
+      "target": [
+        482,
+        754
+      ],
+      "card": [
+        820,
+        579,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "17:30",
+      "title": "Gig prep",
+      "body": "Set up merch and check the guest list.",
+      "target": [
+        581,
+        578
+      ],
+      "card": [
+        22,
+        420,
+        250
+      ],
+      "accent": "coral"
+    }
+  ],
+  "tools": [
+    "Logic Pro",
+    "Instagram",
+    "Excel"
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "cta": "Find music internships",
+  "title_width": 440
+}

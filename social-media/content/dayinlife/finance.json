@@ -1,0 +1,95 @@
+{
+  "article": "a",
+  "role_line1": "Finance",
+  "role_line2": "Intern",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Check the markets",
+      "body": "Scan the morning numbers and news.",
+      "target": [
+        428,
+        1275
+      ],
+      "card": [
+        22,
+        1048,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Build a model",
+      "body": "Update a spreadsheet forecast.",
+      "target": [
+        531,
+        1084
+      ],
+      "card": [
+        820,
+        876,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Team meeting",
+      "body": "Review results with the team.",
+      "target": [
+        524,
+        908
+      ],
+      "card": [
+        22,
+        717,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:00",
+      "title": "Prep a report",
+      "body": "Turn the numbers into charts.",
+      "target": [
+        528,
+        754
+      ],
+      "card": [
+        820,
+        579,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "16:30",
+      "title": "Present findings",
+      "body": "Walk a manager through the figures.",
+      "target": [
+        524,
+        616
+      ],
+      "card": [
+        22,
+        454,
+        250
+      ],
+      "accent": "coral"
+    }
+  ],
+  "tools": [
+    "Excel",
+    "PowerPoint",
+    "Bloomberg"
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "cta": "Find finance internships",
+  "title_width": 440
+}

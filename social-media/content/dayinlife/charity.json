@@ -1,0 +1,95 @@
+{
+  "article": "a",
+  "role_line1": "Charity",
+  "role_line2": "Intern",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Sort donations",
+      "body": "Unpack and sort donated items.",
+      "target": [
+        533,
+        1245
+      ],
+      "card": [
+        22,
+        1020,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Plan a campaign",
+      "body": "Map out the next fundraising push.",
+      "target": [
+        522,
+        1099
+      ],
+      "card": [
+        820,
+        889,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Run a stall",
+      "body": "Chat to visitors at a community event.",
+      "target": [
+        522,
+        938
+      ],
+      "card": [
+        22,
+        744,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:00",
+      "title": "Share the story",
+      "body": "Post updates from the food parcel team.",
+      "target": [
+        449,
+        793
+      ],
+      "card": [
+        820,
+        614,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "16:30",
+      "title": "Track the total",
+      "body": "Update the fundraising tracker.",
+      "target": [
+        664,
+        647
+      ],
+      "card": [
+        22,
+        482,
+        250
+      ],
+      "accent": "coral"
+    }
+  ],
+  "tools": [
+    "Canva",
+    "Excel",
+    "Mailchimp"
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "cta": "Find charity internships",
+  "title_width": 440
+}
