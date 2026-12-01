@@ -10139,5 +10139,785 @@
     "at": "2026-11-30T18:44:03.521614",
     "network": "facebook",
     "scheduleDate": "2026-12-01T08:00:00Z"
+  },
+  "week27-tue-employerguide:linkedin": {
+    "id": "iabqp7asmjPURaP48xbm",
+    "at": "2026-12-01T15:20:38.827618",
+    "network": "linkedin",
+    "scheduleDate": null
+  },
+  "week27-tue-employerguide:facebook": {
+    "id": "csjgxBkvD9h1ts5sy324",
+    "at": "2026-12-01T15:20:50.373570",
+    "network": "facebook",
+    "scheduleDate": null
+  },
+  "week27-tue-employerguide:gmb": {
+    "id": "NVqDCxWijRI7rsiOwVDK",
+    "at": "2026-12-01T15:20:58.465688",
+    "network": "gmb",
+    "scheduleDate": null
+  },
+  "week27-tue-employerguide:pinterest": {
+    "id": "RCV2nGwVEg4prSGm1RDI",
+    "at": "2026-12-01T15:21:03.399914",
+    "network": "pinterest",
+    "scheduleDate": null
+  },
+  "week27-tue-education:instagram": {
+    "id": "YsnlkSGJUhjRDUR84g4E",
+    "at": "2026-12-01T15:21:10.240230",
+    "network": "instagram",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:linkedin": {
+    "id": "QXaT1nVrzEFxyXlrCW26",
+    "at": "2026-12-01T15:21:14.027570",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:facebook": {
+    "id": "mjhRWRb4kTIadCkjiYFU",
+    "at": "2026-12-01T15:21:17.406649",
+    "network": "facebook",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:threads": {
+    "id": "1o5olyMjOxi118mQBwNk",
+    "at": "2026-12-01T15:21:20.901615",
+    "network": "threads",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:gmb": {
+    "id": "MJMVRrqx6nvAOa9blQR9",
+    "at": "2026-12-01T15:21:24.228449",
+    "network": "gmb",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:pinterest": {
+    "id": "sG4oGNe9TxYlpBOtCP7Q",
+    "at": "2026-12-01T15:21:27.033117",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:instagram:story": {
+    "id": "iZdSffbaFz90we8P9Spg",
+    "at": "2026-12-01T15:21:31.327782",
+    "network": "instagram",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-tue-education:facebook:story": {
+    "id": "gN7kmLMj55ac7tgIOsa5",
+    "at": "2026-12-01T15:21:34.611751",
+    "network": "facebook",
+    "scheduleDate": "2026-12-01T18:00:00Z"
+  },
+  "week27-sat-quote:instagram": {
+    "id": "PgtokORDBiBHqFqBoSG1",
+    "at": "2026-12-01T15:22:07.279963",
+    "network": "instagram",
+    "scheduleDate": "2026-12-05T20:00:00Z"
+  },
+  "week27-sat-quote:facebook": {
+    "id": "8LGLsqvndxk546uFlmTR",
+    "at": "2026-12-01T15:22:09.720689",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T20:00:00Z"
+  },
+  "week27-sat-quote:threads": {
+    "id": "eQsKreaNTkfafXKa1z25",
+    "at": "2026-12-01T15:22:11.883565",
+    "network": "threads",
+    "scheduleDate": "2026-12-05T20:00:00Z"
+  },
+  "week27-sat-quote:pinterest": {
+    "id": "DOBWBmhaVOjSuLxPSekX",
+    "at": "2026-12-01T15:22:18.956489",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-05T20:00:00Z"
+  },
+  "week27-sat-quote:instagram:story": {
+    "id": "Bvt11j2UXW3YsYeX5BCV",
+    "at": "2026-12-01T15:22:21.717755",
+    "network": "instagram",
+    "scheduleDate": "2026-12-05T20:00:00Z"
+  },
+  "week27-sat-quote:facebook:story": {
+    "id": "k3QDECJGDNbLBoVMrD8H",
+    "at": "2026-12-01T15:22:25.914765",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T20:00:00Z"
+  },
+  "week27-sat-education:instagram": {
+    "id": "4zkI06E0Kyji4wBQtu55",
+    "at": "2026-12-01T15:22:28.684558",
+    "network": "instagram",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:linkedin": {
+    "id": "e33CqnRVlgtf9359zgwd",
+    "at": "2026-12-01T15:22:32.926615",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:facebook": {
+    "id": "zcHrLQLb30GltYMHHYAp",
+    "at": "2026-12-01T15:22:35.745313",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:threads": {
+    "id": "Gz2KbWh1ryghQJw42OyY",
+    "at": "2026-12-01T15:22:38.374087",
+    "network": "threads",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:gmb": {
+    "id": "ALv7v1xAtHbqM8OqH4sK",
+    "at": "2026-12-01T15:22:41.354075",
+    "network": "gmb",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:pinterest": {
+    "id": "rKQcMsuCfPFyrLu4plbv",
+    "at": "2026-12-01T15:22:42.950360",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:instagram:story": {
+    "id": "bHkQUUBJoWez1g8IPKRJ",
+    "at": "2026-12-01T15:22:48.519379",
+    "network": "instagram",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-sat-education:facebook:story": {
+    "id": "HRWnvK0lxC6f3NdPs6jE",
+    "at": "2026-12-01T15:22:50.948720",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T13:30:00Z"
+  },
+  "week27-tue-quote:instagram": {
+    "id": "W8m8NWIz0CtVmeUL6yNX",
+    "at": "2026-12-01T15:22:53.825936",
+    "network": "instagram",
+    "scheduleDate": "2026-12-01T20:00:00Z"
+  },
+  "week27-tue-quote:facebook": {
+    "id": "eQjDcu4MUhZLH3tm8AAR",
+    "at": "2026-12-01T15:22:57.181424",
+    "network": "facebook",
+    "scheduleDate": "2026-12-01T20:00:00Z"
+  },
+  "week27-tue-quote:threads": {
+    "id": "KDhvLe7hvCu3qjlWh5PM",
+    "at": "2026-12-01T15:22:59.499050",
+    "network": "threads",
+    "scheduleDate": "2026-12-01T20:00:00Z"
+  },
+  "week27-tue-quote:pinterest": {
+    "id": "8onoXHXdxYS5u4pFaVAM",
+    "at": "2026-12-01T15:23:01.317230",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-01T20:00:00Z"
+  },
+  "week27-tue-quote:instagram:story": {
+    "id": "bcO9rs1L2MW0Lm1F5BH9",
+    "at": "2026-12-01T15:23:03.720480",
+    "network": "instagram",
+    "scheduleDate": "2026-12-01T20:00:00Z"
+  },
+  "week27-tue-quote:facebook:story": {
+    "id": "S8wr657pIc8lt87XCTVq",
+    "at": "2026-12-01T15:23:05.926837",
+    "network": "facebook",
+    "scheduleDate": "2026-12-01T20:00:00Z"
+  },
+  "week27-wed-quote:instagram": {
+    "id": "pnHwVuWnIPjzkxtfMhz9",
+    "at": "2026-12-01T15:23:09.331380",
+    "network": "instagram",
+    "scheduleDate": "2026-12-02T20:00:00Z"
+  },
+  "week27-wed-quote:facebook": {
+    "id": "uRqUxymBfDNaRG9o4AaC",
+    "at": "2026-12-01T15:23:13.429542",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T20:00:00Z"
+  },
+  "week27-wed-quote:threads": {
+    "id": "VlxZ3skJUUSrueyfB9fO",
+    "at": "2026-12-01T15:23:16.061205",
+    "network": "threads",
+    "scheduleDate": "2026-12-02T20:00:00Z"
+  },
+  "week27-wed-quote:pinterest": {
+    "id": "czkxcAE5SGhoxfbdAL02",
+    "at": "2026-12-01T15:23:18.242044",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-02T20:00:00Z"
+  },
+  "week27-wed-quote:instagram:story": {
+    "id": "omxORv94wnaLvkj7bzND",
+    "at": "2026-12-01T15:23:20.799550",
+    "network": "instagram",
+    "scheduleDate": "2026-12-02T20:00:00Z"
+  },
+  "week27-wed-quote:facebook:story": {
+    "id": "BcRj1tWEeNCC5PKXf6d6",
+    "at": "2026-12-01T15:23:23.659108",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T20:00:00Z"
+  },
+  "week27-wed-education:instagram": {
+    "id": "MY9KRLkgEmXOIayJONsa",
+    "at": "2026-12-01T15:23:27.048162",
+    "network": "instagram",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:linkedin": {
+    "id": "8cL93o3VYy2GkgWtS1ax",
+    "at": "2026-12-01T15:23:31.303050",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:facebook": {
+    "id": "eosYUOn7LLFeYxHqUMlY",
+    "at": "2026-12-01T15:23:34.204468",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:threads": {
+    "id": "xh9n1OTyBrmqqhXurBCy",
+    "at": "2026-12-01T15:23:37.747093",
+    "network": "threads",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:gmb": {
+    "id": "IYeuRCoD5BiDbnX8TGT9",
+    "at": "2026-12-01T15:23:40.460998",
+    "network": "gmb",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:pinterest": {
+    "id": "71DjgiyuR3wLuA3cUejh",
+    "at": "2026-12-01T15:23:42.410168",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:instagram:story": {
+    "id": "NSixOhkvJaRPCXCK7kCt",
+    "at": "2026-12-01T15:23:44.924612",
+    "network": "instagram",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-wed-education:facebook:story": {
+    "id": "5B6ZssNNJoSdvhPXpkFn",
+    "at": "2026-12-01T15:23:49.312596",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T13:30:00Z"
+  },
+  "week27-thu-quote:instagram": {
+    "id": "dhhnb1SA1fe1UaDbO3fR",
+    "at": "2026-12-01T15:23:52.751359",
+    "network": "instagram",
+    "scheduleDate": "2026-12-03T20:00:00Z"
+  },
+  "week27-thu-quote:facebook": {
+    "id": "Y2NOxPaXSFonvfnMwdHu",
+    "at": "2026-12-01T15:23:55.175435",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T20:00:00Z"
+  },
+  "week27-thu-quote:threads": {
+    "id": "SsNNv42RK2e0hPgAJNxl",
+    "at": "2026-12-01T15:23:57.359529",
+    "network": "threads",
+    "scheduleDate": "2026-12-03T20:00:00Z"
+  },
+  "week27-thu-quote:pinterest": {
+    "id": "kpr1ro2NF30AHxQsKA9T",
+    "at": "2026-12-01T15:23:59.154507",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-03T20:00:00Z"
+  },
+  "week27-thu-quote:instagram:story": {
+    "id": "XkENur4c65waYsQmHqry",
+    "at": "2026-12-01T15:24:02.466502",
+    "network": "instagram",
+    "scheduleDate": "2026-12-03T20:00:00Z"
+  },
+  "week27-thu-quote:facebook:story": {
+    "id": "ZemfQSMuGOYc6qzu5x3a",
+    "at": "2026-12-01T15:24:10.158942",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T20:00:00Z"
+  },
+  "week27-thu-education:instagram": {
+    "id": "2fNhd9k7eB7ZhSldwfMm",
+    "at": "2026-12-01T15:24:19.377518",
+    "network": "instagram",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:linkedin": {
+    "id": "3l4ebAwMhdzgPmQdcX9P",
+    "at": "2026-12-01T15:24:37.610741",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:facebook": {
+    "id": "yWI0Zb5iDbZz7huGvGcp",
+    "at": "2026-12-01T15:24:40.491358",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:threads": {
+    "id": "wfwsrBUlaAxSuCRn4rMv",
+    "at": "2026-12-01T15:24:48.356859",
+    "network": "threads",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:gmb": {
+    "id": "xH8TZ337z2bE4fgWBdtK",
+    "at": "2026-12-01T15:24:51.120590",
+    "network": "gmb",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:pinterest": {
+    "id": "iqGCxGXQrJt09OmBZu1a",
+    "at": "2026-12-01T15:24:53.689620",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:instagram:story": {
+    "id": "5F4PLTNP33x79krT1KRs",
+    "at": "2026-12-01T15:24:56.438775",
+    "network": "instagram",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-thu-education:facebook:story": {
+    "id": "hYYvcalbrfS3uPmgQHqU",
+    "at": "2026-12-01T15:24:59.392594",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T13:30:00Z"
+  },
+  "week27-fri-quote:instagram": {
+    "id": "XgCsUOKLZyq6vxK7Mdud",
+    "at": "2026-12-01T15:25:07.382543",
+    "network": "instagram",
+    "scheduleDate": "2026-12-04T20:00:00Z"
+  },
+  "week27-fri-quote:facebook": {
+    "id": "m37RJJm0Mq1OTZe84rUF",
+    "at": "2026-12-01T15:25:09.759576",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T20:00:00Z"
+  },
+  "week27-fri-quote:threads": {
+    "id": "jveXlkBres1AGdXYtSld",
+    "at": "2026-12-01T15:25:18.439099",
+    "network": "threads",
+    "scheduleDate": "2026-12-04T20:00:00Z"
+  },
+  "week27-fri-quote:pinterest": {
+    "id": "KE5lpjkMR76utMZsZKDy",
+    "at": "2026-12-01T15:25:20.217844",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-04T20:00:00Z"
+  },
+  "week27-fri-quote:instagram:story": {
+    "id": "wqEHJIIMWym0NOEjyUJk",
+    "at": "2026-12-01T15:25:27.030955",
+    "network": "instagram",
+    "scheduleDate": "2026-12-04T20:00:00Z"
+  },
+  "week27-fri-quote:facebook:story": {
+    "id": "awtwIa6lDzb6WwkCcK1c",
+    "at": "2026-12-01T15:25:31.058009",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T20:00:00Z"
+  },
+  "week27-fri-education:instagram": {
+    "id": "pJyQpaoB8msskwQ8PMJe",
+    "at": "2026-12-01T15:25:36.586796",
+    "network": "instagram",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:linkedin": {
+    "id": "moGV9ra4WE8ea5kIGrZ3",
+    "at": "2026-12-01T15:25:39.622215",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:facebook": {
+    "id": "C774hcNym6du7BeQdd3r",
+    "at": "2026-12-01T15:25:42.505112",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:threads": {
+    "id": "020vMRBUEyqaxNzdg6W1",
+    "at": "2026-12-01T15:25:46.153703",
+    "network": "threads",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:gmb": {
+    "id": "UbWo8kFMTeUiwXMoWQey",
+    "at": "2026-12-01T15:25:49.757467",
+    "network": "gmb",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:pinterest": {
+    "id": "SlGv1ocyy7SsGjDWIU9m",
+    "at": "2026-12-01T15:25:51.743605",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:instagram:story": {
+    "id": "X9tj3kmHk8McOhbpSs1S",
+    "at": "2026-12-01T15:25:56.046124",
+    "network": "instagram",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-fri-education:facebook:story": {
+    "id": "UpTuOvVIb9azCoBGuXS5",
+    "at": "2026-12-01T15:25:58.631803",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T13:30:00Z"
+  },
+  "week27-wed-employerguide:linkedin": {
+    "id": "Xu58tHSDmsjcOymYGuL5",
+    "at": "2026-12-01T15:26:06.694207",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-02T10:00:00Z"
+  },
+  "week27-wed-employerguide:facebook": {
+    "id": "Skzu1e1Rmlttn9Am8qju",
+    "at": "2026-12-01T15:26:10.214871",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T10:00:00Z"
+  },
+  "week27-wed-employerguide:gmb": {
+    "id": "bpQBZOlJZefKmAy4RZDG",
+    "at": "2026-12-01T15:26:13.759754",
+    "network": "gmb",
+    "scheduleDate": "2026-12-02T10:00:00Z"
+  },
+  "week27-wed-employerguide:pinterest": {
+    "id": "EOOaDCmFPZQzTDTI04yh",
+    "at": "2026-12-01T15:26:16.426191",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-02T10:00:00Z"
+  },
+  "week27-thu-employerguide:linkedin": {
+    "id": "6eXJRE5bczySN981AUj3",
+    "at": "2026-12-01T15:26:20.964223",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-03T10:00:00Z"
+  },
+  "week27-thu-employerguide:facebook": {
+    "id": "puBqs7qZZIm0FkgQgwrI",
+    "at": "2026-12-01T15:26:24.251667",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T10:00:00Z"
+  },
+  "week27-thu-employerguide:gmb": {
+    "id": "EUtPGd4WEQGfz2kr03b3",
+    "at": "2026-12-01T15:26:27.690389",
+    "network": "gmb",
+    "scheduleDate": "2026-12-03T10:00:00Z"
+  },
+  "week27-thu-employerguide:pinterest": {
+    "id": "Zb9OdLsQs7BJd3bFeEQM",
+    "at": "2026-12-01T15:26:30.245452",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-03T10:00:00Z"
+  },
+  "week27-fri-employerguide:linkedin": {
+    "id": "cXfWPi9S0Er0nUVYlxXz",
+    "at": "2026-12-01T15:26:39.658231",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-04T10:00:00Z"
+  },
+  "week27-fri-employerguide:facebook": {
+    "id": "gdBXdugP0tK5PxaVLfT8",
+    "at": "2026-12-01T15:26:43.419208",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T10:00:00Z"
+  },
+  "week27-fri-employerguide:gmb": {
+    "id": "Us3rPJu5qkkBV4jIFIsd",
+    "at": "2026-12-01T15:26:45.811581",
+    "network": "gmb",
+    "scheduleDate": "2026-12-04T10:00:00Z"
+  },
+  "week27-fri-employerguide:pinterest": {
+    "id": "pJBwCq9m5priuyODGosI",
+    "at": "2026-12-01T15:26:47.860073",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-04T10:00:00Z"
+  },
+  "week27-sat-employerguide:linkedin": {
+    "id": "2inFLvywUm81Im6hMoZY",
+    "at": "2026-12-01T15:26:52.736457",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-05T10:00:00Z"
+  },
+  "week27-sat-employerguide:facebook": {
+    "id": "St5etWemQOw9CLiQq6FK",
+    "at": "2026-12-01T15:26:56.528607",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T10:00:00Z"
+  },
+  "week27-sat-employerguide:gmb": {
+    "id": "VPvMkWRjpgPXEDUkoSET",
+    "at": "2026-12-01T15:26:58.684026",
+    "network": "gmb",
+    "scheduleDate": "2026-12-05T10:00:00Z"
+  },
+  "week27-sat-employerguide:pinterest": {
+    "id": "x2dBxkDVeCQRfcKvAE0C",
+    "at": "2026-12-01T15:27:02.394375",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-05T10:00:00Z"
+  },
+  "week27-tue-infographic:instagram": {
+    "id": "hpOyDdjWNYqCG8hsQ9sn",
+    "at": "2026-12-01T15:27:05.552663",
+    "network": "instagram",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:facebook": {
+    "id": "VilOepLiFKIBv2jGM1vy",
+    "at": "2026-12-01T15:27:08.469646",
+    "network": "facebook",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:linkedin": {
+    "id": "Iuv9XIVN5ygSglLGD3e0",
+    "at": "2026-12-01T15:27:20.711243",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:threads": {
+    "id": "RYZaCxvKSHOJtV5CoCxg",
+    "at": "2026-12-01T15:27:24.415758",
+    "network": "threads",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:gmb": {
+    "id": "JMKGgN9IQts2gRrygVjE",
+    "at": "2026-12-01T15:27:29.491896",
+    "network": "gmb",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:pinterest": {
+    "id": "CjdYgsWMl49VoQfclaF6",
+    "at": "2026-12-01T15:27:32.976080",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:instagram:story": {
+    "id": "TXmUk7XI0AYvuhofGfQU",
+    "at": "2026-12-01T15:27:36.187551",
+    "network": "instagram",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-tue-infographic:facebook:story": {
+    "id": "O70If5YUjo5ifQ6LGsJj",
+    "at": "2026-12-01T15:27:38.829414",
+    "network": "facebook",
+    "scheduleDate": "2026-12-01T16:30:00Z"
+  },
+  "week27-wed-infographic:instagram": {
+    "id": "S6Qxahn7MNll8AkEe3eU",
+    "at": "2026-12-01T15:27:41.942527",
+    "network": "instagram",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:facebook": {
+    "id": "wVcwp1j4bUZl5e0i224B",
+    "at": "2026-12-01T15:27:45.775536",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:linkedin": {
+    "id": "ijSPPPD7QXMmeayRbbiy",
+    "at": "2026-12-01T15:27:51.316166",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:threads": {
+    "id": "TCyyEm85da776Suda3zb",
+    "at": "2026-12-01T15:27:55.303919",
+    "network": "threads",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:gmb": {
+    "id": "2ujaVIq4q7C4nu7J7Kdx",
+    "at": "2026-12-01T15:27:58.341818",
+    "network": "gmb",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:pinterest": {
+    "id": "UgCF1DWst0T8VWAfR8ss",
+    "at": "2026-12-01T15:28:00.151603",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:instagram:story": {
+    "id": "1Dm2snZtm6OyhpklKWJc",
+    "at": "2026-12-01T15:28:02.780711",
+    "network": "instagram",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-wed-infographic:facebook:story": {
+    "id": "0dNEcFsSv66tN7bn6nys",
+    "at": "2026-12-01T15:28:05.363259",
+    "network": "facebook",
+    "scheduleDate": "2026-12-02T16:30:00Z"
+  },
+  "week27-thu-infographic:instagram": {
+    "id": "dwJMgTMOR05qHLiu1jg9",
+    "at": "2026-12-01T15:28:08.236621",
+    "network": "instagram",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:facebook": {
+    "id": "clF3SMLunwJhS3MgiVOT",
+    "at": "2026-12-01T15:28:15.658130",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:linkedin": {
+    "id": "B2PzTyjN4wRjXnbHN5vn",
+    "at": "2026-12-01T15:28:18.463064",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:threads": {
+    "id": "R7aIdZiyFu12GnBNsC9R",
+    "at": "2026-12-01T15:28:21.653052",
+    "network": "threads",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:gmb": {
+    "id": "5m5siMEc0sKu4OsRa6gf",
+    "at": "2026-12-01T15:28:26.811101",
+    "network": "gmb",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:pinterest": {
+    "id": "OBj1imt7cjFygubScSjL",
+    "at": "2026-12-01T15:28:28.232991",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:instagram:story": {
+    "id": "jhOUZFwXPR0gYLuvgCpZ",
+    "at": "2026-12-01T15:28:31.684212",
+    "network": "instagram",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-thu-infographic:facebook:story": {
+    "id": "8fk3YQdPjIR2ZiFp7LjF",
+    "at": "2026-12-01T15:28:36.086033",
+    "network": "facebook",
+    "scheduleDate": "2026-12-03T16:30:00Z"
+  },
+  "week27-fri-infographic:instagram": {
+    "id": "Nn0YQHaTBOlVapv3vMQ4",
+    "at": "2026-12-01T15:28:39.047463",
+    "network": "instagram",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:facebook": {
+    "id": "QESXvuS7zpd5z07ytCUo",
+    "at": "2026-12-01T15:28:43.573264",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:linkedin": {
+    "id": "i9jvkEKxdw4zuXGaeTik",
+    "at": "2026-12-01T15:28:49.798591",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:threads": {
+    "id": "oONCQf55JTdlnKpbXZ3s",
+    "at": "2026-12-01T15:28:54.950839",
+    "network": "threads",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:gmb": {
+    "id": "Lb55bdQhYL6VJYJAa123",
+    "at": "2026-12-01T15:28:57.426011",
+    "network": "gmb",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:pinterest": {
+    "id": "noowlEFurHLoMbiCj030",
+    "at": "2026-12-01T15:28:59.081894",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:instagram:story": {
+    "id": "Cgm9Q22yRhLydcpBnXVS",
+    "at": "2026-12-01T15:29:02.744268",
+    "network": "instagram",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-fri-infographic:facebook:story": {
+    "id": "tGF9m7SJpJNDcYKwir2v",
+    "at": "2026-12-01T15:29:05.941348",
+    "network": "facebook",
+    "scheduleDate": "2026-12-04T16:30:00Z"
+  },
+  "week27-sat-infographic:instagram": {
+    "id": "vFOrCVh3H7Y6H7FqWmd5",
+    "at": "2026-12-01T15:29:09.350571",
+    "network": "instagram",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:facebook": {
+    "id": "NmxzWBPX8GTJo5HVy4Dl",
+    "at": "2026-12-01T15:29:13.279039",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:linkedin": {
+    "id": "9HUAzPGos8D2nvVjrYu4",
+    "at": "2026-12-01T15:29:15.896072",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:threads": {
+    "id": "6I4cKvXKLCWraO2TLerN",
+    "at": "2026-12-01T15:29:18.498167",
+    "network": "threads",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:gmb": {
+    "id": "P3PZMfB3Uy5ejpbzNJ2y",
+    "at": "2026-12-01T15:29:21.146318",
+    "network": "gmb",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:pinterest": {
+    "id": "zTT93zOlPjzo5TxUyelU",
+    "at": "2026-12-01T15:29:22.866048",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:instagram:story": {
+    "id": "MSLLXWIwOMjkYLt4EgHa",
+    "at": "2026-12-01T15:29:25.786567",
+    "network": "instagram",
+    "scheduleDate": "2026-12-05T16:30:00Z"
+  },
+  "week27-sat-infographic:facebook:story": {
+    "id": "zY5p6I8DnZK8WF2PsrcM",
+    "at": "2026-12-01T15:29:28.865413",
+    "network": "facebook",
+    "scheduleDate": "2026-12-05T16:30:00Z"
   }
 }
