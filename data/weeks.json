@@ -15671,7 +15671,7 @@
       "id": "week27",
       "label": "Week 27",
       "weekCommencing": "2026-11-30",
-      "builtAt": 1796136010,
+      "builtAt": 1796137368,
       "posts": [
         {
           "id": "week27-sat-quote",
@@ -15683,7 +15683,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Ever felt the rush of doing something you truly love? That's the kind of blessedness Thomas Carlyle was talking about. Finding work that excites you is like discovering a hidden part of yourself. Let your work be your passion, and let passion shape your career. 🌟 Ready to find your perfect fit? Head over to www.internwise.co.uk to discover internships that resonate with your ambitions.",
           "hashtags": [
             "#careergoals",
@@ -15733,7 +15733,7 @@
             "slide_4.png",
             "slide_5.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Crafting a standout CV for internships can be challenging, but with the right focus, you can make a memorable impact. Highlight the skills and achievements that matter. Ensure your CV is clear and easy to read. Ready to get noticed? Head over to www.internwise.co.uk for more insights.",
           "hashtags": [
             "#internshipcv",
@@ -15806,7 +15806,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Feeling a bit stuck in your job hunt? Remember, as Emerson said, 'Nothing great was ever achieved without enthusiasm.' Let your passion guide you to roles that truly excite you. Explore opportunities that align with your interests at www.internwise.co.uk.",
           "hashtags": [
             "#careergoals",
@@ -15855,36 +15855,36 @@
             "slide_4.png",
             "slide_5.png"
           ],
-          "status": "in-review",
-          "caption": "Thinking AI can help you crack interviews? You're spot on. AI simulates real interview scenarios, helping you practise with precision. Personalised preparation is the key to boosting your confidence and performance. Plus, AI feedback fine-tunes your responses to perfection. Ready to make AI your interview ally? Visit www.internwise.co.uk for more insights.",
+          "status": "approved",
+          "caption": "AI can make interview prep a lot less daunting.\n\n1. Practise out loud with real interview questions\n2. Tailor every answer to the role and your experience\n3. Use the feedback to sharpen weak answers\n\nWant to try it? Graduatewise has an AI interview practice module that helps you build answers with confidence: graduatewise.com\n\nThen find your next internship at internwise.co.uk",
           "hashtags": [
-            "#aiinterviews",
-            "#jobhunt",
-            "#careertips",
-            "#gradjobs",
-            "#ukstudents"
+            "#interviewtips",
+            "#aiinterview",
+            "#graduatejobs",
+            "#internshipsuk",
+            "#graduatewise"
           ],
           "captions": {
-            "ig-fb": "Thinking AI can help you crack interviews? You're spot on. AI simulates real interview scenarios, helping you practise with precision. Personalised preparation is the key to boosting your confidence and performance. Plus, AI feedback fine-tunes your responses to perfection. Ready to make AI your interview ally? Visit www.internwise.co.uk for more insights.",
-            "linkedin": "Struggling with interviews despite using AI? It's time to change your approach. AI can simulate realistic interview scenarios, allowing you to practise effectively. Personalised preparation will enhance your confidence and performance. Use AI feedback to refine your answers further. Ready to make AI work for you? Find out more at internwise.co.uk.",
-            "x": "Failing interviews despite AI help? Learn to personalise and rehearse with AI for better results. Check internwise.co.uk."
+            "ig-fb": "AI can make interview prep a lot less daunting.\n\n1. Practise out loud with real interview questions\n2. Tailor every answer to the role and your experience\n3. Use the feedback to sharpen weak answers\n\nWant to try it? Graduatewise has an AI interview practice module that helps you build answers with confidence: graduatewise.com\n\nThen find your next internship at internwise.co.uk",
+            "linkedin": "Interviews get easier with practice, and AI makes that practice available any time.\n\nPractise out loud with real questions, tailor each answer to the role, and use the feedback to sharpen anything that sounds vague.\n\nGraduatewise's AI interview practice module is built for exactly this: graduatewise.com\n\nFind internships at internwise.co.uk",
+            "x": "Practise interviews out loud with AI feedback. Try Graduatewise's AI interview practice: graduatewise.com"
           },
           "hashtagsByPlatform": {
             "ig-fb": [
-              "#aiinterviews",
-              "#jobhunt",
-              "#careertips",
-              "#gradjobs",
-              "#ukstudents"
+              "#interviewtips",
+              "#aiinterview",
+              "#graduatejobs",
+              "#internshipsuk",
+              "#graduatewise"
             ],
             "linkedin": [
-              "#aiinterviews",
-              "#careerdevelopment",
-              "#graduatejobs"
+              "#interviewtips",
+              "#graduatejobs",
+              "#graduatewise"
             ],
             "x": [
-              "#aiinterviews",
-              "#careertips"
+              "#interviewtips",
+              "#graduatewise"
             ]
           },
           "onSlide": {
@@ -15894,22 +15894,22 @@
             "slides": [
               {
                 "tag": "Practice",
-                "title": "Simulate Interviews",
-                "body": "AI can create realistic scenarios for practice."
+                "title": "Practise Out Loud",
+                "body": "Rehearse real interview questions until your answers sound like you."
               },
               {
                 "tag": "Personalise",
-                "title": "Tailor Your Prep",
-                "body": "Personalised prep boosts your confidence and performance."
+                "title": "Tailor Every Answer",
+                "body": "Match each answer to the role and your own experience."
               },
               {
                 "tag": "Refine",
-                "title": "Get Feedback",
-                "body": "Use AI feedback to refine and improve your answers."
+                "title": "Practise with Graduatewise",
+                "body": "Its AI interview practice module helps you build answers with confidence."
               }
             ],
             "points": null,
-            "cta": "Use AI to personalise practice and land that interview call."
+            "cta": "Start practising with Graduatewise AI interviews at graduatewise.com."
           },
           "world": "cream",
           "poses": {
@@ -15927,7 +15927,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Being busy is one thing, but what are you busy about? Thoreau challenges us to focus our energy wisely. Are you putting your efforts where they matter most? Whether it's a career goal or a personal project, make sure your hard work is aligned with your passions and goals. Ready to channel your industrious nature into something meaningful? Discover internships that match your aspirations at www.internwise.co.uk.",
           "hashtags": [
             "#careerfocus",
@@ -15976,7 +15976,7 @@
             "slide_4.png",
             "slide_5.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Feeling lost in the world of graduate schemes? We’ve got your back! Discover how to decode scheme offerings for 2027 and find the perfect fit for your career path. Planning early can give you a significant advantage, as many schemes recruit a year in advance. Explore different sectors and align with your career goals. Ready to take control? Visit www.internwise.co.uk.",
           "hashtags": [
             "#graduateschemes",
@@ -16048,7 +16048,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Mark Twain had it right - doing the right thing isn't just about personal integrity. It's about standing out and making an impact. Whether you're in class, at work, or on a new career path, your choices shape the world around you. So, why not start with an internship that aligns with your values? Find internships that matter at www.internwise.co.uk.",
           "hashtags": [
             "#marktwainwisdom",
@@ -16093,7 +16093,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Struggling with your accounting cover letter? You're not alone! Crafting a standout letter can open doors to your dream job. Start with a strong opening that grabs attention. Highlight your accounting skills and showcase any relevant experience you have. Don't forget to mention any industry-specific software you're familiar with. Tailor your letter to each job to show employers you're serious. Ready to get started? Visit www.internwise.co.uk for more tips.",
           "hashtags": [
             "#accountingjobs",
@@ -16151,7 +16151,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Ever felt like pure motivation isn't enough? George Eliot reminds us that ambition needs a sidekick - that special something that sets you apart. Whether it's a unique skill or a fresh perspective, bringing more to the table can lead to incredible achievements. Ready to discover what makes you stand out? Find internships that match your aspirations at www.internwise.co.uk.",
           "hashtags": [
             "#aimhigh",
@@ -16196,7 +16196,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "caption": "Wondering how to enhance your LinkedIn profile as an MBA? Let’s dive into some practical tips to make your profile shine. First, highlight your leadership and strategic skills. These are key to standing out. Demonstrate your impact by discussing projects you led or contributed to. A professional photo and a compelling summary are non-negotiables. They set the tone for how potential employers and connections perceive you. Don’t forget to list relevant coursework to show your expertise in specific areas. With a well-crafted profile, you can attract the right opportunities. Ready to shine? Head to www.internwise.co.uk.",
           "hashtags": [
             "#mbalinkedin",
@@ -16348,7 +16348,7 @@
             "slide_6.png",
             "slide_7.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "10:00",
           "caption": "Where to advertise an internship: 5 places students and graduates actually look. Save it for your next hire. internwise.co.uk/employers",
           "hashtags": [
@@ -16395,7 +16395,7 @@
             "slide_6.png",
             "slide_7.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "10:00",
           "caption": "Social media intern job description template, section by section. Save it for when you hire. internwise.co.uk/employers",
           "hashtags": [
@@ -16442,7 +16442,7 @@
             "slide_6.png",
             "slide_7.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "10:00",
           "caption": "Internship vs graduate scheme: 5 checks to decide which your business should offer. internwise.co.uk/employers",
           "hashtags": [
@@ -16489,7 +16489,7 @@
             "slide_6.png",
             "slide_7.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "10:00",
           "caption": "What to put in an intern welcome pack: 5 things that make day one easy. internwise.co.uk/employers",
           "hashtags": [
@@ -16536,7 +16536,7 @@
             "slide_6.png",
             "slide_7.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "10:00",
           "caption": "Summer 2027 interns: your month-by-month hiring timeline, starting now. internwise.co.uk/employers",
           "hashtags": [
@@ -16577,7 +16577,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "16:30",
           "world": "dayinlife",
           "role": "architecture",
@@ -16623,7 +16623,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "16:30",
           "world": "dayinlife",
           "role": "charity",
@@ -16669,7 +16669,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "16:30",
           "world": "dayinlife",
           "role": "finance",
@@ -16715,7 +16715,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "16:30",
           "world": "dayinlife",
           "role": "engineering",
@@ -16761,7 +16761,7 @@
           "slides": [
             "slide_1.png"
           ],
-          "status": "in-review",
+          "status": "approved",
           "time": "16:30",
           "world": "dayinlife",
           "role": "music",
