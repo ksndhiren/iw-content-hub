@@ -15671,7 +15671,7 @@
       "id": "week27",
       "label": "Week 27",
       "weekCommencing": "2026-11-30",
-      "builtAt": 1796137368,
+      "builtAt": 1796175544,
       "posts": [
         {
           "id": "week27-sat-quote",
@@ -16796,6 +16796,50 @@
             ]
           },
           "altText": "Five floors of a cut-away building show one music industry intern's day from morning to evening: demo listening at 09:00; plan a release at 10:30; studio session at 12:00; film content at 14:00; gig prep at 17:30. Tools: Logic Pro, Instagram, Excel."
+        },
+        {
+          "id": "week27-thu-news",
+          "day": "Thu 3 Dec",
+          "lane": "news",
+          "title": "Rethink CVs for Online Job Applications",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "University graduates are facing a tough challenge in the UK job market. A coaching company reports that many are not prepared for the realities of online recruitment systems. Employers are seeing an average of 141 applications for each graduate vacancy. Many graduates are unaware of how to tailor their CVs for applicant tracking systems (ATS), which sift through applications before a human even sees them. \n\nUnderstanding how these digital systems work is crucial for anyone entering the job market. Your CV needs to be more than just a list of achievements and qualifications; it has to be formatted in a way that ATS can easily read and rank. \n\nFor students and recent graduates, gaining experience with the application process through internships can be a game-changer. These opportunities not only provide valuable work experience but also teach you how to present yourself effectively to potential employers. \n\nStart preparing now by refining your CV and seeking internships to boost your skills. Source: FE News.",
+          "hashtags": [
+            "#jobmarket",
+            "#graduatejobs",
+            "#cvtips",
+            "#internships",
+            "#careeradvice"
+          ],
+          "captions": {
+            "ig-fb": "University graduates are facing a tough challenge in the UK job market. A coaching company reports that many are not prepared for the realities of online recruitment systems. Employers are seeing an average of 141 applications for each graduate vacancy. Many graduates are unaware of how to tailor their CVs for applicant tracking systems (ATS), which sift through applications before a human even sees them. \n\nUnderstanding how these digital systems work is crucial for anyone entering the job market. Your CV needs to be more than just a list of achievements and qualifications; it has to be formatted in a way that ATS can easily read and rank. \n\nFor students and recent graduates, gaining experience with the application process through internships can be a game-changer. These opportunities not only provide valuable work experience but also teach you how to present yourself effectively to potential employers. \n\nStart preparing now by refining your CV and seeking internships to boost your skills. Source: FE News.",
+            "linkedin": "Graduates are entering a highly competitive job market and facing challenges with online recruitment systems. A recent report highlights the need for graduates to better understand how applicant tracking systems (ATS) work. On average, employers receive 141 applications per graduate role, making it essential for applicants to tailor their CVs specifically for these systems. \n\nThis is important because ATS often serve as the first gatekeeper in the recruitment process. If your CV isn't optimized for these systems, it might never be seen by a human recruiter. Graduates need to know how to format their CVs to improve their chances of landing an interview. \n\nInternships provide an excellent opportunity to learn about what employers look for and how to present yourself effectively. By participating in internships, students and graduates can gain valuable skills and insights that will help them stand out in the crowded job market. \n\nNow is the time to refine your CV and seek out internships to enhance your employability. Source: FE News.",
+            "x": "Many UK grads aren't prepared for online job applications. With 141 applications per role, tailored CVs for ATS are crucial. Internships help you learn what employers want and boost your job prospects. (Source: FE News)",
+            "threads": "UK grads face fierce competition with 141 applicants per job. Tailoring your CV for online systems is key. Internships offer a chance to learn what employers seek and refine your application skills. Visit www.internwise.co.uk for more."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#jobmarket",
+              "#graduatejobs",
+              "#cvtips",
+              "#internships",
+              "#careeradvice"
+            ],
+            "linkedin": [
+              "#jobmarket",
+              "#cvskills",
+              "#internships"
+            ],
+            "x": [
+              "#jobmarket",
+              "#cvtips"
+            ]
+          }
         }
       ]
     }
