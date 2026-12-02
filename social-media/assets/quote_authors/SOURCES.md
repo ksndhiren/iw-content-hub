@@ -52,3 +52,13 @@ Keep this file updated whenever a new quote-author portrait is added. Quote grap
 | Leo Tolstoy | `leo-tolstoy.jpg` | https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg | Public domain. Auto-added by quote_topup.py. |
 | Victor Hugo | `victor-hugo.jpg` | https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg | Public domain. Auto-added by quote_topup.py. |
 | Robert Louis Stevenson | `robert-louis-stevenson.jpg` | https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg | Public domain. Auto-added by quote_topup.py. |
+| Anton Chekhov | `anton-chekhov.jpg` | https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg | Public domain. Auto-added by quote_topup.py. |
+| Rudyard Kipling | `rudyard-kipling.jpg` | https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg | Public domain. Auto-added by quote_topup.py. |
+| H. G. Wells | `h-g-wells.jpg` | https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg | Public domain. Auto-added by quote_topup.py. |
+| Lewis Carroll | `lewis-carroll.jpg` | https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg | Public domain. Auto-added by quote_topup.py. |
+| Alan Turing | `alan-turing.jpg` | https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg | Public domain. Auto-added by quote_topup.py. |
+| Albert Einstein | `albert-einstein.jpg` | https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg | Public domain. Auto-added by quote_topup.py. |
+| Aristotle | `aristotle.jpg` | https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg | Public domain. Auto-added by quote_topup.py. |
+| Aesop | `aesop.jpg` | https://commons.wikimedia.org/wiki/File:Aesop_pushkin01.jpg | CC BY-SA 3.0, user:shakko. Auto-added by quote_topup.py. |
+| Horace | `horace.jpg` | https://commons.wikimedia.org/wiki/File:(contorniate_M%C3%A9daillon_Horace_Rome_(...)Horace_(0065-0008_btv1b11343890r_1_(cropped).jpg | Public domain. Auto-added by quote_topup.py. |
+| Ovid | `ovid.jpg` | https://commons.wikimedia.org/wiki/File:Ovid_by_an_anonymous_sculptor.jpg | CC BY-SA 4.0, Lucasaw. Auto-added by quote_topup.py. |
