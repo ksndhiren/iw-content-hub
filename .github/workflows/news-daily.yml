@@ -21,6 +21,11 @@ name: News - Day-Prior Build
 on:
   schedule:
     - cron: "0 6 * * *"       # 06:00 UTC daily; script skips weekend targets after the week18 catch-up
+    # Backup run. GitHub can delay scheduled runs by many hours: on 1 Dec 2026 the
+    # 06:00 run started at 01:37 the next day, built Thursday instead of Wednesday,
+    # and Wednesday got no news. Every run uses --skip-existing and catches up a
+    # missing "today", so extra runs are safe.
+    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -88,6 +93,30 @@ jobs:
           pip install -r automation/requirements-render.txt
           python -m playwright install --with-deps chromium
 
+      - name: Catch up today's news if it was never built
+        # A late or dropped run leaves today with no news post. Build it now (the
+        # day-prior rule is waived for this one case) and post it below.
+        id: catchup
+        if: github.event_name == 'schedule'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          IW_ALLOW_NEWS_NOT_DAY_PRIOR: "1"
+          IW_TEMP_WEEKEND_NEWS_UNTIL: "2026-10-04"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          set -o pipefail
+          TODAY=$(TZ=Europe/London date +%F)
+          if [ "$(TZ=Europe/London date +%u)" -ge 6 ]; then
+            echo "Weekend: no catch-up."
+            exit 0
+          fi
+          python social-media/tools/build_news_day.py --date "$TODAY" --skip-existing | tee /tmp/news_catchup.log
+
       - name: Build the day-prior news post
         id: build
         env:
@@ -112,6 +141,9 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.publish }}" != "true" ]; then
             EXTRA_ARGS+=(--status in-review)
           fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            EXTRA_ARGS+=(--skip-existing)   # the 15:00 backup run must not replace a scheduled story
+          fi
           if [ -n "${{ github.event.inputs.date }}" ]; then
             python social-media/tools/build_news_day.py --date "${{ github.event.inputs.date }}" "${EXTRA_ARGS[@]}" | tee /tmp/news.log
           else
@@ -119,7 +151,7 @@ jobs:
           fi
 
       - name: Commit and push built news to main
-        if: steps.build.outputs.pid != '' && (github.event_name != 'workflow_dispatch' || github.event.inputs.publish == 'true')
+        if: (steps.build.outputs.pid != '' || steps.catchup.outputs.pid != '') && (github.event_name != 'workflow_dispatch' || github.event.inputs.publish == 'true')
         run: |
           FILES="images data/weeks.json social-media/content/news_used.json social-media/content/news_image_used.json"
           if [ -z "$(git status --porcelain $FILES)" ]; then
@@ -133,6 +165,20 @@ jobs:
           git pull --rebase --autostash origin main
           git push origin HEAD:main
           echo "Pushed the day-prior news to the dashboard."
+
+      - name: Post the caught-up news (now, or at 08:00 if still before it)
+        if: steps.catchup.outputs.pid != ''
+        env:
+          AYRSHARE_API_KEY: ${{ secrets.AYRSHARE_API_KEY }}
+          AYRSHARE_ACTIVE_NETWORKS: instagram,facebook,linkedin,threads,gmb,pinterest
+        run: |
+          set -o pipefail
+          WHEN=()
+          if [ "$(TZ=Europe/London date +%H)" -lt 8 ]; then WHEN=(--schedule); fi
+          python social-media/tools/ayrshare_publish.py \
+            --week "${{ steps.catchup.outputs.wid }}" \
+            --only "${{ steps.catchup.outputs.pid }}" \
+            "${WHEN[@]}" --live | tee /tmp/news_catchup_post.log
 
       - name: Schedule the news post to Ayrshare (8am UK slot)
         id: schedule
@@ -156,7 +202,7 @@ jobs:
             --schedule --live | tee /tmp/news_schedule.log
 
       - name: Commit and push Ayrshare ledger if it changed
-        if: always() && steps.build.outputs.pid != '' && (github.event_name != 'workflow_dispatch' || github.event.inputs.publish == 'true')
+        if: always() && (steps.build.outputs.pid != '' || steps.catchup.outputs.pid != '') && (github.event_name != 'workflow_dispatch' || github.event.inputs.publish == 'true')
         run: |
           FILES="social-media/content/ayrshare_posted.json"
           if [ -z "$(git status --porcelain $FILES)" ]; then

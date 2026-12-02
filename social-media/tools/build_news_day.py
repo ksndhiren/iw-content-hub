@@ -178,6 +178,10 @@ def main():
     p.add_argument("--status", default="approved", choices=("approved", "in-review"),
                    help="dashboard status for the generated post (default approved; use in-review for dashboard-only review builds)")
     p.add_argument("--dry", action="store_true", help="plan only, no LLM/render/write")
+    p.add_argument("--skip-existing", action="store_true",
+                   help="do nothing if this day's news post already exists (lets the workflow run "
+                        "more than once a day, and catch up a missed day, without swapping out a "
+                        "story that is already scheduled)")
     args = p.parse_args()
 
     target = (datetime.date.fromisoformat(args.date) if args.date
@@ -192,6 +196,9 @@ def main():
 
     data = json.load(open(bw.WEEKS))
     week = next((w for w in data["weeks"] if w.get("id") == wid), None)
+    if args.skip_existing and any(pp.get("id") == pid for pp in (week or {}).get("posts", [])):
+        print(f"{pid} already exists; nothing to build.")
+        return
     existing_news = [pp.get("title", "") for pp in (week or {}).get("posts", [])
                      if pp.get("lane") == "news" and pp.get("id") != pid]
     existing_news += bw.posted_titles({"news"})

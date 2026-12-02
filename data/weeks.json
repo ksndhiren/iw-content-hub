@@ -15671,7 +15671,7 @@
       "id": "week27",
       "label": "Week 27",
       "weekCommencing": "2026-11-30",
-      "builtAt": 1796175544,
+      "builtAt": 1796214495,
       "posts": [
         {
           "id": "week27-sat-quote",
@@ -16838,6 +16838,50 @@
             "x": [
               "#jobmarket",
               "#cvtips"
+            ]
+          }
+        },
+        {
+          "id": "week27-wed-news",
+          "day": "Wed 2 Dec",
+          "lane": "news",
+          "title": "Rising Costs Impact Youth Hiring",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "Rising costs are putting the brakes on youth employment in the UK. A new report highlights that 60% of employers believe recent government initiatives won't make a difference in hiring young talent. Additionally, 96% of these employers are facing skills gaps. \n\nThis means that students and recent graduates might find it harder to secure those crucial first jobs, as employers are cautious about hiring. The gap between the skills graduates have and what employers need seems to be widening.\n\nBut there's hope. Internships can be a game-changer. They provide the real-world experience and skills that employers are looking for, making you a stronger candidate and helping you stand out in a crowded job market.\n\nSource: FE News.",
+          "hashtags": [
+            "#youthemployment",
+            "#ukjobs",
+            "#skillsgap",
+            "#internships",
+            "#jobmarket"
+          ],
+          "captions": {
+            "ig-fb": "Rising costs are putting the brakes on youth employment in the UK. A new report highlights that 60% of employers believe recent government initiatives won't make a difference in hiring young talent. Additionally, 96% of these employers are facing skills gaps. \n\nThis means that students and recent graduates might find it harder to secure those crucial first jobs, as employers are cautious about hiring. The gap between the skills graduates have and what employers need seems to be widening.\n\nBut there's hope. Internships can be a game-changer. They provide the real-world experience and skills that employers are looking for, making you a stronger candidate and helping you stand out in a crowded job market.\n\nSource: FE News.",
+            "linkedin": "The UK job market is under strain as rising costs affect youth employment. According to a recent report, 60% of employers believe that new government initiatives for youth employment won't impact their hiring practices. Furthermore, 96% of these employers have reported significant skills gaps among potential young hires.\n\nFor students and graduates, this scenario spells challenging times ahead. Despite government efforts, the lack of the right skills remains a critical barrier to landing those first jobs.\n\nInternships, however, can play a vital role in overcoming this hurdle. They offer practical experience, equipping you with the skills that employers are actively seeking. This makes you more competitive and better prepared for the job market.\n\nSource: FE News.",
+            "x": "Rising costs are stalling youth jobs in the UK. 60% of employers doubt new initiatives will help, with 96% citing skills gaps. Internships can bridge this gap by providing essential experience. (Source: FE News)",
+            "threads": "Rising costs hold back youth jobs as 60% of UK employers say new initiatives won't help hiring. With 96% citing skills gaps, internships can give you the experience and skills needed to stand out. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#youthemployment",
+              "#ukjobs",
+              "#skillsgap",
+              "#internships",
+              "#jobmarket"
+            ],
+            "linkedin": [
+              "#youthemployment",
+              "#skillsgap",
+              "#internships"
+            ],
+            "x": [
+              "#youthjobs",
+              "#skillsgap"
             ]
           }
         }
