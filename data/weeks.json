@@ -15671,7 +15671,7 @@
       "id": "week27",
       "label": "Week 27",
       "weekCommencing": "2026-11-30",
-      "builtAt": 1796214495,
+      "builtAt": 1796279818,
       "posts": [
         {
           "id": "week27-sat-quote",
@@ -16882,6 +16882,50 @@
             "x": [
               "#youthjobs",
               "#skillsgap"
+            ]
+          }
+        },
+        {
+          "id": "week27-fri-news",
+          "day": "Fri 4 Dec",
+          "lane": "news",
+          "title": "Creative Courses: Conformity vs Innovation",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "Creative courses in the UK are facing criticism for emphasizing conformity over creativity. The concern is that graduates are being trained to fit existing industry molds instead of being encouraged to bring innovation and fresh perspectives. \n\nWhy does this matter? In the fast-evolving creative sector, merely fitting in might not be enough. The industry thrives on new ideas and approaches, and graduates who can challenge norms and push boundaries are the ones who might lead the way. \n\nFor students and recent graduates, it's crucial to understand that while aligning with industry standards is important, so is nurturing your unique creative voice. Employers value innovation and fresh thinking, which can differentiate you in a competitive job market. \n\nOne practical takeaway? Consider internships as a way to apply your creative skills in a real-world setting. They can offer valuable insights into industry expectations and provide a platform to showcase your innovative ideas. Source: WonkHE.",
+          "hashtags": [
+            "#creativecareers",
+            "#innovation",
+            "#internships",
+            "#ukjobs",
+            "#graduateskills"
+          ],
+          "captions": {
+            "ig-fb": "Creative courses in the UK are facing criticism for emphasizing conformity over creativity. The concern is that graduates are being trained to fit existing industry molds instead of being encouraged to bring innovation and fresh perspectives. \n\nWhy does this matter? In the fast-evolving creative sector, merely fitting in might not be enough. The industry thrives on new ideas and approaches, and graduates who can challenge norms and push boundaries are the ones who might lead the way. \n\nFor students and recent graduates, it's crucial to understand that while aligning with industry standards is important, so is nurturing your unique creative voice. Employers value innovation and fresh thinking, which can differentiate you in a competitive job market. \n\nOne practical takeaway? Consider internships as a way to apply your creative skills in a real-world setting. They can offer valuable insights into industry expectations and provide a platform to showcase your innovative ideas. Source: WonkHE.",
+            "linkedin": "There's a growing concern that UK creative courses are too focused on making graduates conform to existing industry standards. This approach might be limiting their potential to innovate and reshape the market. \n\nFor the creative industry, which thrives on fresh ideas and innovation, this is a significant issue. Graduates who can bring new perspectives are crucial for driving progress and staying competitive. \n\nStudents and graduates should be aware that their unique creative insights are valuable. While understanding industry norms is important, your ability to think outside the box can set you apart. \n\nPractical experience, such as internships, can bridge the gap between education and the professional world. They provide a chance to apply your skills creatively and gain insights into industry operations. Source: WonkHE.",
+            "x": "UK creative courses may focus too much on conformity, limiting innovation. Graduates should be encouraged to reshape the market with fresh ideas. Internships can bridge the gap, offering real-world experience. (Source: WonkHE)",
+            "threads": "Creative courses in the UK are critiqued for promoting conformity over innovation. Graduates should bring fresh perspectives to reshape the market. Internships can bridge education and real-world application. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#creativecareers",
+              "#innovation",
+              "#internships",
+              "#ukjobs",
+              "#graduateskills"
+            ],
+            "linkedin": [
+              "#creativeindustries",
+              "#innovation",
+              "#graduateopportunities"
+            ],
+            "x": [
+              "#creativecareers",
+              "#innovation"
             ]
           }
         }
