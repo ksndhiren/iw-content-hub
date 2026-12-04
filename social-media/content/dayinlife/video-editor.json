@@ -1,0 +1,105 @@
+{
+  "article": "a",
+  "role_line1": "Video Editor",
+  "role_line2": "Intern",
+  "structure": "a tall vertical cutaway cross-section of a cosy, modern video production studio building in the centre of a portrait canvas, with a giant clapperboard and a film reel on its roof",
+  "character": "young video editing intern (a white man in his early 20s, curly ginger hair, freckles, green overshirt over a white T-shirt, headphones round his neck)",
+  "scenes": [
+    "he arrives with a coffee and copies footage from camera memory cards onto a hard drive at a small desk.",
+    "he logs and sorts clips on a big monitor showing abstract thumbnails and coloured bars.",
+    "he cuts a video on a timeline across two monitors, wearing headphones, with abstract coloured track blocks.",
+    "he colour-grades a shot at a desk with a grading control panel, the monitor showing an abstract landscape image.",
+    "he plays the finished edit for a producer and a client on a large screen in a small viewing room; dusk through the window."
+  ],
+  "props": "a giant film reel, a clapperboard, headphones, a camera on a tripod, memory cards, a play button shape, a coffee cup",
+  "tools": [
+    "Premiere Pro",
+    "DaVinci Resolve",
+    "Frame.io"
+  ],
+  "cta": "Find video editing internships",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Ingest footage",
+      "body": "Copy and back up the shoot files.",
+      "target": [
+        499,
+        1227
+      ],
+      "card": [
+        22,
+        1050,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Log the clips",
+      "body": "Sort and label the best takes.",
+      "target": [
+        483,
+        1045
+      ],
+      "card": [
+        820,
+        880,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Rough cut",
+      "body": "Build the story on the timeline.",
+      "target": [
+        483,
+        871
+      ],
+      "card": [
+        22,
+        720,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:30",
+      "title": "Colour and sound",
+      "body": "Grade shots and tidy the audio.",
+      "target": [
+        507,
+        696
+      ],
+      "card": [
+        820,
+        560,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "17:30",
+      "title": "Review screening",
+      "body": "Show the edit and note feedback.",
+      "accent": "coral",
+      "target": [
+        499,
+        538
+      ],
+      "card": [
+        22,
+        420,
+        250
+      ]
+    }
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "title_width": 440
+}

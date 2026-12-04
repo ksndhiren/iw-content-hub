@@ -794,7 +794,11 @@ def w_message_lab(copy, week_id='adhoc'):
              f"box-shadow:16px 16px 0 rgba(21,39,67,.14);border:8px solid #fff;'></div>"
              f"<div style='position:absolute;right:112px;top:370px;width:204px;height:50px;border-radius:25px;background:#fff;'></div>"
              f"<div style='position:absolute;right:104px;top:454px;width:218px;min-height:100px;border-radius:24px 24px 6px 24px;background:{AMBER};padding:18px;'>"
-             f"<div style=\"font-family:Inter;font-weight:950;font-size:24px;line-height:1.05;color:{NAVYT};\">Lead with proof, not a favour.</div></div>"
+             # Abstract text lines, not a fixed sentence: "Lead with proof, not a favour" printed on
+             # every topic in this world, even a thank-you email (week 28).
+             + "".join(f"<div style='height:12px;width:{w}%;border-radius:6px;background:{NAVYT};opacity:.55;margin:{m}px 0 0;'></div>"
+                       for w, m in ((92, 4), (78, 12), (55, 12)))
+             + "</div>"
              f"<div style='position:absolute;right:178px;top:604px;width:142px;height:44px;border-radius:22px;background:#fff;'></div>"
              f"<div style='position:absolute;right:106px;top:684px;width:214px;height:82px;border-radius:24px 24px 6px 24px;background:{GREEN};'></div>")
     pts = copy.get("points", [])[:3]

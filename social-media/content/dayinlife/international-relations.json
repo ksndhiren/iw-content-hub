@@ -1,0 +1,105 @@
+{
+  "article": "an",
+  "role_line1": "International",
+  "role_line2": "Relations Intern",
+  "structure": "a tall vertical cutaway cross-section of a grand but friendly embassy-style international affairs office building in the centre of a portrait canvas, with a giant globe and a row of plain coloured flags (no symbols) on its roof",
+  "character": "young international relations intern (a Middle Eastern man in his early 20s, short dark hair, neat beard, navy suit with no tie, satchel bag)",
+  "scenes": [
+    "he arrives with a coffee and reads the morning news on a tablet showing abstract lines, beside a wall map of the world.",
+    "he writes a short briefing note on a laptop at a desk piled with folders of abstract pages.",
+    "he takes notes at a round-table meeting with three diplomats from different backgrounds, small plain coloured flags on the table.",
+    "he helps set up a cultural event in a hall, placing chairs and a plain coloured banner with no writing.",
+    "he joins an evening video call with a team overseas on a big screen showing abstract faces in boxes; dusk through the window."
+  ],
+  "props": "a giant globe, a passport shape with a blank cover, plain coloured flags, a briefcase, a stack of folders, a fountain pen, a coffee cup",
+  "tools": [
+    "Word",
+    "Teams",
+    "Excel"
+  ],
+  "cta": "Find international relations internships",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "News round-up",
+      "body": "Scan the headlines for the team.",
+      "target": [
+        469,
+        1235
+      ],
+      "card": [
+        22,
+        1050,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Briefing note",
+      "body": "Summarise an issue in one page.",
+      "target": [
+        517,
+        1061
+      ],
+      "card": [
+        820,
+        880,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Policy meeting",
+      "body": "Take notes at a round-table.",
+      "target": [
+        469,
+        918
+      ],
+      "card": [
+        22,
+        720,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:30",
+      "title": "Event prep",
+      "body": "Set up for a cultural evening.",
+      "target": [
+        580,
+        760
+      ],
+      "card": [
+        820,
+        560,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "17:30",
+      "title": "Overseas call",
+      "body": "Join a video call with partners abroad.",
+      "accent": "coral",
+      "target": [
+        604,
+        570
+      ],
+      "card": [
+        22,
+        420,
+        250
+      ]
+    }
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "title_width": 440
+}

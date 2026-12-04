@@ -1,0 +1,103 @@
+{
+  "slug": "hr-intern-job-description",
+  "query": "hr intern job description",
+  "world": "recipe",
+  "kicker": "EMPLOYER GUIDE · HR",
+  "title_pre": "HR Intern",
+  "title_hi": "Job Description",
+  "title_post": "",
+  "sub": "The recipe for a clear advert",
+  "badge": [
+    "5",
+    "PARTS"
+  ],
+  "unit": "step",
+  "cover_photo": "5439447",
+  "cover_inset": "7845470",
+  "steps": [
+    {
+      "title": "Role summary",
+      "hi": "summary",
+      "icon": "idcard",
+      "points": [
+        "What your HR team does",
+        "What the intern will help with",
+        "Who they report to"
+      ],
+      "tip": "Keep it to three sentences.",
+      "photo": "5439447"
+    },
+    {
+      "title": "Recruitment tasks",
+      "hi": "Recruitment",
+      "icon": "magnifier",
+      "points": [
+        "Post adverts and screen CVs",
+        "Book in interviews",
+        "Keep candidates updated"
+      ],
+      "tip": "Name the tools they'll use, like your applicant tracking system.",
+      "photo": "7845470"
+    },
+    {
+      "title": "Onboarding support",
+      "hi": "Onboarding",
+      "icon": "clipboard",
+      "points": [
+        "Prepare welcome packs",
+        "Help run induction days",
+        "Collect new starter paperwork"
+      ],
+      "tip": "Onboarding makes a great first project for an HR intern.",
+      "photo": "5439447"
+    },
+    {
+      "title": "People projects",
+      "hi": "People",
+      "icon": "heart",
+      "points": [
+        "Help with staff surveys",
+        "Support wellbeing events",
+        "Update the staff handbook"
+      ],
+      "tip": "Give them one project they can own from start to finish.",
+      "photo": "7845470"
+    },
+    {
+      "title": "Skills you want",
+      "hi": "Skills",
+      "icon": "users",
+      "points": [
+        "Discretion with private information",
+        "Organised and good with detail",
+        "Friendly, clear communication"
+      ],
+      "tip": "Mention confidentiality training if you provide it.",
+      "photo": "5439447"
+    }
+  ],
+  "cta_title": "Hiring an HR intern?",
+  "cta_hi": "HR intern",
+  "cta_icon": "pen",
+  "cta_sub": "Copy this recipe for your advert.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "HR Intern Job Description: The 5-Part Recipe",
+  "captions": {
+    "linkedin": "Writing an HR intern job description? Here's the recipe:\n\n1. Role summary: your HR team, what they'll help with, who they report to\n2. Recruitment tasks: adverts, CV screening, interview scheduling\n3. Onboarding support: welcome packs, induction days, paperwork\n4. People projects: staff surveys, wellbeing events, the handbook\n5. Skills you want: discretion, organisation, clear communication\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "HR intern job description: the 5-part recipe for a clear advert. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#humanresources",
+      "#internships",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#hrinternship",
+      "#hiringinterns",
+      "#internships",
+      "#humanresources"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a recipe card on a gingham tablecloth: the five parts of an HR intern job description."
+}

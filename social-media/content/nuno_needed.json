@@ -1,28 +1,29 @@
 {
-  "week": "week27",
-  "generatedAt": "2026-12-01T13:30:17Z",
+  "week": "week28",
+  "generatedAt": "2026-12-04T13:39:41Z",
   "needByFamily": {
-    "dothis": 2,
-    "offers": 1
+    "howto": 1,
+    "offers": 1,
+    "phone": 1
   },
   "repeats": [
     {
-      "label": "education/strip/cta",
-      "cutout": "nuno_dothis_2",
-      "family": "dothis",
-      "week": "week27"
+      "label": "education/marker/cta",
+      "cutout": "nuno_howto_4",
+      "family": "howto",
+      "week": "week28"
     },
     {
-      "label": "education/cream/cta",
-      "cutout": "nuno_dothis_4",
-      "family": "dothis",
-      "week": "week27"
-    },
-    {
-      "label": "education/slate/cta",
-      "cutout": "nuno_offers_1",
+      "label": "education/flash/cta",
+      "cutout": "nuno_offers_4",
       "family": "offers",
-      "week": "week27"
+      "week": "week28"
+    },
+    {
+      "label": "education/midnight/cta",
+      "cutout": "nuno_phone_2",
+      "family": "phone",
+      "week": "week28"
     }
   ]
 }

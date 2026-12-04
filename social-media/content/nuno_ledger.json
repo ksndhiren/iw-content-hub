@@ -1059,6 +1059,36 @@
       "cutout": "nuno_offers_1",
       "week": "week27",
       "date": "2026-12-01"
+    },
+    {
+      "cutout": "nuno_cv",
+      "week": "week28",
+      "date": "2026-12-04"
+    },
+    {
+      "cutout": "nuno_howto_4",
+      "week": "week28",
+      "date": "2026-12-04"
+    },
+    {
+      "cutout": "nuno_interview_door",
+      "week": "week28",
+      "date": "2026-12-04"
+    },
+    {
+      "cutout": "nuno_offers_4",
+      "week": "week28",
+      "date": "2026-12-04"
+    },
+    {
+      "cutout": "nuno_cv_4",
+      "week": "week28",
+      "date": "2026-12-04"
+    },
+    {
+      "cutout": "nuno_phone_2",
+      "week": "week28",
+      "date": "2026-12-04"
     }
   ]
 }

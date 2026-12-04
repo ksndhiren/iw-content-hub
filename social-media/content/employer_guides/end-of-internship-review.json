@@ -1,0 +1,103 @@
+{
+  "slug": "end-of-internship-review",
+  "query": "intern end of internship review",
+  "world": "reportcard",
+  "kicker": "EMPLOYER GUIDE · REVIEWS",
+  "title_pre": "How to Run an",
+  "title_hi": "End-of-Internship Review",
+  "title_post": "",
+  "sub": "5 parts of a review that helps them, and you",
+  "badge": [
+    "5",
+    "PARTS"
+  ],
+  "unit": "part",
+  "cover_photo": "601170",
+  "cover_inset": "4623517",
+  "steps": [
+    {
+      "title": "Look back at goals",
+      "hi": "goals",
+      "icon": "target",
+      "points": [
+        "Revisit the goals set in week one",
+        "Note which they met",
+        "Talk about what changed"
+      ],
+      "tip": "Send the goals beforehand so they can prepare.",
+      "photo": "601170"
+    },
+    {
+      "title": "Celebrate the wins",
+      "hi": "wins",
+      "icon": "star",
+      "points": [
+        "Name two or three real achievements",
+        "Use examples from their work",
+        "Say what impact it had"
+      ],
+      "tip": "Specific praise is what they will quote in interviews.",
+      "photo": "4623517"
+    },
+    {
+      "title": "Talk about growth",
+      "hi": "growth",
+      "icon": "chart",
+      "points": [
+        "Pick one or two skills to build",
+        "Keep it constructive",
+        "Suggest how to practise"
+      ],
+      "tip": "Frame it as what to do next, not what went wrong.",
+      "photo": "601170"
+    },
+    {
+      "title": "Ask for their feedback",
+      "hi": "feedback",
+      "icon": "mail",
+      "points": [
+        "What worked about the internship",
+        "What could be better",
+        "What they'd tell the next intern"
+      ],
+      "tip": "Their answers make your next programme stronger.",
+      "photo": "4623517"
+    },
+    {
+      "title": "Agree next steps",
+      "hi": "next steps",
+      "icon": "rocket",
+      "points": [
+        "Offer a reference or recommendation",
+        "Talk about future roles",
+        "Agree how to keep in touch"
+      ],
+      "tip": "Your best future hire may be the intern leaving today.",
+      "photo": "601170"
+    }
+  ],
+  "cta_title": "Intern finishing soon?",
+  "cta_hi": "Intern",
+  "cta_icon": "clipboard",
+  "cta_sub": "Use this as your review checklist.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "How to Run an End-of-Internship Review",
+  "captions": {
+    "linkedin": "An end-of-internship review is the last impression an intern takes away. Cover these five parts:\n\n1. Look back at the goals set in week one\n2. Celebrate the wins with real examples\n3. Talk about growth: one or two skills to build next\n4. Ask for their feedback on the internship\n5. Agree next steps: a reference, future roles, keeping in touch\n\nYour best future hire may be the intern leaving today.\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "How to run an end-of-internship review: 5 parts that help them, and you. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#internships",
+      "#feedback",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#internships",
+      "#feedback",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a school report card: five parts of an end-of-internship review."
+}

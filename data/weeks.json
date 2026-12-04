@@ -16930,6 +16930,1048 @@
           }
         }
       ]
+    },
+    {
+      "id": "week28",
+      "label": "Week 28",
+      "weekCommencing": "2026-12-07",
+      "builtAt": 1796398614,
+      "posts": [
+        {
+          "id": "week28-mon-quote",
+          "day": "Mon 7 Dec",
+          "lane": "quote",
+          "title": "Quote: Aesop",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Aesop knew a thing or two about pacing yourself. In the race of life, it's not always the speed that matters, but the consistency of your efforts. Whether you're eyeing that dream internship or gearing up for graduation, remember to keep moving forward, one step at a time. 🌟 Explore internships at www.internwise.co.uk and find your steady path.",
+          "hashtags": [
+            "#careerwisdom",
+            "#internships",
+            "#steadyprogress",
+            "#futureready",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Aesop knew a thing or two about pacing yourself. In the race of life, it's not always the speed that matters, but the consistency of your efforts. Whether you're eyeing that dream internship or gearing up for graduation, remember to keep moving forward, one step at a time. 🌟 Explore internships at www.internwise.co.uk and find your steady path.",
+            "linkedin": "Aesop's wisdom still holds true: 'Slow and steady wins the race.' In your career journey, consistent effort often leads to success. Whether you're seeking an internship or a graduate role, patience and persistence are key ingredients. Keep pushing forward at your own pace. Discover opportunities at internwise.co.uk.",
+            "x": "In your career race, remember Aesop: 'Slow and steady wins the race.' Keep moving, stay consistent. Explore opportunities at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careerwisdom",
+              "#internships",
+              "#steadyprogress",
+              "#futureready",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#careeradvice",
+              "#internshipopportunities",
+              "#professionalgrowth"
+            ],
+            "x": [
+              "#careertips",
+              "#internwise"
+            ]
+          },
+          "quoteId": "q071",
+          "world": "split"
+        },
+        {
+          "id": "week28-mon-education",
+          "day": "Mon 7 Dec",
+          "lane": "education",
+          "title": "Prove Your Work Ethic",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Writing 'hard-working' on your CV doesn't cut it. Employers need evidence, not adjectives. Replace vague claims with solid examples. Show them how you balanced university with a part-time job. Use action verbs to highlight your achievements and demonstrate your reliability. \n\nReady to revamp your CV? Visit www.internwise.co.uk.",
+          "hashtags": [
+            "#cvtips",
+            "#jobhunt",
+            "#graduatesuccess",
+            "#careeradvice",
+            "#workethic"
+          ],
+          "captions": {
+            "ig-fb": "Writing 'hard-working' on your CV doesn't cut it. Employers need evidence, not adjectives. Replace vague claims with solid examples. Show them how you balanced university with a part-time job. Use action verbs to highlight your achievements and demonstrate your reliability. \n\nReady to revamp your CV? Visit www.internwise.co.uk.",
+            "linkedin": "Your CV should be more than just a list of buzzwords. Replace 'hard-working' with real evidence of your skills. Show how you balanced studies with a part-time job or led a project to success. Use action verbs to highlight your achievements. Prove your work ethic through examples, not adjectives. Elevate your CV today at internwise.co.uk.",
+            "x": "Drop 'hard-working' from your CV. Use action verbs and examples to prove your reliability. Make every word count at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#cvtips",
+              "#jobhunt",
+              "#graduatesuccess",
+              "#careeradvice",
+              "#workethic"
+            ],
+            "linkedin": [
+              "#cvwriting",
+              "#careergrowth",
+              "#graduateadvice"
+            ],
+            "x": [
+              "#cvtips",
+              "#careeradvice"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "CV Tips",
+            "headline": "Prove Your Work Ethic",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Avoid Cliches",
+                "title": "Ditch 'Hard-Working'",
+                "body": "Recruiters skip generic words. Show your qualities instead."
+              },
+              {
+                "tag": "Show Reliability",
+                "title": "Balance Study & Work",
+                "body": "Juggle studies with a job? That's reliability in action!"
+              },
+              {
+                "tag": "Use Action Verbs",
+                "title": "Focus on Outcomes",
+                "body": "Describe achievements using action verbs to show commitment."
+              }
+            ],
+            "points": null,
+            "cta": "Translate your skills into stories that prove your reliability."
+          },
+          "world": "marker",
+          "poses": {
+            "cover": "nuno_cv",
+            "cta": "nuno_howto_4"
+          }
+        },
+        {
+          "id": "week28-tue-quote",
+          "day": "Tue 8 Dec",
+          "lane": "quote",
+          "title": "Quote: Horace",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Feeling stuck at the starting line? Remember, starting is half the battle! 🌟 Horace reminds us that daring to begin is the first step to wisdom. If you're ready to kick off your career with a meaningful internship, we're here to help. Explore opportunities and take that first step at www.internwise.co.uk.",
+          "hashtags": [
+            "#careerstart",
+            "#internshipjourney",
+            "#wisdom",
+            "#beginnow",
+            "#internwiseuk"
+          ],
+          "captions": {
+            "ig-fb": "Feeling stuck at the starting line? Remember, starting is half the battle! 🌟 Horace reminds us that daring to begin is the first step to wisdom. If you're ready to kick off your career with a meaningful internship, we're here to help. Explore opportunities and take that first step at www.internwise.co.uk.",
+            "linkedin": "Horace said it best: 'He who has begun has half done. Dare to be wise; begin!' Starting something new can be daunting, but it's also where the magic happens. If you're ready to embark on your career journey, we're here to support you with a range of internships and graduate roles. Start your journey today at internwise.co.uk.",
+            "x": "Starting is half the battle! Horace's wisdom reminds us to dare and begin. Ready to start your career? Find opportunities at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careerstart",
+              "#internshipjourney",
+              "#wisdom",
+              "#beginnow",
+              "#internwiseuk"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internshipopportunities",
+              "#beginyourjourney"
+            ],
+            "x": [
+              "#careerjourney",
+              "#internshipstart"
+            ]
+          },
+          "quoteId": "q072",
+          "world": "stamp"
+        },
+        {
+          "id": "week28-tue-education",
+          "day": "Tue 8 Dec",
+          "lane": "education",
+          "title": "Answering Mistake Questions",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Facing the dreaded 'Tell me about a mistake' question in interviews? Don't sweat it. Here's how to turn a potential stumbling block into a stepping stone.\n\n1️⃣ Be honest and open about a real mistake. Interviewers value sincerity and learning, not perfection.\n\n2️⃣ Choose a small, real error: something manageable, not catastrophic. Avoid the trap of trying to disguise strengths as weaknesses.\n\n3️⃣ Focus on the fix. Spend most of your answer on how you corrected the mistake and the new habit you've developed as a result.\n\nRemember, it's not about the mistake itself, but how you handle it and grow from it.\n\nCheck out more tips at www.internwise.co.uk.",
+          "hashtags": [
+            "#interviewtips",
+            "#careergrowth",
+            "#honesty",
+            "#learnfrommistakes",
+            "#jobinterviews"
+          ],
+          "captions": {
+            "ig-fb": "Facing the dreaded 'Tell me about a mistake' question in interviews? Don't sweat it. Here's how to turn a potential stumbling block into a stepping stone.\n\n1️⃣ Be honest and open about a real mistake. Interviewers value sincerity and learning, not perfection.\n\n2️⃣ Choose a small, real error: something manageable, not catastrophic. Avoid the trap of trying to disguise strengths as weaknesses.\n\n3️⃣ Focus on the fix. Spend most of your answer on how you corrected the mistake and the new habit you've developed as a result.\n\nRemember, it's not about the mistake itself, but how you handle it and grow from it.\n\nCheck out more tips at www.internwise.co.uk.",
+            "linkedin": "The 'Tell me about a mistake you made' question can feel like a trap, but it's actually an opportunity. Here's how to tackle it:\n\n1. Be honest about a real, small mistake. Interviewers are looking for sincerity and growth, not perfection.\n\n2. Avoid choosing a disguised strength. Pick a genuine error: something you learned from and improved upon.\n\n3. Emphasise your solution and the habit you built from the experience. This shows resilience and adaptability.\n\nBy owning your mistakes, you demonstrate your ability to learn and grow. Discover more at internwise.co.uk.",
+            "x": "Mistakes happen. Here's how to talk about them in interviews: be honest, choose a real error, and focus on the fix. internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#interviewtips",
+              "#careergrowth",
+              "#honesty",
+              "#learnfrommistakes",
+              "#jobinterviews"
+            ],
+            "linkedin": [
+              "#interviewtips",
+              "#careerdevelopment",
+              "#growthmindset"
+            ],
+            "x": [
+              "#interviewtips",
+              "#careergrowth"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Interview Tips",
+            "headline": "Answering Mistake Questions",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Why They Ask",
+                "title": "Honesty & Growth",
+                "body": "Interviewers want to see honesty and learning, not to catch you out."
+              },
+              {
+                "tag": "Pick Wisely",
+                "title": "A Real Mistake",
+                "body": "Choose a small, real error - not a disaster or a disguised strength."
+              },
+              {
+                "tag": "The Fix",
+                "title": "What You Learned",
+                "body": "Focus on how you fixed it and the habit you built from it."
+              }
+            ],
+            "points": null,
+            "cta": "Own your mistakes and show your growth in interviews."
+          },
+          "world": "flash",
+          "poses": {
+            "cover": "nuno_interview_door",
+            "cta": "nuno_offers_4"
+          }
+        },
+        {
+          "id": "week28-wed-quote",
+          "day": "Wed 9 Dec",
+          "lane": "quote",
+          "title": "Quote: H. G. Wells",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Feeling like you stumbled? H. G. Wells reminds us that every fall is just a chance to rise stronger. Take it one step at a time and keep moving forward. Explore opportunities to learn and grow professionally. Start your journey with us at www.internwise.co.uk.",
+          "hashtags": [
+            "#careerjourney",
+            "#internship",
+            "#growthmindset",
+            "#resilience",
+            "#standuptoday"
+          ],
+          "captions": {
+            "ig-fb": "Feeling like you stumbled? H. G. Wells reminds us that every fall is just a chance to rise stronger. Take it one step at a time and keep moving forward. Explore opportunities to learn and grow professionally. Start your journey with us at www.internwise.co.uk.",
+            "linkedin": "H. G. Wells beautifully captures the resilience we all need: 'If you fell down yesterday, stand up today.' It's a reminder that every setback is a setup for a comeback. Whether you're just starting out or looking for new challenges, there are plenty of opportunities waiting for you. Discover internships and graduate roles to kickstart your career journey at internwise.co.uk.",
+            "x": "H. G. Wells said, 'If you fell down yesterday, stand up today.' Embrace resilience and keep moving forward. Find your next career step at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careerjourney",
+              "#internship",
+              "#growthmindset",
+              "#resilience",
+              "#standuptoday"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internships",
+              "#resilience"
+            ],
+            "x": [
+              "#resilience",
+              "#careergrowth"
+            ]
+          },
+          "quoteId": "q066",
+          "world": "manifesto"
+        },
+        {
+          "id": "week28-wed-education",
+          "day": "Wed 9 Dec",
+          "lane": "education",
+          "title": "References on Your CV: Do's and Don'ts",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Should you include references on your CV? Here's what you need to know. Most UK CVs simply state 'References available on request' - it's a smart space-saver. Choose referees like a tutor or manager who truly know your work. Always get their permission and keep them in the loop about the roles you're eyeing. \n\nSet your CV up for success with these tips. www.internwise.co.uk",
+          "hashtags": [
+            "#cvtips",
+            "#jobhunt",
+            "#careeradvice",
+            "#ukjobs",
+            "#graduates"
+          ],
+          "captions": {
+            "ig-fb": "Should you include references on your CV? Here's what you need to know. Most UK CVs simply state 'References available on request' - it's a smart space-saver. Choose referees like a tutor or manager who truly know your work. Always get their permission and keep them in the loop about the roles you're eyeing. \n\nSet your CV up for success with these tips. www.internwise.co.uk",
+            "linkedin": "References on a CV can be tricky. Many UK CVs opt for 'References available on request' to keep things concise. Select referees who are familiar with your work, such as a tutor, manager, or placement supervisor. Always ask for their permission and inform them about the roles you're applying for. Keep your CV polished and professional with these insights. internwise.co.uk",
+            "x": "Should references be on your CV? Use 'References available on request'. Pick referees who know your work, and always ask them first. internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#cvtips",
+              "#jobhunt",
+              "#careeradvice",
+              "#ukjobs",
+              "#graduates"
+            ],
+            "linkedin": [
+              "#cvtips",
+              "#careeradvice",
+              "#ukjobs"
+            ],
+            "x": [
+              "#cvtips",
+              "#ukjobs"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "CV Tips",
+            "headline": "References on Your CV: Do's and Don'ts",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Space Saver",
+                "title": "'References on Request'",
+                "body": "Save space by noting 'References available on request'."
+              },
+              {
+                "tag": "Right Referees",
+                "title": "Who to Choose",
+                "body": "Pick a tutor, manager, or supervisor who knows your work well."
+              },
+              {
+                "tag": "Ask First",
+                "title": "Permission is Key",
+                "body": "Always ask referees first and share the job details with them."
+              }
+            ],
+            "points": null,
+            "cta": "Keep your CV tidy and ready with the right references."
+          },
+          "world": "midnight",
+          "poses": {
+            "cover": "nuno_cv_4",
+            "cta": "nuno_phone_2"
+          }
+        },
+        {
+          "id": "week28-thu-quote",
+          "day": "Thu 10 Dec",
+          "lane": "quote",
+          "title": "Quote: Anton Chekhov",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Life isn't just about the sunny days. Anton Chekhov reminds us that the lessons we learn from setbacks are just as valuable. So, when things don't go as planned, remember it's all part of the journey. Embrace those 'minuses' and grow. Ready to start your learning journey with an internship? Check out the opportunities at www.internwise.co.uk.",
+          "hashtags": [
+            "#lifelessons",
+            "#growthmindset",
+            "#internships",
+            "#careerdevelopment",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Life isn't just about the sunny days. Anton Chekhov reminds us that the lessons we learn from setbacks are just as valuable. So, when things don't go as planned, remember it's all part of the journey. Embrace those 'minuses' and grow. Ready to start your learning journey with an internship? Check out the opportunities at www.internwise.co.uk.",
+            "linkedin": "Anton Chekhov once said, 'We learn about life not from pluses alone, but from minuses as well.' Embrace the challenges and setbacks you encounter: they're invaluable teachers. Each experience, whether positive or negative, helps shape your career path and personal growth. Ready to explore new opportunities and learn through experience? Visit internwise.co.uk.",
+            "x": "Anton Chekhov's wisdom: 'We learn about life not from pluses alone, but from minuses as well.' Embrace every challenge as a chance to grow. internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#lifelessons",
+              "#growthmindset",
+              "#internships",
+              "#careerdevelopment",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#careergrowth",
+              "#lifelessons",
+              "#internwise"
+            ],
+            "x": [
+              "#lifelessons",
+              "#careergrowth"
+            ]
+          },
+          "quoteId": "q064",
+          "world": "paper"
+        },
+        {
+          "id": "week28-thu-education",
+          "day": "Thu 10 Dec",
+          "lane": "education",
+          "title": "Essential Skills for Engineers",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Applying for engineering internships? Don't just list skills: prove them. Employers want to see the real tools you've used, like CAD software or MATLAB. Make sure to link each skill to a project, module, or placement where you applied it. Group similar skills together so they catch a recruiter's eye quickly. This strategy makes your CV stand out, showing you're not just capable but experienced. Head to www.internwise.co.uk to find engineering roles where you can apply these skills.",
+          "hashtags": [
+            "#engineeringcv",
+            "#internships",
+            "#careertips",
+            "#graduatejobs",
+            "#engineeringskills"
+          ],
+          "captions": {
+            "ig-fb": "Applying for engineering internships? Don't just list skills: prove them. Employers want to see the real tools you've used, like CAD software or MATLAB. Make sure to link each skill to a project, module, or placement where you applied it. Group similar skills together so they catch a recruiter's eye quickly. This strategy makes your CV stand out, showing you're not just capable but experienced. Head to www.internwise.co.uk to find engineering roles where you can apply these skills.",
+            "linkedin": "Engineering employers are on the lookout for candidates who can prove their skills. It's not enough to list abilities; you need to show where you've used them. Mention specific tools like CAD, MATLAB, or Python, and connect these to relevant projects, modules, or work placements. Organise your skills by type (software, hardware or analytical) to ensure recruiters can easily see your strengths. This approach will make your CV distinctive and compelling. Visit internwise.co.uk to find your next engineering internship.",
+            "x": "Engineering CV tip: List real tools like CAD and link skills to projects. Organise by type for quick scanning. internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#engineeringcv",
+              "#internships",
+              "#careertips",
+              "#graduatejobs",
+              "#engineeringskills"
+            ],
+            "linkedin": [
+              "#engineeringinternships",
+              "#careeradvice",
+              "#graduatejobs"
+            ],
+            "x": [
+              "#engineeringcv",
+              "#internshipadvice"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Engineering CV",
+            "headline": "Essential Skills for Engineers",
+            "tone": "practical",
+            "slides": null,
+            "points": [
+              "Use real tools like CAD, MATLAB",
+              "Link skills to projects, modules",
+              "Group by type: software, hardware",
+              "Be specific and concise",
+              "Highlight relevant experiences"
+            ],
+            "cta": "Showcase your skills and land that engineering internship."
+          },
+          "world": "focus_studio"
+        },
+        {
+          "id": "week28-fri-quote",
+          "day": "Fri 11 Dec",
+          "lane": "quote",
+          "title": "Quote: Rudyard Kipling",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Rudyard Kipling once said: 'Enough work to do, and strength enough to do the work.' 💪 It's about finding your purpose and having the grit to see it through. Whether you're just starting or looking to expand your horizons, every step counts. Explore opportunities that match your strength and passion. Visit www.internwise.co.uk to kickstart your journey today.",
+          "hashtags": [
+            "#careerjourney",
+            "#internships",
+            "#strength",
+            "#kiplingwisdom",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Rudyard Kipling once said: 'Enough work to do, and strength enough to do the work.' 💪 It's about finding your purpose and having the grit to see it through. Whether you're just starting or looking to expand your horizons, every step counts. Explore opportunities that match your strength and passion. Visit www.internwise.co.uk to kickstart your journey today.",
+            "linkedin": "Rudyard Kipling reminded us: 'Enough work to do, and strength enough to do the work.' It's not just about the task at hand but also about having the endurance to carry it out. In your career journey, finding roles that align with your strengths can make all the difference. Discover opportunities that fit your skills and drive at internwise.co.uk.",
+            "x": "Rudyard Kipling believed in having 'Enough work to do, and strength enough to do the work.' Find opportunities that match your strengths at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careerjourney",
+              "#internships",
+              "#strength",
+              "#kiplingwisdom",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internships",
+              "#rudyardkipling"
+            ],
+            "x": [
+              "#careertips",
+              "#internwise"
+            ]
+          },
+          "quoteId": "q065",
+          "world": "spotlight"
+        },
+        {
+          "id": "week28-fri-education",
+          "day": "Fri 11 Dec",
+          "lane": "education",
+          "title": "Thank-You Email Wins",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "The interview might be over, but your opportunity to impress isn't. Sending a thank-you email within 24 hours is a powerful move. Remember to mention a specific detail from your conversation to show you were engaged. Keep it short - five sentences max. Wrap it up by reiterating your enthusiasm for the role. This simple yet effective gesture can leave a lasting impression. Head to www.internwise.co.uk for more career tips!",
+          "hashtags": [
+            "#interviewtips",
+            "#careeradvice",
+            "#thankyouemail",
+            "#jobsearch",
+            "#internships"
+          ],
+          "captions": {
+            "ig-fb": "The interview might be over, but your opportunity to impress isn't. Sending a thank-you email within 24 hours is a powerful move. Remember to mention a specific detail from your conversation to show you were engaged. Keep it short - five sentences max. Wrap it up by reiterating your enthusiasm for the role. This simple yet effective gesture can leave a lasting impression. Head to www.internwise.co.uk for more career tips!",
+            "linkedin": "Post-interview, your chance to shine isn't over. Sending a thank-you email within 24 hours shows professionalism and genuine interest. Call back to a specific detail from your interview to demonstrate attentiveness. Keep it concise - no more than five sentences. Closing with renewed enthusiasm for the role can make all the difference. Visit internwise.co.uk for more insights.",
+            "x": "After your interview, send a thank-you email within 24 hours. Mention one specific detail, keep it short, and express your interest. internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#interviewtips",
+              "#careeradvice",
+              "#thankyouemail",
+              "#jobsearch",
+              "#internships"
+            ],
+            "linkedin": [
+              "#interviewtips",
+              "#careeradvice",
+              "#thankyouemail"
+            ],
+            "x": [
+              "#interviewtips",
+              "#careeradvice"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Interview Tip",
+            "headline": "Thank-You Email Wins",
+            "tone": "practical",
+            "slides": null,
+            "points": [
+              "Email within 24 hours",
+              "Mention a specific detail",
+              "Express continued interest",
+              "Five sentences max",
+              "Make it personal"
+            ],
+            "cta": "Finish with a thank-you email that stands out."
+          },
+          "world": "message_lab"
+        },
+        {
+          "id": "week28-mon-employerguide",
+          "day": "Mon 7 Dec",
+          "lane": "employer_guide",
+          "title": "Why Every Intern Needs a Buddy: 5 Benefits",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "Why every intern needs a buddy: 5 benefits of a buddy system, and how to set one up. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#onboarding",
+            "#internships",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "A buddy system is one of the simplest ways to help a new intern settle in. Five reasons to set one up:\n\n1. Faster settling in: someone to show them around and answer small questions\n2. More questions asked: a peer feels safer to ask than a manager\n3. Culture, not just tasks: the unwritten rules and who to go to\n4. Growth for the buddy too: a first taste of mentoring\n5. Simple to set up: match by team, check in for 15 minutes a week, run it for a month\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "Why every intern needs a buddy: 5 benefits of a buddy system, and how to set one up. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#onboarding",
+              "#internships",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#onboarding",
+              "#internships",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as interlocking jigsaw pieces: five benefits of an intern buddy system.",
+          "world": "puzzle",
+          "guide": "intern-buddy-system",
+          "searchQuery": "benefits of buddy system at work"
+        },
+        {
+          "id": "week28-mon-infographic",
+          "day": "Mon 7 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Video Editor Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "video-editor",
+          "caption": "What does a video editor intern actually do all day?\n\nCopying footage off the cards, sorting the best takes, building a rough cut, grading colour and cleaning up sound, then screening the edit for feedback. Part storyteller, part technician.\n\nSave this if video editing is on your list, and share it with a friend who is curious.\n\nFind video editing internships: link in bio.",
+          "hashtags": [
+            "#videoediting",
+            "#filmjobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does a video editor intern actually do all day?\n\nCopying footage off the cards, sorting the best takes, building a rough cut, grading colour and cleaning up sound, then screening the edit for feedback. Part storyteller, part technician.\n\nSave this if video editing is on your list, and share it with a friend who is curious.\n\nFind video editing internships: link in bio.",
+            "linkedin": "What does a video editor intern actually do all day?\n\nFootage backed up at 9, clips logged by 10:30, a rough cut on the timeline at noon, colour and sound at 2:30, then a review screening with the producer. Premiere Pro, DaVinci Resolve and Frame.io do the heavy lifting.\n\nIf you are considering video editing, this is the job behind the job title. Find video editing internships at internwise.co.uk",
+            "x": "Ingest, log, cut, grade, screen. A day in the life of a video editor intern.\n\ninternwise.co.uk",
+            "threads": "What does a video editor intern actually do all day?\n\nCopying footage off the cards, sorting the best takes, building a rough cut, grading colour and cleaning up sound, then screening the edit for feedback. Part storyteller, part technician.\n\nSave this if video editing is on your list, and share it with a friend who is curious.\n\nFind video editing internships: link in bio."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#videoediting",
+              "#filmjobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#videoproduction",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one video editor intern's day from morning to evening: ingest footage at 09:00; log the clips at 10:30; rough cut at 12:00; colour and sound at 14:30; review screening at 17:30. Tools: Premiere Pro, DaVinci Resolve, Frame.io."
+        },
+        {
+          "id": "week28-tue-employerguide",
+          "day": "Tue 8 Dec",
+          "lane": "employer_guide",
+          "title": "Policy Intern Job Description: A 5-Part Template",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "Policy intern job description: a 5-part template you can copy. internwise.co.uk/employers",
+          "hashtags": [
+            "#policyinternship",
+            "#hiringinterns",
+            "#internships",
+            "#publicpolicy"
+          ],
+          "captions": {
+            "linkedin": "Writing a policy intern job description? Use these five parts:\n\n1. Role summary: your mission, what they'll help with, who they report to\n2. Research tasks: tracking new laws and consultations, summarising reports\n3. Writing: briefings, consultation responses, blogs\n4. Working with stakeholders: meetings, contact lists, roundtables\n5. Skills you want: clear writing, interest in policy, comfort with data\n\nTip: ask for a short writing sample instead of a long cover letter.\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "Policy intern job description: a 5-part template you can copy. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#policy",
+              "#internships",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#policyinternship",
+              "#hiringinterns",
+              "#internships",
+              "#publicpolicy"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a periodic table: the five parts of a policy intern job description.",
+          "world": "periodic",
+          "guide": "policy-intern-job-description",
+          "searchQuery": "policy intern"
+        },
+        {
+          "id": "week28-tue-infographic",
+          "day": "Tue 8 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Art Gallery Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "art-gallery",
+          "caption": "What does an art gallery intern actually do all day?\n\nChecking artworks before opening, hanging a new show, writing wall labels, leading a gallery tour and welcoming guests to a private view. Part curator, part host.\n\nSave this if art and gallery is on your list, and share it with a friend who is curious.\n\nFind art and gallery internships: link in bio.",
+          "hashtags": [
+            "#artgallery",
+            "#artsjobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does an art gallery intern actually do all day?\n\nChecking artworks before opening, hanging a new show, writing wall labels, leading a gallery tour and welcoming guests to a private view. Part curator, part host.\n\nSave this if art and gallery is on your list, and share it with a friend who is curious.\n\nFind art and gallery internships: link in bio.",
+            "linkedin": "What does an art gallery intern actually do all day?\n\nCondition checks at 9, installing new works at 10:30, wall labels by noon, a gallery tour at 2:30, then the private view at 6. Instagram, Mailchimp and Excel keep it all running.\n\nIf you are considering art and gallery, this is the job behind the job title. Find art and gallery internships at internwise.co.uk",
+            "x": "Condition checks, installs, labels, tours and a private view. A day in the life of an art gallery intern.\n\ninternwise.co.uk",
+            "threads": "What does an art gallery intern actually do all day?\n\nChecking artworks before opening, hanging a new show, writing wall labels, leading a gallery tour and welcoming guests to a private view. Part curator, part host.\n\nSave this if art and gallery is on your list, and share it with a friend who is curious.\n\nFind art and gallery internships: link in bio."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#artgallery",
+              "#artsjobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#arts",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one art gallery intern's day from morning to evening: condition check at 09:00; install the show at 10:30; write the labels at 12:00; gallery tour at 14:30; private view at 18:00. Tools: Instagram, Mailchimp, Excel."
+        },
+        {
+          "id": "week28-wed-employerguide",
+          "day": "Wed 9 Dec",
+          "lane": "employer_guide",
+          "title": "How to Mentor an Intern: 5 Habits That Work",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "How to mentor an intern: 5 habits that help interns grow. internwise.co.uk/employers",
+          "hashtags": [
+            "#mentoring",
+            "#hiringinterns",
+            "#internships",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "Mentoring an intern doesn't take hours. It takes good habits:\n\n1. Set goals together in week one and link them to real projects\n2. Meet little and often: 20 minutes a week, and protect the slot\n3. Give real feedback: specific praise, one thing to improve, soon after the work\n4. Open your network: introduce them to other teams\n5. Share how you got here, mistakes included\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "How to mentor an intern: 5 habits that help interns grow. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#mentoring",
+              "#internships",
+              "#leadership"
+            ],
+            "ig-fb": [
+              "#mentoring",
+              "#hiringinterns",
+              "#internships",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a greenhouse with plants growing taller: five habits for mentoring an intern.",
+          "world": "greenhouse",
+          "guide": "how-to-mentor-an-intern",
+          "searchQuery": "how to mentor an intern"
+        },
+        {
+          "id": "week28-wed-infographic",
+          "day": "Wed 9 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: International Relations Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "international-relations",
+          "caption": "What does an international relations intern actually do all day?\n\nRounding up the morning news, writing a one-page briefing, taking notes at a policy meeting, setting up a cultural event and joining a call with partners overseas. Part researcher, part diplomat.\n\nSave this if international relations is on your list, and share it with a friend who is curious.\n\nFind international relations internships: link in bio.",
+          "hashtags": [
+            "#internationalrelations",
+            "#policyjobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does an international relations intern actually do all day?\n\nRounding up the morning news, writing a one-page briefing, taking notes at a policy meeting, setting up a cultural event and joining a call with partners overseas. Part researcher, part diplomat.\n\nSave this if international relations is on your list, and share it with a friend who is curious.\n\nFind international relations internships: link in bio.",
+            "linkedin": "What does an international relations intern actually do all day?\n\nA news round-up at 9, a briefing note by 10:30, a policy meeting at noon, event prep at 2:30, then a call with partners abroad. Word, Teams and Excel are the everyday kit.\n\nIf you are considering international relations, this is the job behind the job title. Find international relations internships at internwise.co.uk",
+            "x": "News, briefings, policy meetings and calls abroad. A day in the life of an international relations intern.\n\ninternwise.co.uk",
+            "threads": "What does an international relations intern actually do all day?\n\nRounding up the morning news, writing a one-page briefing, taking notes at a policy meeting, setting up a cultural event and joining a call with partners overseas. Part researcher, part diplomat.\n\nSave this if international relations is on your list, and share it with a friend who is curious.\n\nFind international relations internships: link in bio."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#internationalrelations",
+              "#policyjobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#internationalrelations",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one international relations intern's day from morning to evening: news round-up at 09:00; briefing note at 10:30; policy meeting at 12:00; event prep at 14:30; overseas call at 17:30. Tools: Word, Teams, Excel."
+        },
+        {
+          "id": "week28-thu-employerguide",
+          "day": "Thu 10 Dec",
+          "lane": "employer_guide",
+          "title": "How to Run an End-of-Internship Review",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "How to run an end-of-internship review: 5 parts that help them, and you. internwise.co.uk/employers",
+          "hashtags": [
+            "#hiringinterns",
+            "#internships",
+            "#feedback",
+            "#smallbusinessuk"
+          ],
+          "captions": {
+            "linkedin": "An end-of-internship review is the last impression an intern takes away. Cover these five parts:\n\n1. Look back at the goals set in week one\n2. Celebrate the wins with real examples\n3. Talk about growth: one or two skills to build next\n4. Ask for their feedback on the internship\n5. Agree next steps: a reference, future roles, keeping in touch\n\nYour best future hire may be the intern leaving today.\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "How to run an end-of-internship review: 5 parts that help them, and you. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#internships",
+              "#feedback",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#hiringinterns",
+              "#internships",
+              "#feedback",
+              "#smallbusinessuk"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a school report card: five parts of an end-of-internship review.",
+          "world": "reportcard",
+          "guide": "end-of-internship-review",
+          "searchQuery": "intern end of internship review"
+        },
+        {
+          "id": "week28-thu-infographic",
+          "day": "Thu 10 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Web Developer Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "web-developer",
+          "caption": "What does a web developer intern actually do all day?\n\nA quick stand-up, building a new feature, pair programming on a tricky bug, testing on every screen size, then shipping the update. Part builder, part problem solver.\n\nSave this if web developer is on your list, and share it with a friend who is curious.\n\nFind web developer internships: link in bio.",
+          "hashtags": [
+            "#webdeveloper",
+            "#techjobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does a web developer intern actually do all day?\n\nA quick stand-up, building a new feature, pair programming on a tricky bug, testing on every screen size, then shipping the update. Part builder, part problem solver.\n\nSave this if web developer is on your list, and share it with a friend who is curious.\n\nFind web developer internships: link in bio.",
+            "linkedin": "What does a web developer intern actually do all day?\n\nStand-up at 9:30, building a feature at 10:30, pair programming with a senior dev at 12:30, device testing at 2:30, then shipping at 5:30. VS Code, GitHub and Figma are open all day.\n\nIf you are considering web developer, this is the job behind the job title. Find web developer internships at internwise.co.uk",
+            "x": "Stand-up, build, pair, test, ship. A day in the life of a web developer intern.\n\ninternwise.co.uk",
+            "threads": "What does a web developer intern actually do all day?\n\nA quick stand-up, building a new feature, pair programming on a tricky bug, testing on every screen size, then shipping the update. Part builder, part problem solver.\n\nSave this if web developer is on your list, and share it with a friend who is curious.\n\nFind web developer internships: link in bio."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#webdeveloper",
+              "#techjobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#webdevelopment",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one web developer intern's day from morning to evening: stand-up at 09:30; build a feature at 10:30; pair programming at 12:30; test on devices at 14:30; ship it at 17:30. Tools: VS Code, GitHub, Figma."
+        },
+        {
+          "id": "week28-fri-employerguide",
+          "day": "Fri 11 Dec",
+          "lane": "employer_guide",
+          "title": "HR Intern Job Description: The 5-Part Recipe",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png",
+            "slide_6.png",
+            "slide_7.png"
+          ],
+          "status": "in-review",
+          "time": "10:00",
+          "caption": "HR intern job description: the 5-part recipe for a clear advert. internwise.co.uk/employers",
+          "hashtags": [
+            "#hrinternship",
+            "#hiringinterns",
+            "#internships",
+            "#humanresources"
+          ],
+          "captions": {
+            "linkedin": "Writing an HR intern job description? Here's the recipe:\n\n1. Role summary: your HR team, what they'll help with, who they report to\n2. Recruitment tasks: adverts, CV screening, interview scheduling\n3. Onboarding support: welcome packs, induction days, paperwork\n4. People projects: staff surveys, wellbeing events, the handbook\n5. Skills you want: discretion, organisation, clear communication\n\nPost your internship at internwise.co.uk/employers",
+            "ig-fb": "HR intern job description: the 5-part recipe for a clear advert. internwise.co.uk/employers"
+          },
+          "hashtagsByPlatform": {
+            "linkedin": [
+              "#humanresources",
+              "#internships",
+              "#hiring"
+            ],
+            "ig-fb": [
+              "#hrinternship",
+              "#hiringinterns",
+              "#internships",
+              "#humanresources"
+            ]
+          },
+          "altText": "Employer guide carousel styled as a recipe card on a gingham tablecloth: the five parts of an HR intern job description.",
+          "world": "recipe",
+          "guide": "hr-intern-job-description",
+          "searchQuery": "hr intern job description"
+        },
+        {
+          "id": "week28-fri-infographic",
+          "day": "Fri 11 Dec",
+          "lane": "infographic",
+          "title": "A Day in the Life: Podcast Intern",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "time": "16:30",
+          "world": "dayinlife",
+          "role": "podcast",
+          "caption": "What does a podcast intern actually do all day?\n\nResearching the guest, writing the questions, setting up mics for the recording, editing the audio and filming clips for social. Part producer, part editor.\n\nSave this if podcast and media is on your list, and share it with a friend who is curious.\n\nFind podcast and media internships: link in bio.",
+          "hashtags": [
+            "#podcasting",
+            "#mediajobs",
+            "#internshipsuk",
+            "#dayinthelife"
+          ],
+          "captions": {
+            "ig-fb": "What does a podcast intern actually do all day?\n\nResearching the guest, writing the questions, setting up mics for the recording, editing the audio and filming clips for social. Part producer, part editor.\n\nSave this if podcast and media is on your list, and share it with a friend who is curious.\n\nFind podcast and media internships: link in bio.",
+            "linkedin": "What does a podcast intern actually do all day?\n\nGuest research at 9, questions written by 10:30, recording at noon, editing at 2:30, then short clips for social at 5. Audacity, Riverside and CapCut make it happen.\n\nIf you are considering podcast and media, this is the job behind the job title. Find podcast and media internships at internwise.co.uk",
+            "x": "Research, questions, record, edit, clip. A day in the life of a podcast intern.\n\ninternwise.co.uk",
+            "threads": "What does a podcast intern actually do all day?\n\nResearching the guest, writing the questions, setting up mics for the recording, editing the audio and filming clips for social. Part producer, part editor.\n\nSave this if podcast and media is on your list, and share it with a friend who is curious.\n\nFind podcast and media internships: link in bio."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#podcasting",
+              "#mediajobs",
+              "#internshipsuk",
+              "#dayinthelife"
+            ],
+            "linkedin": [
+              "#podcasting",
+              "#internships",
+              "#careers"
+            ],
+            "x": [
+              "#internships",
+              "#dayinthelife"
+            ]
+          },
+          "altText": "Five floors of a cut-away building show one podcast intern's day from morning to evening: guest research at 09:00; write questions at 10:30; record the show at 12:00; edit the audio at 14:30; clips for social at 17:00. Tools: Audacity, Riverside, CapCut."
+        }
+      ]
     }
   ]
 }

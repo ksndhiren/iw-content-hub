@@ -1,0 +1,113 @@
+{
+  "slug": "policy-intern-job-description",
+  "query": "policy intern",
+  "world": "periodic",
+  "kicker": "EMPLOYER GUIDE · JOB DESCRIPTIONS",
+  "title_pre": "Policy Intern",
+  "title_hi": "Job Description",
+  "title_post": "",
+  "sub": "A 5-part template you can copy",
+  "badge": [
+    "5",
+    "PARTS"
+  ],
+  "unit": "part",
+  "cover_photo": "8297449",
+  "cover_inset": "10347166",
+  "steps": [
+    {
+      "title": "Role summary",
+      "hi": "summary",
+      "icon": "flag",
+      "points": [
+        "Your organisation's mission in one line",
+        "What the intern will help with",
+        "Who they report to"
+      ],
+      "tip": "Name the policy area, such as housing or climate.",
+      "photo": "8297449",
+      "symbol": "Rs",
+      "short": "Summary"
+    },
+    {
+      "title": "Research tasks",
+      "hi": "Research",
+      "icon": "magnifier",
+      "points": [
+        "Track new laws and consultations",
+        "Summarise reports and data",
+        "Keep a log of sources"
+      ],
+      "tip": "Say how much is desk research and how much is meetings.",
+      "photo": "10347166",
+      "symbol": "Re",
+      "short": "Research"
+    },
+    {
+      "title": "Writing",
+      "hi": "Writing",
+      "icon": "pen",
+      "points": [
+        "Draft briefings and short notes",
+        "Help with consultation responses",
+        "Write blogs or newsletters"
+      ],
+      "tip": "Ask for a short writing sample, not a long cover letter.",
+      "photo": "8297449",
+      "symbol": "Wr",
+      "short": "Writing"
+    },
+    {
+      "title": "Working with stakeholders",
+      "hi": "stakeholders",
+      "icon": "handshake",
+      "points": [
+        "Take notes at meetings",
+        "Keep contact lists up to date",
+        "Help run roundtables and events"
+      ],
+      "tip": "Mention the events they may attend, so they know what to expect.",
+      "photo": "10347166",
+      "symbol": "St",
+      "short": "People"
+    },
+    {
+      "title": "Skills you want",
+      "hi": "Skills",
+      "icon": "target",
+      "points": [
+        "Clear, concise writing",
+        "A real interest in policy",
+        "Comfort with numbers and data"
+      ],
+      "tip": "List must-haves and nice-to-haves separately.",
+      "photo": "8297449",
+      "symbol": "Sk",
+      "short": "Skills"
+    }
+  ],
+  "cta_title": "Hiring a policy intern?",
+  "cta_hi": "policy intern",
+  "cta_icon": "pen",
+  "cta_sub": "Copy this template for your advert.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "Policy Intern Job Description: A 5-Part Template",
+  "captions": {
+    "linkedin": "Writing a policy intern job description? Use these five parts:\n\n1. Role summary: your mission, what they'll help with, who they report to\n2. Research tasks: tracking new laws and consultations, summarising reports\n3. Writing: briefings, consultation responses, blogs\n4. Working with stakeholders: meetings, contact lists, roundtables\n5. Skills you want: clear writing, interest in policy, comfort with data\n\nTip: ask for a short writing sample instead of a long cover letter.\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "Policy intern job description: a 5-part template you can copy. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#policy",
+      "#internships",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#policyinternship",
+      "#hiringinterns",
+      "#internships",
+      "#publicpolicy"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a periodic table: the five parts of a policy intern job description."
+}

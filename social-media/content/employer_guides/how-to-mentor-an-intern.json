@@ -1,0 +1,103 @@
+{
+  "slug": "how-to-mentor-an-intern",
+  "query": "how to mentor an intern",
+  "world": "greenhouse",
+  "kicker": "EMPLOYER GUIDE · MENTORING",
+  "title_pre": "How to",
+  "title_hi": "Mentor an Intern",
+  "title_post": "",
+  "sub": "5 habits that help interns grow",
+  "badge": [
+    "5",
+    "HABITS"
+  ],
+  "unit": "habit",
+  "cover_photo": "7490773",
+  "cover_inset": "8124245",
+  "steps": [
+    {
+      "title": "Set goals together",
+      "hi": "goals",
+      "icon": "target",
+      "points": [
+        "Agree two or three goals in week one",
+        "Link them to real projects",
+        "Write them down"
+      ],
+      "tip": "Ask what they want to learn, not just what you need done.",
+      "photo": "7490773"
+    },
+    {
+      "title": "Meet little and often",
+      "hi": "often",
+      "icon": "calendar",
+      "points": [
+        "A 20-minute catch-up each week",
+        "Same time, same place",
+        "Let them set the agenda"
+      ],
+      "tip": "Protect the slot. A cancelled catch-up tells them they don't matter.",
+      "photo": "8124245"
+    },
+    {
+      "title": "Give real feedback",
+      "hi": "feedback",
+      "icon": "pen",
+      "points": [
+        "Praise specific things they did well",
+        "Name one thing to improve",
+        "Do it soon after the work"
+      ],
+      "tip": "Feedback within a day lands far better than a week later.",
+      "photo": "7490773"
+    },
+    {
+      "title": "Open your network",
+      "hi": "network",
+      "icon": "users",
+      "points": [
+        "Introduce them to other teams",
+        "Bring them to a key meeting",
+        "Suggest people to learn from"
+      ],
+      "tip": "One introduction can teach more than a week of tasks.",
+      "photo": "8124245"
+    },
+    {
+      "title": "Share how you got here",
+      "hi": "here",
+      "icon": "bulb",
+      "points": [
+        "Talk about your own career path",
+        "Be honest about your mistakes",
+        "Point them to useful resources"
+      ],
+      "tip": "Stories stick. Your path makes theirs feel possible.",
+      "photo": "7490773"
+    }
+  ],
+  "cta_title": "Mentoring an intern this year?",
+  "cta_hi": "intern",
+  "cta_icon": "heart",
+  "cta_sub": "Save these 5 habits for your next catch-up.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "How to Mentor an Intern: 5 Habits That Work",
+  "captions": {
+    "linkedin": "Mentoring an intern doesn't take hours. It takes good habits:\n\n1. Set goals together in week one and link them to real projects\n2. Meet little and often: 20 minutes a week, and protect the slot\n3. Give real feedback: specific praise, one thing to improve, soon after the work\n4. Open your network: introduce them to other teams\n5. Share how you got here, mistakes included\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "How to mentor an intern: 5 habits that help interns grow. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#mentoring",
+      "#internships",
+      "#leadership"
+    ],
+    "ig-fb": [
+      "#mentoring",
+      "#hiringinterns",
+      "#internships",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as a greenhouse with plants growing taller: five habits for mentoring an intern."
+}

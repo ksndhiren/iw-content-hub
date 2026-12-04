@@ -1,0 +1,105 @@
+{
+  "article": "an",
+  "role_line1": "Art Gallery",
+  "role_line2": "Intern",
+  "structure": "a tall vertical cutaway cross-section of an elegant, bright contemporary art gallery building in the centre of a portrait canvas, with a giant golden picture frame and an abstract sculpture on its roof",
+  "character": "young art gallery intern (an East Asian woman in her early 20s, sleek black bob, red lipstick, oversized cream blazer, white gloves for handling art)",
+  "scenes": [
+    "she arrives with a coffee and checks the condition of a framed painting of abstract shapes, wearing white gloves.",
+    "she helps hang a large abstract painting on a white wall with a spirit level and a colleague on a ladder.",
+    "she writes wall labels on a laptop showing abstract lines and blocks, next to a stack of exhibition catalogues with blank covers.",
+    "she leads a small group of visitors around a sculpture, gesturing as she explains it.",
+    "she welcomes guests at an evening private view with drinks and soft lights; dusk through the window."
+  ],
+  "props": "a giant paintbrush, an empty golden frame, a palette, a spirit level, a small abstract sculpture, a catalogue, a spotlight",
+  "tools": [
+    "Instagram",
+    "Mailchimp",
+    "Excel"
+  ],
+  "cta": "Find art and gallery internships",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Condition check",
+      "body": "Inspect artworks before the doors open.",
+      "target": [
+        607,
+        1267
+      ],
+      "card": [
+        22,
+        1050,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Install the show",
+      "body": "Hang and light new works.",
+      "target": [
+        538,
+        1091
+      ],
+      "card": [
+        820,
+        880,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Write the labels",
+      "body": "Draft short texts for each piece.",
+      "target": [
+        546,
+        923
+      ],
+      "card": [
+        22,
+        720,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:30",
+      "title": "Gallery tour",
+      "body": "Show visitors round the exhibition.",
+      "target": [
+        714,
+        762
+      ],
+      "card": [
+        820,
+        560,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "18:00",
+      "title": "Private view",
+      "body": "Welcome guests to the opening.",
+      "accent": "coral",
+      "target": [
+        553,
+        601
+      ],
+      "card": [
+        22,
+        420,
+        250
+      ]
+    }
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "title_width": 440
+}

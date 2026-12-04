@@ -1,0 +1,103 @@
+{
+  "slug": "intern-buddy-system",
+  "query": "benefits of buddy system at work",
+  "world": "puzzle",
+  "kicker": "EMPLOYER GUIDE · ONBOARDING",
+  "title_pre": "Why Every Intern",
+  "title_hi": "Needs a Buddy",
+  "title_post": "",
+  "sub": "5 benefits of a buddy system, and how to set one up",
+  "badge": [
+    "5",
+    "BENEFITS"
+  ],
+  "unit": "benefit",
+  "cover_photo": "6893945",
+  "cover_inset": "8101579",
+  "steps": [
+    {
+      "title": "Faster settling in",
+      "hi": "settling",
+      "icon": "users",
+      "points": [
+        "Someone to show them around",
+        "Quick answers to small questions",
+        "Less time lost in week one"
+      ],
+      "tip": "Introduce the buddy with a short message before day one.",
+      "photo": "6893945"
+    },
+    {
+      "title": "More questions asked",
+      "hi": "questions",
+      "icon": "bulb",
+      "points": [
+        "A peer feels safer than a manager",
+        "Fewer mistakes from guessing",
+        "Problems come up sooner"
+      ],
+      "tip": "Pick a buddy who isn't their line manager.",
+      "photo": "8101579"
+    },
+    {
+      "title": "Culture, not just tasks",
+      "hi": "Culture",
+      "icon": "heart",
+      "points": [
+        "How the team really works",
+        "Who to go to for what",
+        "The unwritten rules"
+      ],
+      "tip": "Lunch together in week one does more than any handbook.",
+      "photo": "6893945"
+    },
+    {
+      "title": "Growth for the buddy too",
+      "hi": "buddy",
+      "icon": "star",
+      "points": [
+        "A first taste of mentoring",
+        "Coaching and leadership practice",
+        "Fresh eyes on old processes"
+      ],
+      "tip": "Count buddying as development in the buddy's own review.",
+      "photo": "8101579"
+    },
+    {
+      "title": "Simple to set up",
+      "hi": "Simple",
+      "icon": "calendar",
+      "points": [
+        "Match by team and working hours",
+        "A 15-minute weekly check-in",
+        "Run it for the first month"
+      ],
+      "tip": "Give buddies a one-page guide so they know what to cover.",
+      "photo": "6893945"
+    }
+  ],
+  "cta_title": "Hiring an intern soon?",
+  "cta_hi": "intern",
+  "cta_icon": "handshake",
+  "cta_sub": "Pair them with a buddy from day one.",
+  "cta_url": "internwise.co.uk/employers",
+  "post_title": "Why Every Intern Needs a Buddy: 5 Benefits",
+  "captions": {
+    "linkedin": "A buddy system is one of the simplest ways to help a new intern settle in. Five reasons to set one up:\n\n1. Faster settling in: someone to show them around and answer small questions\n2. More questions asked: a peer feels safer to ask than a manager\n3. Culture, not just tasks: the unwritten rules and who to go to\n4. Growth for the buddy too: a first taste of mentoring\n5. Simple to set up: match by team, check in for 15 minutes a week, run it for a month\n\nPost your internship at internwise.co.uk/employers",
+    "ig-fb": "Why every intern needs a buddy: 5 benefits of a buddy system, and how to set one up. internwise.co.uk/employers"
+  },
+  "hashtags": {
+    "linkedin": [
+      "#onboarding",
+      "#internships",
+      "#hiring"
+    ],
+    "ig-fb": [
+      "#hiringinterns",
+      "#onboarding",
+      "#internships",
+      "#smallbusinessuk"
+    ]
+  },
+  "altText": "Employer guide carousel styled as interlocking jigsaw pieces: five benefits of an intern buddy system."
+}

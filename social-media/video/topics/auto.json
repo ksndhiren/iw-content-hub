@@ -47,6 +47,228 @@
   },
   "topics": [
     {
+      "id": "gsc-cv-references",
+      "title": "Add References to Your CV the Right Way",
+      "source_post": "search-console",
+      "source_cluster": "cv",
+      "signal_score": 70,
+      "pain": 4,
+      "specificity": 4,
+      "curiosity": 4,
+      "utility": 5,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "manual-gsc",
+      "hook_candidates": [
+        "Should references go on your CV? Here's what UK employers expect.",
+        "Who should you ask to be your referee?"
+      ],
+      "promise": "Choose the right referees, ask them properly and know whether to list them on your CV.",
+      "proof_points": [
+        "Many UK CVs simply say 'References available on request' to save space.",
+        "Good referees are a tutor, a manager or a placement supervisor who knows your work.",
+        "Always ask permission first and tell referees which roles you are applying for."
+      ],
+      "core_takeaway": "Pick two people who know your work, ask first, and list contact details only when asked.",
+      "cta": "Get your CV ready and find roles on internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "search_console",
+          "title": "how to add references to a cv",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        },
+        {
+          "source": "search_console",
+          "title": "how to make a cv with reference of contact",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "id": "gsc-engineering-hard-skills",
+      "title": "Hard Skills to Put on an Engineering CV",
+      "source_post": "search-console",
+      "source_cluster": "skills",
+      "signal_score": 70,
+      "pain": 4,
+      "specificity": 4,
+      "curiosity": 4,
+      "utility": 5,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "manual-gsc",
+      "hook_candidates": [
+        "Applying for engineering internships? These are the skills to spell out.",
+        "'Good with computers' isn't a skill. Name the tool."
+      ],
+      "promise": "List the specific technical skills engineering employers look for, with proof for each.",
+      "proof_points": [
+        "Name the actual tools you have used, such as CAD software, MATLAB or Python.",
+        "Link each skill to a project, module or placement where you used it.",
+        "Group skills by type so recruiters can scan them quickly."
+      ],
+      "core_takeaway": "Name the tool, show where you used it, and group skills so they scan fast.",
+      "cta": "Find engineering internships on internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "search_console",
+          "title": "hard skills for engineers",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        },
+        {
+          "source": "search_console",
+          "title": "engineer hard skills",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        },
+        {
+          "source": "search_console",
+          "title": "hard skills needed for engineering",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "id": "gsc-work-ethic-cv",
+      "title": "Show Your Work Ethic on Your CV",
+      "source_post": "search-console",
+      "source_cluster": "cv",
+      "signal_score": 70,
+      "pain": 4,
+      "specificity": 4,
+      "curiosity": 4,
+      "utility": 5,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "manual-gsc",
+      "hook_candidates": [
+        "Writing 'hard-working' on your CV proves nothing. Here is what does.",
+        "How do you show work ethic without just saying it?"
+      ],
+      "promise": "Replace vague claims like 'hard-working' with evidence employers can trust.",
+      "proof_points": [
+        "Recruiters skip generic words like 'hard-working' and 'motivated'.",
+        "Evidence such as balancing study with a part-time job shows reliability.",
+        "Action verbs and outcomes show commitment better than adjectives."
+      ],
+      "core_takeaway": "Show it, don't say it: swap adjectives for examples of reliability, ownership and follow-through.",
+      "cta": "Put your work ethic to work: browse internships on internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "search_console",
+          "title": "how to describe good work ethic on a resume",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "id": "gsc-thank-you-email",
+      "title": "Send a Thank-You Email After an Interview",
+      "source_post": "search-console",
+      "source_cluster": "interview",
+      "signal_score": 70,
+      "pain": 4,
+      "specificity": 4,
+      "curiosity": 4,
+      "utility": 5,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "manual-gsc",
+      "hook_candidates": [
+        "The interview is over. One short email can still help you stand out.",
+        "What should you send after an interview, and when?"
+      ],
+      "promise": "Write a short, specific thank-you email within a day of your interview.",
+      "proof_points": [
+        "Send it within 24 hours while you are still fresh in their mind.",
+        "Mention one specific thing you discussed to show you were listening.",
+        "Keep it to a few sentences and finish by restating your interest in the role."
+      ],
+      "core_takeaway": "Within 24 hours: thank them, recall one detail, restate your interest. Five sentences max.",
+      "cta": "Line up your next interview on internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "search_console",
+          "title": "after interview email",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        },
+        {
+          "source": "search_console",
+          "title": "after interview thank you email",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        },
+        {
+          "source": "search_console",
+          "title": "chances of getting internship after interview",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "id": "gsc-mistake-question",
+      "title": "Answer 'Tell Me About a Mistake You Made'",
+      "source_post": "search-console",
+      "source_cluster": "interview",
+      "signal_score": 70,
+      "pain": 4,
+      "specificity": 4,
+      "curiosity": 4,
+      "utility": 5,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "manual-gsc",
+      "hook_candidates": [
+        "'Tell me about a time you made a mistake.' Don't panic, it's a gift.",
+        "The interview question everyone dreads has a simple formula."
+      ],
+      "promise": "Answer the mistake question honestly with a short story that ends in what you learned.",
+      "proof_points": [
+        "Interviewers ask it to see honesty and how you learn, not to catch you out.",
+        "Pick a real but small mistake, not a disaster and not a disguised strength.",
+        "Spend most of the answer on how you fixed it and what you do differently now."
+      ],
+      "core_takeaway": "Own it, fix it, learn from it: a real small mistake, the fix, and the habit you built.",
+      "cta": "Practise for your next interview and find roles on internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "search_console",
+          "title": "tell me a time you made a mistake interview question",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        },
+        {
+          "source": "search_console",
+          "title": "what is a mistake you made interview question",
+          "url": "",
+          "score": 70,
+          "meta": {}
+        }
+      ]
+    },
+    {
       "id": "auto-cvs-for-internship-seekers",
       "title": "CVs for Internship Seekers",
       "source_post": "automated-topic-engine",
@@ -104,7 +326,7 @@
         },
         {
           "source": "youtube",
-          "title": "No Experience? Build Your Resume for FREE! \ud83d\udd25 | BTech Students Telugu #shorts #resume",
+          "title": "No Experience? Build Your Resume for FREE! 🔥 | BTech Students Telugu #shorts #resume",
           "url": "https://www.youtube.com/watch?v=ZyAq7bwLk5Q",
           "score": 35.97,
           "meta": {
@@ -126,7 +348,7 @@
         },
         {
           "source": "youtube",
-          "title": "Teacher CV for Freshers & Experienced Teachers \ud83d\udcc4 | Best Resume Format #HappyTeaching",
+          "title": "Teacher CV for Freshers & Experienced Teachers 📄 | Best Resume Format #HappyTeaching",
           "url": "https://www.youtube.com/watch?v=wAp3rcgLvRk",
           "score": 26.49,
           "meta": {
@@ -320,7 +542,7 @@
         },
         {
           "source": "youtube",
-          "title": "Job Interview Manners in Japan\ud83c\uddef\ud83c\uddf5 #shorts",
+          "title": "Job Interview Manners in Japan🇯🇵 #shorts",
           "url": "https://www.youtube.com/watch?v=r5HgMuvz2NM",
           "score": 22.91,
           "meta": {
@@ -353,7 +575,7 @@
         },
         {
           "source": "youtube",
-          "title": "Cruise Ship Jobs for Filipinos | How to Apply, Requirements & Interview Tips\u2728",
+          "title": "Cruise Ship Jobs for Filipinos | How to Apply, Requirements & Interview Tips✨",
           "url": "https://www.youtube.com/watch?v=Tm8sB7yHWiM",
           "score": 19.1,
           "meta": {
@@ -393,7 +615,7 @@
       "source_signals": [
         {
           "source": "youtube",
-          "title": "\ud83d\udcbc MBA Profile Building Strategy 2026 | Internship, LinkedIn & Networking Tips #mba #shorts",
+          "title": "💼 MBA Profile Building Strategy 2026 | Internship, LinkedIn & Networking Tips #mba #shorts",
           "url": "https://www.youtube.com/watch?v=mbtinpvgz38",
           "score": 26.01,
           "meta": {
@@ -404,7 +626,7 @@
         },
         {
           "source": "youtube",
-          "title": "How To Connect My LinkedIn And Claude AI (\ud835\udfee\ud835\udfec\ud835\udfee\ud835\udff2) | 100% WORKS & EASY | Connect LinkedIn To Claude",
+          "title": "How To Connect My LinkedIn And Claude AI (𝟮𝟬𝟮𝟲) | 100% WORKS & EASY | Connect LinkedIn To Claude",
           "url": "https://www.youtube.com/watch?v=hasA9fuX6L4",
           "score": 24.97,
           "meta": {
@@ -426,7 +648,7 @@
         },
         {
           "source": "youtube",
-          "title": "\ud83d\ude31 ChatGPT KILLED LinkedIn \ud83d\udd25 #shorts",
+          "title": "😱 ChatGPT KILLED LinkedIn 🔥 #shorts",
           "url": "https://www.youtube.com/watch?v=hDtSuF3gAQc",
           "score": 20.21,
           "meta": {

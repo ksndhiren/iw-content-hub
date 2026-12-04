@@ -1,0 +1,105 @@
+{
+  "article": "a",
+  "role_line1": "Podcast",
+  "role_line2": "Intern",
+  "structure": "a tall vertical cutaway cross-section of a cosy, colourful podcast and audio studio building in the centre of a portrait canvas, with a giant studio microphone and a pair of headphones on its roof",
+  "character": "young podcast intern (a white woman in her early 20s, long wavy blonde hair, denim jacket over a coral jumper, big headphones)",
+  "scenes": [
+    "she arrives with a coffee and researches a guest on a laptop showing abstract lines, with a notebook beside her.",
+    "she writes interview questions on index cards at a table covered with blank sticky notes.",
+    "she sets up microphones and checks levels at a mixing desk while a host and a guest sit down in the recording booth.",
+    "she edits audio on a laptop showing a long abstract waveform, wearing headphones.",
+    "she films a short clip of the host for social media on a phone on a small tripod; dusk through the window."
+  ],
+  "props": "a giant microphone, headphones, a sound wave, a pop filter, a phone on a tripod, index cards, a coffee cup",
+  "tools": [
+    "Audacity",
+    "Riverside",
+    "CapCut"
+  ],
+  "cta": "Find podcast and media internships",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:00",
+      "title": "Guest research",
+      "body": "Read up on this week's guest.",
+      "target": [
+        471,
+        1227
+      ],
+      "card": [
+        22,
+        1050,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Write questions",
+      "body": "Plan the flow of the interview.",
+      "target": [
+        510,
+        1053
+      ],
+      "card": [
+        820,
+        880,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:00",
+      "title": "Record the show",
+      "body": "Set up mics and watch the levels.",
+      "target": [
+        415,
+        887
+      ],
+      "card": [
+        22,
+        720,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:30",
+      "title": "Edit the audio",
+      "body": "Cut the pauses and add the music.",
+      "target": [
+        471,
+        712
+      ],
+      "card": [
+        820,
+        560,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "17:00",
+      "title": "Clips for social",
+      "body": "Film short videos to promote the episode.",
+      "accent": "coral",
+      "target": [
+        415,
+        538
+      ],
+      "card": [
+        22,
+        420,
+        250
+      ]
+    }
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "title_width": 440
+}

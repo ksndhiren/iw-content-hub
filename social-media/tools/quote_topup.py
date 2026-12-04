@@ -120,10 +120,20 @@ def _clean(s):
 FOREIGN = re.compile(r"\b(le|la|les|et|du|des|est|qui|une|que|pas|und|der|die|das|ist|nicht|il|che|non|el|los|las|y|que|est)\b", re.I)
 
 
+ENGLISH_COMMON = set("""the a an and of to is in it you that be not for we i he she they who what
+all your our are was with have has from but or by on at as if no so do this his her my me
+their there which will can one more than when then them him us its been were would should""".split())
+
+
 def is_english(text):
     """Wikiquote often lists the original-language line first; keep English only."""
     accents = sum(1 for c in text if ord(c) > 127 and c not in "\u2018\u2019\u201c\u201d")
-    return accents <= 1 and len(FOREIGN.findall(text)) < 2
+    if accents > 1 or len(FOREIGN.findall(text)) >= 2:
+        return False
+    # Latin and other languages with no accents slip past the checks above (Horace,
+    # Ovid in week 28): a real English sentence of 4+ words has common English words.
+    words = re.findall(r"[a-z']+", text.lower())
+    return len(words) < 4 or sum(w in ENGLISH_COMMON for w in words) >= 1
 
 
 def is_verse(text):

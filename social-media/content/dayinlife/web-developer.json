@@ -1,0 +1,105 @@
+{
+  "article": "a",
+  "role_line1": "Web Developer",
+  "role_line2": "Intern",
+  "structure": "a tall vertical cutaway cross-section of a playful, modern tech start-up office building in the centre of a portrait canvas, with a giant laptop and a pair of curly brackets made of neon tubes on its roof",
+  "character": "young web developer intern (a Black man in his early 20s, short twists, round glasses, mustard hoodie, lanyard)",
+  "scenes": [
+    "he arrives with a coffee and joins a quick stand-up meeting with three teammates around a board of coloured sticky notes with no writing.",
+    "he writes code on two monitors showing abstract coloured lines of code blocks, wearing headphones.",
+    "he pair-programs with a senior developer who points at a screen of abstract blocks.",
+    "he tests a website on a phone, a tablet and a laptop side by side, each showing the same abstract layout.",
+    "he celebrates a successful launch with the team, a big screen showing a green tick shape; dusk through the window."
+  ],
+  "props": "giant curly brackets, a cursor arrow, a bug shape with a cross, a rubber duck, a mouse, sticky notes, a coffee cup",
+  "tools": [
+    "VS Code",
+    "GitHub",
+    "Figma"
+  ],
+  "cta": "Find web developer internships",
+  "steps": [
+    {
+      "n": 1,
+      "time": "09:30",
+      "title": "Stand-up",
+      "body": "Share plans with the team.",
+      "target": [
+        514,
+        1188
+      ],
+      "card": [
+        22,
+        1050,
+        250
+      ]
+    },
+    {
+      "n": 2,
+      "time": "10:30",
+      "title": "Build a feature",
+      "body": "Code a new page for the site.",
+      "target": [
+        475,
+        1037
+      ],
+      "card": [
+        820,
+        880,
+        240
+      ]
+    },
+    {
+      "n": 3,
+      "time": "12:30",
+      "title": "Pair programming",
+      "body": "Solve a tricky bug with a senior dev.",
+      "target": [
+        475,
+        879
+      ],
+      "card": [
+        22,
+        720,
+        250
+      ]
+    },
+    {
+      "n": 4,
+      "time": "14:30",
+      "title": "Test on devices",
+      "body": "Check it works on every screen.",
+      "target": [
+        522,
+        712
+      ],
+      "card": [
+        820,
+        560,
+        240
+      ]
+    },
+    {
+      "n": 5,
+      "time": "17:30",
+      "title": "Ship it",
+      "body": "Release the update and celebrate.",
+      "accent": "coral",
+      "target": [
+        499,
+        538
+      ],
+      "card": [
+        22,
+        420,
+        250
+      ]
+    }
+  ],
+  "tools_card": [
+    820,
+    230,
+    240
+  ],
+  "title_width": 440
+}
