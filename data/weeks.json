@@ -16935,7 +16935,7 @@
       "id": "week28",
       "label": "Week 28",
       "weekCommencing": "2026-12-07",
-      "builtAt": 1796398614,
+      "builtAt": 1796570741,
       "posts": [
         {
           "id": "week28-mon-quote",
@@ -17970,6 +17970,50 @@
             ]
           },
           "altText": "Five floors of a cut-away building show one podcast intern's day from morning to evening: guest research at 09:00; write questions at 10:30; record the show at 12:00; edit the audio at 14:30; clips for social at 17:00. Tools: Audacity, Riverside, CapCut."
+        },
+        {
+          "id": "week28-mon-news",
+          "day": "Mon 7 Dec",
+          "lane": "news",
+          "title": "UK Jobs Boost for Young Talent",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "Thousands of new jobs are opening up for young people in the UK as part of a government plan to boost reindustrialisation. This initiative aims to create skilled, well-roles in growing industries, providing fresh opportunities for those entering the workforce. \n\nFor students and graduates, this is a chance to align their skills with the needs of expanding sectors. With more roles available, there's a better opportunity to find a job that fits your career goals perfectly. \n\nInternships play a vital role here. By participating in internships, you can gain valuable experience, making you a strong candidate for these emerging job opportunities. \n\nThis is a pivotal moment to kickstart your career with practical experience that aligns with industry growth. \n\nSource: GOV.UK.",
+          "hashtags": [
+            "#ukjobs",
+            "#careers",
+            "#internships",
+            "#youngtalent",
+            "#jobopportunities"
+          ],
+          "captions": {
+            "ig-fb": "Thousands of new jobs are opening up for young people in the UK as part of a government plan to boost reindustrialisation. This initiative aims to create skilled, well-roles in growing industries, providing fresh opportunities for those entering the workforce. \n\nFor students and graduates, this is a chance to align their skills with the needs of expanding sectors. With more roles available, there's a better opportunity to find a job that fits your career goals perfectly. \n\nInternships play a vital role here. By participating in internships, you can gain valuable experience, making you a strong candidate for these emerging job opportunities. \n\nThis is a pivotal moment to kickstart your career with practical experience that aligns with industry growth. \n\nSource: GOV.UK.",
+            "linkedin": "In a significant boost for the UK job market, thousands of new roles are being created for young people. This move is part of a broader government strategy to stimulate reindustrialisation, offering skilled and well-positions in expanding industries throughout the country. \n\nFor students and recent graduates, this means increased access to job opportunities that can match their skills and aspirations. With industries actively seeking new talent, it's an ideal time to explore roles that align with your career goals. \n\nInternships are more important than ever. They provide the hands-on experience necessary to thrive in these newly created jobs. By engaging in internships, you can build a strong foundation and be well-prepared to enter the job market. \n\nTake advantage of this opportunity to start your career journey on the right foot. \n\nSource: GOV.UK.",
+            "x": "Thousands of jobs are opening up across the UK for young people, thanks to a government push for reindustrialisation. This means more skilled roles in growing sectors. Get ready by gaining experience through internships. (Source: GOV.UK)",
+            "threads": "The UK is creating thousands of new jobs for young people in a reindustrialisation effort, offering skilled roles in expanding industries. Internships can give you the experience needed to seize these opportunities. Visit www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#careers",
+              "#internships",
+              "#youngtalent",
+              "#jobopportunities"
+            ],
+            "linkedin": [
+              "#ukjobs",
+              "#careergrowth",
+              "#internships"
+            ],
+            "x": [
+              "#ukjobs",
+              "#careers"
+            ]
+          }
         }
       ]
     }
