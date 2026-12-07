@@ -1,10 +1,10 @@
 {
-  "week_id": "auto-2026-11-30",
-  "generated_at": "2026-11-30T16:43:10.551228+00:00",
+  "week_id": "auto-2026-12-07",
+  "generated_at": "2026-12-07T16:46:40.276217+00:00",
   "default_duration_seconds": 52,
   "source_summary": {
     "reddit_rss_signals": 0,
-    "google_trends_signals": 11,
+    "google_trends_signals": 13,
     "youtube_signals": 40,
     "seed_question_signals": 5,
     "warnings": [
@@ -29,17 +29,7 @@
         "detail": "HTTP Error 429: Too Many Requests"
       },
       {
-        "source": "serpapi-internship cv",
-        "title": "SerpApi Trends unavailable",
-        "detail": "The read operation timed out"
-      },
-      {
-        "source": "serpapi-assessment centre",
-        "title": "SerpApi Trends unavailable",
-        "detail": "The read operation timed out"
-      },
-      {
-        "source": "serpapi-interview rejection",
+        "source": "serpapi-graduate jobs",
         "title": "SerpApi Trends unavailable",
         "detail": "The read operation timed out"
       }
@@ -47,233 +37,11 @@
   },
   "topics": [
     {
-      "id": "gsc-cv-references",
-      "title": "Add References to Your CV the Right Way",
-      "source_post": "search-console",
-      "source_cluster": "cv",
-      "signal_score": 70,
-      "pain": 4,
-      "specificity": 4,
-      "curiosity": 4,
-      "utility": 5,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "manual-gsc",
-      "hook_candidates": [
-        "Should references go on your CV? Here's what UK employers expect.",
-        "Who should you ask to be your referee?"
-      ],
-      "promise": "Choose the right referees, ask them properly and know whether to list them on your CV.",
-      "proof_points": [
-        "Many UK CVs simply say 'References available on request' to save space.",
-        "Good referees are a tutor, a manager or a placement supervisor who knows your work.",
-        "Always ask permission first and tell referees which roles you are applying for."
-      ],
-      "core_takeaway": "Pick two people who know your work, ask first, and list contact details only when asked.",
-      "cta": "Get your CV ready and find roles on internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "search_console",
-          "title": "how to add references to a cv",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        },
-        {
-          "source": "search_console",
-          "title": "how to make a cv with reference of contact",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        }
-      ]
-    },
-    {
-      "id": "gsc-engineering-hard-skills",
-      "title": "Hard Skills to Put on an Engineering CV",
-      "source_post": "search-console",
-      "source_cluster": "skills",
-      "signal_score": 70,
-      "pain": 4,
-      "specificity": 4,
-      "curiosity": 4,
-      "utility": 5,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "manual-gsc",
-      "hook_candidates": [
-        "Applying for engineering internships? These are the skills to spell out.",
-        "'Good with computers' isn't a skill. Name the tool."
-      ],
-      "promise": "List the specific technical skills engineering employers look for, with proof for each.",
-      "proof_points": [
-        "Name the actual tools you have used, such as CAD software, MATLAB or Python.",
-        "Link each skill to a project, module or placement where you used it.",
-        "Group skills by type so recruiters can scan them quickly."
-      ],
-      "core_takeaway": "Name the tool, show where you used it, and group skills so they scan fast.",
-      "cta": "Find engineering internships on internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "search_console",
-          "title": "hard skills for engineers",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        },
-        {
-          "source": "search_console",
-          "title": "engineer hard skills",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        },
-        {
-          "source": "search_console",
-          "title": "hard skills needed for engineering",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        }
-      ]
-    },
-    {
-      "id": "gsc-work-ethic-cv",
-      "title": "Show Your Work Ethic on Your CV",
-      "source_post": "search-console",
-      "source_cluster": "cv",
-      "signal_score": 70,
-      "pain": 4,
-      "specificity": 4,
-      "curiosity": 4,
-      "utility": 5,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "manual-gsc",
-      "hook_candidates": [
-        "Writing 'hard-working' on your CV proves nothing. Here is what does.",
-        "How do you show work ethic without just saying it?"
-      ],
-      "promise": "Replace vague claims like 'hard-working' with evidence employers can trust.",
-      "proof_points": [
-        "Recruiters skip generic words like 'hard-working' and 'motivated'.",
-        "Evidence such as balancing study with a part-time job shows reliability.",
-        "Action verbs and outcomes show commitment better than adjectives."
-      ],
-      "core_takeaway": "Show it, don't say it: swap adjectives for examples of reliability, ownership and follow-through.",
-      "cta": "Put your work ethic to work: browse internships on internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "search_console",
-          "title": "how to describe good work ethic on a resume",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        }
-      ]
-    },
-    {
-      "id": "gsc-thank-you-email",
-      "title": "Send a Thank-You Email After an Interview",
-      "source_post": "search-console",
-      "source_cluster": "interview",
-      "signal_score": 70,
-      "pain": 4,
-      "specificity": 4,
-      "curiosity": 4,
-      "utility": 5,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "manual-gsc",
-      "hook_candidates": [
-        "The interview is over. One short email can still help you stand out.",
-        "What should you send after an interview, and when?"
-      ],
-      "promise": "Write a short, specific thank-you email within a day of your interview.",
-      "proof_points": [
-        "Send it within 24 hours while you are still fresh in their mind.",
-        "Mention one specific thing you discussed to show you were listening.",
-        "Keep it to a few sentences and finish by restating your interest in the role."
-      ],
-      "core_takeaway": "Within 24 hours: thank them, recall one detail, restate your interest. Five sentences max.",
-      "cta": "Line up your next interview on internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "search_console",
-          "title": "after interview email",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        },
-        {
-          "source": "search_console",
-          "title": "after interview thank you email",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        },
-        {
-          "source": "search_console",
-          "title": "chances of getting internship after interview",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        }
-      ]
-    },
-    {
-      "id": "gsc-mistake-question",
-      "title": "Answer 'Tell Me About a Mistake You Made'",
-      "source_post": "search-console",
-      "source_cluster": "interview",
-      "signal_score": 70,
-      "pain": 4,
-      "specificity": 4,
-      "curiosity": 4,
-      "utility": 5,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "manual-gsc",
-      "hook_candidates": [
-        "'Tell me about a time you made a mistake.' Don't panic, it's a gift.",
-        "The interview question everyone dreads has a simple formula."
-      ],
-      "promise": "Answer the mistake question honestly with a short story that ends in what you learned.",
-      "proof_points": [
-        "Interviewers ask it to see honesty and how you learn, not to catch you out.",
-        "Pick a real but small mistake, not a disaster and not a disguised strength.",
-        "Spend most of the answer on how you fixed it and what you do differently now."
-      ],
-      "core_takeaway": "Own it, fix it, learn from it: a real small mistake, the fix, and the habit you built.",
-      "cta": "Practise for your next interview and find roles on internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "search_console",
-          "title": "tell me a time you made a mistake interview question",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        },
-        {
-          "source": "search_console",
-          "title": "what is a mistake you made interview question",
-          "url": "",
-          "score": 70,
-          "meta": {}
-        }
-      ]
-    },
-    {
-      "id": "auto-cvs-for-internship-seekers",
-      "title": "CVs for Internship Seekers",
+      "id": "auto-cv-for-no-experience",
+      "title": "CV for No Experience",
       "source_post": "automated-topic-engine",
       "source_cluster": "cv",
-      "signal_score": 62.5,
+      "signal_score": 60.6,
       "pain": 3,
       "specificity": 3,
       "curiosity": 4,
@@ -283,17 +51,17 @@
       "brand_fit": 5,
       "angle_source": "llm",
       "hook_candidates": [
-        "Is your internship CV not getting noticed?",
+        "Struggling to fill your CV with no job experience?",
         "If you are stuck on cv, watch this before your next application."
       ],
-      "promise": "I will help you make your CV stand out for internships.",
+      "promise": "I'll teach you how to craft a CV without work experience.",
       "proof_points": [
-        "Recruiters spend seconds on initial CV reviews.",
-        "Relevant skills and achievements can make a CV memorable.",
-        "Clear and concise formats improve readability and impact."
+        "Skills-based CVs highlight potential over past roles.",
+        "Employers appreciate evidence of transferable skills.",
+        "Volunteering can demonstrate commitment and initiative."
       ],
-      "core_takeaway": "Focus on relevant coursework and projects that show skills.",
-      "cta": "Build a standout CV at internwise.co.uk.",
+      "core_takeaway": "Focus on skills learned through education and volunteering.",
+      "cta": "Discover more CV insights at internwise.co.uk.",
       "source_signals": [
         {
           "source": "seed_question",
@@ -314,193 +82,56 @@
           }
         },
         {
-          "source": "youtube",
-          "title": "how to make resume | resume kaise banaye | cv format in english | resume #shorts",
-          "url": "https://www.youtube.com/watch?v=FJwOCuCMeog",
-          "score": 45.55,
+          "source": "google_trends_serpapi",
+          "title": "cv for 16 year old with no experience",
+          "url": "",
+          "score": 34.0,
           "meta": {
-            "query": "no experience cv graduate",
-            "views": 98500,
-            "views_per_day": 1387.3
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "No Experience? Build Your Resume for FREE! 🔥 | BTech Students Telugu #shorts #resume",
-          "url": "https://www.youtube.com/watch?v=ZyAq7bwLk5Q",
-          "score": 35.97,
-          "meta": {
-            "query": "internship cv advice shorts",
-            "views": 1242,
-            "views_per_day": 1242.0
+            "seed": "no experience cv",
+            "rising_value": 70.0
           }
         },
         {
           "source": "youtube",
           "title": "How to make a resume with no experience",
           "url": "https://www.youtube.com/watch?v=neJnyi9lzy0",
-          "score": 33.13,
+          "score": 33.12,
           "meta": {
             "query": "no experience cv graduate",
-            "views": 3733,
-            "views_per_day": 31.4
+            "views": 3924,
+            "views_per_day": 31.1
           }
         },
         {
           "source": "youtube",
-          "title": "Teacher CV for Freshers & Experienced Teachers 📄 | Best Resume Format #HappyTeaching",
+          "title": "No Experience? Build Your Resume for FREE! \ud83d\udd25 | BTech Students Telugu #shorts #resume",
+          "url": "https://www.youtube.com/watch?v=ZyAq7bwLk5Q",
+          "score": 31.72,
+          "meta": {
+            "query": "internship cv advice shorts",
+            "views": 1446,
+            "views_per_day": 180.8
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "Teacher CV for Freshers & Experienced Teachers \ud83d\udcc4 | Best Resume Format #HappyTeaching",
           "url": "https://www.youtube.com/watch?v=wAp3rcgLvRk",
           "score": 26.49,
           "meta": {
             "query": "no experience cv graduate",
-            "views": 37315,
-            "views_per_day": 122.7
+            "views": 38238,
+            "views_per_day": 123.0
           }
         }
       ]
     },
     {
-      "id": "auto-navigate-job-schemes-2027",
-      "title": "Navigate Job Schemes 2027",
-      "source_post": "automated-topic-engine",
-      "source_cluster": "graduate-jobs",
-      "signal_score": 58.0,
-      "pain": 3,
-      "specificity": 3,
-      "curiosity": 4,
-      "utility": 4,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "llm",
-      "hook_candidates": [
-        "Struggling to understand graduate schemes for 2027?",
-        "If you are stuck on graduate jobs, watch this before your next application."
-      ],
-      "promise": "I will show you how to decode and choose the right schemes.",
-      "proof_points": [
-        "Graduate schemes offer structured training and career progression.",
-        "Many schemes recruit a year in advance, so planning is key.",
-        "Different sectors offer varied schemes with unique benefits."
-      ],
-      "core_takeaway": "Identify schemes that align with your career goals.",
-      "cta": "Find your match at internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "google_trends_serpapi",
-          "title": "2027 graduate jobs",
-          "url": "",
-          "score": 49.0,
-          "meta": {
-            "seed": "graduate jobs",
-            "rising_value": 5000.0
-          }
-        },
-        {
-          "source": "google_trends_serpapi",
-          "title": "graduate schemes 2027",
-          "url": "",
-          "score": 49.0,
-          "meta": {
-            "seed": "graduate jobs",
-            "rising_value": 4350.0
-          }
-        },
-        {
-          "source": "google_trends_serpapi",
-          "title": "graduate jobs 2026",
-          "url": "",
-          "score": 49.0,
-          "meta": {
-            "seed": "graduate jobs",
-            "rising_value": 450.0
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto-craft-accounting-cover-letters",
-      "title": "Craft Accounting Cover Letters",
-      "source_post": "automated-topic-engine",
-      "source_cluster": "cover-letter",
-      "signal_score": 54.0,
-      "pain": 3,
-      "specificity": 3,
-      "curiosity": 4,
-      "utility": 4,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "llm",
-      "hook_candidates": [
-        "Not sure how to write a standout accounting cover letter?",
-        "If you are stuck on cover letter, watch this before your next application."
-      ],
-      "promise": "I will guide you to tailor your cover letter for accounting roles.",
-      "proof_points": [
-        "Accounting cover letters should reflect attention to detail.",
-        "Employers value practical experience alongside academic achievements.",
-        "Including industry-specific software knowledge can be a plus."
-      ],
-      "core_takeaway": "Highlight relevant skills and experiences specific to accounting.",
-      "cta": "Discover how at internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "google_trends_serpapi",
-          "title": "accounting internship cover letter",
-          "url": "",
-          "score": 51.0,
-          "meta": {
-            "seed": "cover letter internship",
-            "rising_value": 250.0
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto-land-jobs-without-experience",
-      "title": "Land Jobs Without Experience",
-      "source_post": "automated-topic-engine",
-      "source_cluster": "experience",
-      "signal_score": 50.0,
-      "pain": 3,
-      "specificity": 3,
-      "curiosity": 4,
-      "utility": 4,
-      "timeliness": 3,
-      "discussion": 3,
-      "brand_fit": 5,
-      "angle_source": "llm",
-      "hook_candidates": [
-        "Struggling to find a graduate job without experience?",
-        "If you are stuck on experience, watch this before your next application."
-      ],
-      "promise": "I will teach you how to secure a job despite limited experience.",
-      "proof_points": [
-        "Employers value skills that can transfer across roles.",
-        "Volunteering shows initiative and willingness to learn.",
-        "Highlighting achievements can compensate for lack of experience."
-      ],
-      "core_takeaway": "Leverage transferable skills and volunteer work.",
-      "cta": "Start your career at internwise.co.uk.",
-      "source_signals": [
-        {
-          "source": "seed_question",
-          "title": "how to get graduate job with no experience",
-          "url": "",
-          "score": 47.0,
-          "meta": {
-            "configured": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto-crack-interviews-with-ai-help",
-      "title": "Crack Interviews with AI Help",
+      "id": "auto-nail-tell-me-about-yourself",
+      "title": "Nail 'Tell Me About Yourself'",
       "source_post": "automated-topic-engine",
       "source_cluster": "interview",
-      "signal_score": 45.8,
+      "signal_score": 53.3,
       "pain": 3,
       "specificity": 3,
       "curiosity": 4,
@@ -510,18 +141,29 @@
       "brand_fit": 5,
       "angle_source": "llm",
       "hook_candidates": [
-        "Using AI but still failing interviews?",
+        "Struggling with 'Tell me about yourself' in interviews?",
         "If you are stuck on interview, watch this before your next application."
       ],
-      "promise": "I will show you how to get real interview calls using AI.",
+      "promise": "I'll show you how to craft an impactful answer.",
       "proof_points": [
-        "AI can simulate realistic interview scenarios for practice.",
-        "Personalised preparation increases confidence and performance.",
-        "Feedback from AI tools helps refine answers."
+        "A structured response shows clarity and direction.",
+        "Interviewers look for progression and potential.",
+        "Linking past experiences to future goals impresses employers."
       ],
-      "core_takeaway": "Use AI to personalise and rehearse your interview responses.",
-      "cta": "Master interviews at internwise.co.uk.",
+      "core_takeaway": "Structure your response with past, present, future.",
+      "cta": "Master interview questions at internwise.co.uk.",
       "source_signals": [
+        {
+          "source": "youtube",
+          "title": "Grad pro tip: When answering interview questions, keep your answers cocky and super f**king weird",
+          "url": "https://www.youtube.com/watch?v=s1gli2doLc8",
+          "score": 45.01,
+          "meta": {
+            "query": "graduate job interview tips shorts",
+            "views": 1568333,
+            "views_per_day": 8001.7
+          }
+        },
         {
           "source": "seed_question",
           "title": "why do I keep failing interviews",
@@ -542,56 +184,83 @@
         },
         {
           "source": "youtube",
-          "title": "Job Interview Manners in Japan🇯🇵 #shorts",
+          "title": "Job Interview Manners in Japan\ud83c\uddef\ud83c\uddf5 #shorts",
           "url": "https://www.youtube.com/watch?v=r5HgMuvz2NM",
-          "score": 22.91,
+          "score": 22.7,
           "meta": {
             "query": "graduate job interview tips shorts",
-            "views": 733366,
-            "views_per_day": 2477.6
+            "views": 734786,
+            "views_per_day": 2425.0
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "How to Give an Impressive Demo Lecture | Assistant Professor Interview Tips",
+          "url": "https://www.youtube.com/watch?v=gt-0B-Dhl04",
+          "score": 22.67,
+          "meta": {
+            "query": "graduate job interview tips shorts",
+            "views": 50485,
+            "views_per_day": 917.9
           }
         },
         {
           "source": "youtube",
           "title": "How to Start Government Job Preparation? | APPSC Group 2 Ranker Keerthana Interview | #shorts",
           "url": "https://www.youtube.com/watch?v=JSH-9_n8n94",
-          "score": 21.79,
+          "score": 21.82,
           "meta": {
             "query": "graduate job interview tips shorts",
-            "views": 197901,
-            "views_per_day": 696.8
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "How to Use Claude AI for Job Application (5 Interview Calls in 1 Week)",
-          "url": "https://www.youtube.com/watch?v=drq2xcrYRIQ",
-          "score": 21.77,
-          "meta": {
-            "query": "linkedin profile job search",
-            "views": 143172,
-            "views_per_day": 691.7
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "Cruise Ship Jobs for Filipinos | How to Apply, Requirements & Interview Tips✨",
-          "url": "https://www.youtube.com/watch?v=Tm8sB7yHWiM",
-          "score": 19.1,
-          "meta": {
-            "query": "no experience cv graduate",
-            "views": 7074,
-            "views_per_day": 24.7
+            "views": 205249,
+            "views_per_day": 705.3
           }
         }
       ]
     },
     {
-      "id": "auto-linkedin-profile-for-mbas",
-      "title": "LinkedIn Profile for MBAs",
+      "id": "auto-land-jobs-without-experience",
+      "title": "Land Jobs Without Experience",
+      "source_post": "automated-topic-engine",
+      "source_cluster": "experience",
+      "signal_score": 50.0,
+      "pain": 3,
+      "specificity": 3,
+      "curiosity": 4,
+      "utility": 4,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "llm",
+      "hook_candidates": [
+        "Think you can't get a graduate job without experience?",
+        "If you are stuck on experience, watch this before your next application."
+      ],
+      "promise": "I'll reveal ways to land a job without prior experience.",
+      "proof_points": [
+        "Employers value learning ability and adaptability.",
+        "Soft skills can be as important as technical ones.",
+        "Educational achievements can demonstrate capability and work ethic."
+      ],
+      "core_takeaway": "Highlight skills and learning potential over job history.",
+      "cta": "Find more job hunting tips at internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "seed_question",
+          "title": "how to get graduate job with no experience",
+          "url": "",
+          "score": 47.0,
+          "meta": {
+            "configured": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto-connect-ai-to-linkedin",
+      "title": "Connect AI to LinkedIn",
       "source_post": "automated-topic-engine",
       "source_cluster": "linkedin",
-      "signal_score": 40.0,
+      "signal_score": 39.6,
       "pain": 3,
       "specificity": 3,
       "curiosity": 3,
@@ -601,88 +270,137 @@
       "brand_fit": 5,
       "angle_source": "llm",
       "hook_candidates": [
-        "Wondering how to enhance your LinkedIn profile as an MBA?",
+        "Want to boost your LinkedIn profile using AI?",
         "If you are stuck on linkedin, watch this before your next application."
       ],
-      "promise": "I will show you how to design a compelling MBA LinkedIn profile.",
+      "promise": "I'll guide you on connecting AI tools with LinkedIn.",
       "proof_points": [
-        "LinkedIn is a powerful networking tool for MBA graduates.",
-        "A well-crafted profile can attract potential employers and connections.",
-        "Highlighting projects and leadership roles can set you apart."
+        "AI can suggest keywords that enhance visibility.",
+        "Automated tools help maintain a consistent posting schedule.",
+        "AI insights can tailor your profile to specific job markets."
       ],
-      "core_takeaway": "Use your profile to showcase leadership and strategic skills.",
-      "cta": "Enhance your profile at internwise.co.uk.",
+      "core_takeaway": "Use AI to generate insightful LinkedIn content.",
+      "cta": "Learn more about LinkedIn strategies at internwise.co.uk.",
       "source_signals": [
         {
           "source": "youtube",
-          "title": "💼 MBA Profile Building Strategy 2026 | Internship, LinkedIn & Networking Tips #mba #shorts",
+          "title": "\ud83d\udcbc MBA Profile Building Strategy 2026 | Internship, LinkedIn & Networking Tips #mba #shorts",
           "url": "https://www.youtube.com/watch?v=mbtinpvgz38",
           "score": 26.01,
           "meta": {
             "query": "internship cv advice shorts",
-            "views": 454,
-            "views_per_day": 3.2
+            "views": 462,
+            "views_per_day": 3.1
           }
         },
         {
           "source": "youtube",
-          "title": "How To Connect My LinkedIn And Claude AI (𝟮𝟬𝟮𝟲) | 100% WORKS & EASY | Connect LinkedIn To Claude",
+          "title": "How To Connect My LinkedIn And Claude AI (\ud835\udfee\ud835\udfec\ud835\udfee\ud835\udff2) | 100% WORKS & EASY | Connect LinkedIn To Claude",
           "url": "https://www.youtube.com/watch?v=hasA9fuX6L4",
-          "score": 24.97,
+          "score": 24.94,
           "meta": {
             "query": "linkedin profile job search",
-            "views": 97169,
-            "views_per_day": 493.2
+            "views": 98969,
+            "views_per_day": 485.1
           }
         },
         {
           "source": "youtube",
-          "title": "Linkedin Profile Kaise Banaye | Linkedin Account Kaise Banaye | Linkedin Me Login Kaise Kare",
-          "url": "https://www.youtube.com/watch?v=WqKWWs1itGs",
-          "score": 24.88,
+          "title": "How to Rewrite Your LinkedIn Profile Using AI (Claude Tutorial)",
+          "url": "https://www.youtube.com/watch?v=h342qqDSorM",
+          "score": 21.48,
           "meta": {
             "query": "linkedin profile job search",
-            "views": 128025,
-            "views_per_day": 969.9
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "😱 ChatGPT KILLED LinkedIn 🔥 #shorts",
-          "url": "https://www.youtube.com/watch?v=hDtSuF3gAQc",
-          "score": 20.21,
-          "meta": {
-            "query": "linkedin profile job search",
-            "views": 124385,
-            "views_per_day": 1802.7
+            "views": 107779,
+            "views_per_day": 619.4
           }
         },
         {
           "source": "google_trends_serpapi",
           "title": "linkedin",
           "url": "",
-          "score": 19.0,
+          "score": 21.0,
           "meta": {
-            "seed": "no experience cv",
-            "rising_value": 60.0
+            "seed": "cover letter internship",
+            "rising_value": 80.0
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "\ud83d\ude31 ChatGPT KILLED LinkedIn \ud83d\udd25 #shorts",
+          "url": "https://www.youtube.com/watch?v=hDtSuF3gAQc",
+          "score": 19.59,
+          "meta": {
+            "query": "linkedin profile job search",
+            "views": 125145,
+            "views_per_day": 1646.6
           }
         },
         {
           "source": "youtube",
           "title": "I literally used Claude (and Apify and LinkedIn) to apply to unlimited jobs",
           "url": "https://www.youtube.com/watch?v=AOgvN2ePeRM",
-          "score": 16.78,
+          "score": 16.83,
           "meta": {
             "query": "linkedin profile job search",
-            "views": 168182,
-            "views_per_day": 944.8
+            "views": 177076,
+            "views_per_day": 957.2
           }
         }
       ]
     },
     {
-      "id": "auto-spot-quality-internships-fast",
-      "title": "Spot Quality Internships Fast",
+      "id": "auto-cut-cover-letter-jargon",
+      "title": "Cut Cover Letter Jargon",
+      "source_post": "automated-topic-engine",
+      "source_cluster": "cover-letter",
+      "signal_score": 26.0,
+      "pain": 3,
+      "specificity": 3,
+      "curiosity": 3,
+      "utility": 4,
+      "timeliness": 3,
+      "discussion": 3,
+      "brand_fit": 5,
+      "angle_source": "llm",
+      "hook_candidates": [
+        "Is your cover letter filled with buzzwords?",
+        "If you are stuck on cover letter, watch this before your next application."
+      ],
+      "promise": "I will show you how to strip the jargon from your cover letter.",
+      "proof_points": [
+        "Hiring managers want specific examples, not generic phrases.",
+        "Clear language makes your application stand out.",
+        "Evidence of your skills is more convincing than empty words."
+      ],
+      "core_takeaway": "Replace buzzwords with concrete achievements.",
+      "cta": "Find more cover letter tips at internwise.co.uk.",
+      "source_signals": [
+        {
+          "source": "google_trends_serpapi",
+          "title": "cover letter format",
+          "url": "",
+          "score": 21.0,
+          "meta": {
+            "seed": "cover letter internship",
+            "rising_value": 80.0
+          }
+        },
+        {
+          "source": "google_trends_serpapi",
+          "title": "cover letter",
+          "url": "",
+          "score": 19.0,
+          "meta": {
+            "seed": "internship cv",
+            "rising_value": 60.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto-landing-a-luxury-internship",
+      "title": "Landing a Luxury Internship",
       "source_post": "automated-topic-engine",
       "source_cluster": "internship-quality",
       "signal_score": 16.1,
@@ -695,31 +413,31 @@
       "brand_fit": 5,
       "angle_source": "llm",
       "hook_candidates": [
-        "Worried about choosing the right internship?",
+        "Dreaming of an internship at a luxury brand?",
         "If you are stuck on internship quality, watch this before your next application."
       ],
-      "promise": "I will teach you how to quickly assess internship quality.",
+      "promise": "I'll share steps to secure a high-end internship.",
       "proof_points": [
-        "Quality internships offer real-world experience and learning.",
-        "Mentorship can provide valuable career guidance.",
-        "Skill development opportunities can enhance employability."
+        "Luxury brands value attention to detail and brand alignment.",
+        "Networking with industry professionals can open doors.",
+        "Understanding the brand's ethos is crucial for your application."
       ],
-      "core_takeaway": "Look for internships offering mentorship and skill development.",
-      "cta": "Find quality internships at internwise.co.uk.",
+      "core_takeaway": "Tailor your application to the brand's unique style.",
+      "cta": "Explore more internship tips at internwise.co.uk.",
       "source_signals": [
         {
           "source": "youtube",
           "title": "10/10 things I did to land my first luxury internship at LVMH Paris",
           "url": "https://www.youtube.com/watch?v=gaYZB9gR7nY",
-          "score": 13.11,
+          "score": 13.1,
           "meta": {
             "query": "internship cv advice shorts",
-            "views": 2108,
-            "views_per_day": 26.4
+            "views": 2155,
+            "views_per_day": 24.8
           }
         }
       ]
     }
   ],
-  "fingerprint": "035422724bc383fd"
+  "fingerprint": "9a1fca265abd623f"
 }
