@@ -16935,7 +16935,7 @@
       "id": "week28",
       "label": "Week 28",
       "weekCommencing": "2026-12-07",
-      "builtAt": 1796744760,
+      "builtAt": 1796752621,
       "posts": [
         {
           "id": "week28-mon-quote",
@@ -18056,6 +18056,50 @@
             "x": [
               "#ukhiring",
               "#careertips"
+            ]
+          }
+        },
+        {
+          "id": "week28-wed-news",
+          "day": "Wed 9 Dec",
+          "lane": "news",
+          "title": "Drop in Permanent Job Placements Noted",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "In November 2026, the Recruitment and Employment Confederation reported a decline in permanent job placements in the UK. This shift highlights a change in recruitment patterns that could impact new entrants to the job market.\n\nFor students and graduates, this means that securing a full-time position might become more challenging. It’s essential to focus on developing skills and gaining experience to differentiate yourself from other candidates.\n\nInternships present a great opportunity to build your CV with practical experience. By completing a internship, you not only gain valuable industry insights but also enhance your employability in a competitive market.\n\nSource: Personnel Today.",
+          "hashtags": [
+            "#jobmarket",
+            "#internships",
+            "#careergrowth",
+            "#ukjobs",
+            "#employmenttips"
+          ],
+          "captions": {
+            "ig-fb": "In November 2026, the Recruitment and Employment Confederation reported a decline in permanent job placements in the UK. This shift highlights a change in recruitment patterns that could impact new entrants to the job market.\n\nFor students and graduates, this means that securing a full-time position might become more challenging. It’s essential to focus on developing skills and gaining experience to differentiate yourself from other candidates.\n\nInternships present a great opportunity to build your CV with practical experience. By completing a internship, you not only gain valuable industry insights but also enhance your employability in a competitive market.\n\nSource: Personnel Today.",
+            "linkedin": "The Recruitment and Employment Confederation's latest figures indicate a fall in permanent job placements in the UK for November 2026. This change suggests a shift in how employers are recruiting, with potential implications for those entering the workforce.\n\nFor students and graduates, this could mean facing increased competition for full-time roles. It underscores the importance of building a strong skill set and gaining relevant experiences to stand out in the job market.\n\nInternships offer a practical way to gain industry experience and improve your employment prospects. By engaging in a internship, you can develop valuable skills that make you more appealing to employers.\n\nSource: Personnel Today.",
+            "x": "UK permanent job placements fell in Nov 2026, hinting at tougher competition for grads. Stand out by enhancing your skills and gaining experience. Internships can be a key stepping stone. (Source: Personnel Today)",
+            "threads": "November 2026 saw a drop in UK permanent job placements, indicating a shift in recruitment patterns. For students and grads, it's vital to enhance skills and gain experience. Internships offer a pathway to boost employability. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#jobmarket",
+              "#internships",
+              "#careergrowth",
+              "#ukjobs",
+              "#employmenttips"
+            ],
+            "linkedin": [
+              "#jobmarket",
+              "#internships",
+              "#careeradvice"
+            ],
+            "x": [
+              "#jobmarket",
+              "#internships"
             ]
           }
         }
