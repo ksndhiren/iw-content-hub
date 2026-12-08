@@ -39,6 +39,10 @@ FEEDS = [
     ("GOV.UK Education",   "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-education"),
     ("The Guardian",       "https://www.theguardian.com/education/universities/rss"),
     ("BBC UK",             "https://feeds.bbci.co.uk/news/uk/rss.xml"),
+    # Added 8 Dec 2026: Personnel Today and FE News now 403 every request (local
+    # and GitHub alike), which left one usable item and failed two news runs.
+    ("HR Grapevine",       "https://www.hrgrapevine.com/rss"),
+    ("The Guardian",       "https://www.theguardian.com/business/rss"),
 ]
 
 # Bias toward items relevant to a job-board / early-career audience.

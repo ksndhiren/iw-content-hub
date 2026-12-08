@@ -16935,7 +16935,7 @@
       "id": "week28",
       "label": "Week 28",
       "weekCommencing": "2026-12-07",
-      "builtAt": 1796570741,
+      "builtAt": 1796744760,
       "posts": [
         {
           "id": "week28-mon-quote",
@@ -18012,6 +18012,50 @@
             "x": [
               "#ukjobs",
               "#careers"
+            ]
+          }
+        },
+        {
+          "id": "week28-tue-news",
+          "day": "Tue 8 Dec",
+          "lane": "news",
+          "title": "UK Hiring Slows, Candidate Pool Grows",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "UK employers are slowing down on hiring as they reassess workforce investments with an eye towards 2027. This cooling in the job market comes just as the number of job seekers is climbing. Meanwhile, wages are struggling to keep pace with inflation, making it a challenging time for those entering the workforce. \n\nFor students and recent grads, this means the job market is becoming more competitive. With more candidates vying for fewer positions, standing out is crucial. It's a reminder that job security might not be guaranteed, and adaptability is key. \n\nInternships can be a vital stepping stone in this environment. They provide real-world experience and help you build a network, making you more attractive to employers. Plus, they are a practical way to get a foot in the door while the market stabilises. \n\nSource: HR Grapevine.",
+          "hashtags": [
+            "#ukjobs",
+            "#graduateopportunities",
+            "#internships",
+            "#workforce",
+            "#careeradvice"
+          ],
+          "captions": {
+            "ig-fb": "UK employers are slowing down on hiring as they reassess workforce investments with an eye towards 2027. This cooling in the job market comes just as the number of job seekers is climbing. Meanwhile, wages are struggling to keep pace with inflation, making it a challenging time for those entering the workforce. \n\nFor students and recent grads, this means the job market is becoming more competitive. With more candidates vying for fewer positions, standing out is crucial. It's a reminder that job security might not be guaranteed, and adaptability is key. \n\nInternships can be a vital stepping stone in this environment. They provide real-world experience and help you build a network, making you more attractive to employers. Plus, they are a practical way to get a foot in the door while the market stabilises. \n\nSource: HR Grapevine.",
+            "linkedin": "As UK employers pump the brakes on hiring due to future workforce investment considerations, the job market is cooling. The number of job seekers is on the rise, while wages aren't matching inflation rates. This makes the search for employment increasingly tough for those just stepping into the job market. \n\nFor students and recent graduates, this means heightened competition for available roles. With more applicants and fewer opportunities, it's essential to develop skills that set you apart and be prepared for a potentially volatile job landscape. \n\nInternships come into play as a strategic advantage. They offer not just experience but also a chance to establish connections within industries, which can be invaluable in a market with limited job openings. \n\nSource: HR Grapevine.",
+            "x": "UK hiring declines as employers reassess investments, while job seekers rise and wages lag behind inflation. Graduates face stiffer competition. Internships can help by providing crucial experience and networking. (Source: HR Grapevine)",
+            "threads": "UK hiring slows, but job seekers are on the rise. With wages lagging inflation, grads face stiff competition. Internships offer valuable experience and networking in a challenging market. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#graduateopportunities",
+              "#internships",
+              "#workforce",
+              "#careeradvice"
+            ],
+            "linkedin": [
+              "#ukjobmarket",
+              "#careerdevelopment",
+              "#graduatejobs"
+            ],
+            "x": [
+              "#ukhiring",
+              "#careertips"
             ]
           }
         }

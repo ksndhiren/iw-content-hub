@@ -98,6 +98,9 @@ jobs:
         # day-prior rule is waived for this one case) and post it below.
         id: catchup
         if: github.event_name == 'schedule'
+        # A failed catch-up (no usable story for today) must not stop tomorrow's
+        # day-prior build below: on 8 Dec 2026 it took both days down.
+        continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
