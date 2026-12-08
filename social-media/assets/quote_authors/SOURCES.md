@@ -62,3 +62,13 @@ Keep this file updated whenever a new quote-author portrait is added. Quote grap
 | Aesop | `aesop.jpg` | https://commons.wikimedia.org/wiki/File:Aesop_pushkin01.jpg | CC BY-SA 3.0, user:shakko. Auto-added by quote_topup.py. |
 | Horace | `horace.jpg` | https://commons.wikimedia.org/wiki/File:(contorniate_M%C3%A9daillon_Horace_Rome_(...)Horace_(0065-0008_btv1b11343890r_1_(cropped).jpg | Public domain. Auto-added by quote_topup.py. |
 | Ovid | `ovid.jpg` | https://commons.wikimedia.org/wiki/File:Ovid_by_an_anonymous_sculptor.jpg | CC BY-SA 4.0, Lucasaw. Auto-added by quote_topup.py. |
+| Rabindranath Tagore | `rabindranath-tagore.jpg` | https://commons.wikimedia.org/wiki/File:1926_Rabindrath_Tagore.jpg | CC BY 4.0, Georges Chevalier. Auto-added by quote_topup.py. |
+| Plutarch | `plutarch.jpg` | https://commons.wikimedia.org/wiki/File:Portrait_of_a_philosopher,_maybe_Plutarch,_2nd_century_BC,_AM_Delphi,_0135.jpg | CC BY-SA 4.0, Zde. Auto-added by quote_topup.py. |
+| Cicero | `cicero.jpg` | https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg | CC BY-SA 4.0, José Luiz. Auto-added by quote_topup.py. |
+| Ludwig van Beethoven | `ludwig-van-beethoven.jpg` | https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg | Public domain. Auto-added by quote_topup.py. |
+| Claude Monet | `claude-monet.jpg` | https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg | Public domain. Auto-added by quote_topup.py. |
+| Auguste Rodin | `auguste-rodin.jpg` | https://commons.wikimedia.org/wiki/File:Auguste_Rodin_by_George_Charles_Beresford_(NPG_x6573).jpg | Public domain. Auto-added by quote_topup.py. |
+| John Keats | `john-keats.jpg` | https://commons.wikimedia.org/wiki/File:John_Keats_by_William_Hilton_circa_1822_02.jpg | Public domain. Auto-added by quote_topup.py. |
+| William Wordsworth | `william-wordsworth.jpg` | https://commons.wikimedia.org/wiki/File:Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg | Public domain. Auto-added by quote_topup.py. |
+| William Blake | `william-blake.jpg` | https://commons.wikimedia.org/wiki/File:William_Blake_by_Thomas_Phillips.jpg | Public domain. Auto-added by quote_topup.py. |
+| Jonathan Swift | `jonathan-swift.jpg` | https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg | Public domain. Auto-added by quote_topup.py. |
