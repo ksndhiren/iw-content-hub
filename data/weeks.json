@@ -16935,7 +16935,7 @@
       "id": "week28",
       "label": "Week 28",
       "weekCommencing": "2026-12-07",
-      "builtAt": 1796752621,
+      "builtAt": 1796778930,
       "posts": [
         {
           "id": "week28-mon-quote",
@@ -18099,6 +18099,50 @@
             ],
             "x": [
               "#jobmarket",
+              "#internships"
+            ]
+          }
+        },
+        {
+          "id": "week28-thu-news",
+          "day": "Thu 10 Dec",
+          "lane": "news",
+          "title": "Graduate Jobs Halve in the UK",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "Graduate job opportunities in the UK have nearly halved between 2025 and 2026, leaving many graduates stuck in entry-level positions well into their late 20s. This significant drop limits career progression and financial security for many young professionals. \n\nFor students and graduates, this means navigating a more challenging job market where moving beyond the initial rung of the career ladder is tough. It emphasises the importance of gaining relevant experience early on. \n\nInternships, especially paid ones, can be a crucial stepping stone. They offer practical skills and insights into industries, helping to fill the gap left by dwindling job openings. Getting hands-on experience through internships can enhance your employability and set you up for success in a competitive job market. \n\nSource: The Guardian.",
+          "hashtags": [
+            "#ukjobs",
+            "#graduateopportunities",
+            "#internships",
+            "#careergrowth",
+            "#jobmarket"
+          ],
+          "captions": {
+            "ig-fb": "Graduate job opportunities in the UK have nearly halved between 2025 and 2026, leaving many graduates stuck in entry-level positions well into their late 20s. This significant drop limits career progression and financial security for many young professionals. \n\nFor students and graduates, this means navigating a more challenging job market where moving beyond the initial rung of the career ladder is tough. It emphasises the importance of gaining relevant experience early on. \n\nInternships, especially paid ones, can be a crucial stepping stone. They offer practical skills and insights into industries, helping to fill the gap left by dwindling job openings. Getting hands-on experience through internships can enhance your employability and set you up for success in a competitive job market. \n\nSource: The Guardian.",
+            "linkedin": "In the UK, graduate job opportunities have nearly halved between 2025 and 2026. This steep decline has left many graduates in their late 20s stuck in low-security, entry-level roles, struggling to find pathways to advancement and financial stability. \n\nThis situation highlights the increasing difficulty for new graduates to progress beyond initial positions. With fewer opportunities available, it becomes even more crucial to gain relevant experience and skills early in your career.\n\nInternships can play a key role here, providing the practical experience and industry insights needed to stand out. By taking up internships, students and graduates can bridge the gap to more secure and advanced roles, making them more competitive in the job market. \n\nSource: The Guardian.",
+            "x": "UK graduate jobs nearly halved between 2025-2026, stranding many in entry-level roles. It's more vital than ever for students to gain experience through internships to boost their career prospects. (Source: The Guardian)",
+            "threads": "Graduate jobs in the UK almost halved between 2025 and 2026, leaving many stuck in entry-level roles. This highlights the need for practical experience. internships can bridge this gap, enhancing your employability. Get started at www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#graduateopportunities",
+              "#internships",
+              "#careergrowth",
+              "#jobmarket"
+            ],
+            "linkedin": [
+              "#ukjobs",
+              "#graduatecareers",
+              "#internshipopportunities"
+            ],
+            "x": [
+              "#ukjobs",
               "#internships"
             ]
           }
