@@ -16935,7 +16935,7 @@
       "id": "week28",
       "label": "Week 28",
       "weekCommencing": "2026-12-07",
-      "builtAt": 1796778930,
+      "builtAt": 1796880999,
       "posts": [
         {
           "id": "week28-mon-quote",
@@ -18144,6 +18144,50 @@
             "x": [
               "#ukjobs",
               "#internships"
+            ]
+          }
+        },
+        {
+          "id": "week28-fri-news",
+          "day": "Fri 11 Dec",
+          "lane": "news",
+          "title": "Youth Initiative Tackles Skills Gap",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "A UK construction firm is addressing the industry's skills gap by placing young talent in pivotal roles. A former apprentice, now 23, is overseeing major regeneration projects. This initiative shows the power of investing in youth. For students and graduates, it means opportunities are there to make a real impact early on. Internships are key, offering the hands-on experience needed to step into such roles confidently. Source: HR Grapevine.",
+          "hashtags": [
+            "#constructioncareers",
+            "#youthleadership",
+            "#skillsgap",
+            "#internships",
+            "#ukjobs"
+          ],
+          "captions": {
+            "ig-fb": "A UK construction firm is addressing the industry's skills gap by placing young talent in pivotal roles. A former apprentice, now 23, is overseeing major regeneration projects. This initiative shows the power of investing in youth. For students and graduates, it means opportunities are there to make a real impact early on. Internships are key, offering the hands-on experience needed to step into such roles confidently. Source: HR Grapevine.",
+            "linkedin": "In the UK, a construction company is tackling the skills gap by empowering young talent. A 23-year-old former apprentice is now leading significant regeneration projects. This strategy underscores the importance of nurturing fresh talent, demonstrating their potential to drive industry change. For students and graduates, this highlights the impact they can have early in their careers. Internships play a crucial role, providing the practical skills needed. Source: HR Grapevine.",
+            "x": "A UK construction firm is betting on young talent to close the skills gap. A 23-year-old former apprentice leads major projects, showing the power of investing in youth. Internships help bridge the gap by offering practical experience. (Source: HR Grapevine)",
+            "threads": "A UK firm is closing the skills gap by empowering young talent. A 23-year-old is already leading big projects. This shows the power of investing in youth. Internships provide the experience needed for such roles. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#constructioncareers",
+              "#youthleadership",
+              "#skillsgap",
+              "#internships",
+              "#ukjobs"
+            ],
+            "linkedin": [
+              "#skillsdevelopment",
+              "#youthinconstruction",
+              "#internships"
+            ],
+            "x": [
+              "#youthpower",
+              "#skillsgap"
             ]
           }
         }
