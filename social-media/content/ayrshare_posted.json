@@ -12035,5 +12035,53 @@
     "at": "2026-12-09T01:15:48.182181",
     "network": "facebook",
     "scheduleDate": "2026-12-10T08:00:00Z"
+  },
+  "week28-fri-news:instagram": {
+    "id": "Ar2lTO07jc0SS8dfIXnz",
+    "at": "2026-12-10T05:36:46.799386",
+    "network": "instagram",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:facebook": {
+    "id": "CeEmnJ5KQGvNOTrJz8gh",
+    "at": "2026-12-10T05:36:48.277887",
+    "network": "facebook",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:linkedin": {
+    "id": "VjS3xVHlONh3zDszOh1i",
+    "at": "2026-12-10T05:36:49.822280",
+    "network": "linkedin",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:threads": {
+    "id": "S2TREGxiXXqt2RKrNpO3",
+    "at": "2026-12-10T05:36:51.216846",
+    "network": "threads",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:gmb": {
+    "id": "8wLsotzqxYeoxNCO3hVU",
+    "at": "2026-12-10T05:36:52.585863",
+    "network": "gmb",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:pinterest": {
+    "id": "MXQv2K1KWqZz63tmDTsj",
+    "at": "2026-12-10T05:36:53.351812",
+    "network": "pinterest",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:instagram:story": {
+    "id": "FOlFnwenViDioSehi9D6",
+    "at": "2026-12-10T05:36:54.668982",
+    "network": "instagram",
+    "scheduleDate": "2026-12-11T08:00:00Z"
+  },
+  "week28-fri-news:facebook:story": {
+    "id": "ux6vUsdfntksqWoKRE63",
+    "at": "2026-12-10T05:36:56.147923",
+    "network": "facebook",
+    "scheduleDate": "2026-12-11T08:00:00Z"
   }
 }
