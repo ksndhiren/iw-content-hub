@@ -18192,6 +18192,58 @@
           }
         }
       ]
+    },
+    {
+      "id": "week29",
+      "label": "Week 29",
+      "weekCommencing": "2026-12-14",
+      "builtAt": 1797141218,
+      "posts": [
+        {
+          "id": "week29-mon-news",
+          "day": "Mon 14 Dec",
+          "lane": "news",
+          "title": "Royal Mail Rejects Applicants Lacking Licences",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "Royal Mail, one of the UK's major employers, is reportedly rejecting 15,000 applicants each year simply because they lack a valid driving licence. This requirement is particularly relevant due to the ageing workforce within the logistics and postal sectors, which may be increasing the demand for new drivers.\n\nFor students and recent graduates, this highlights an important consideration when entering the job market. Many roles, even those that don't necessarily involve driving as a primary duty, might still require a valid driving licence. It's a factor that can unexpectedly limit your options if overlooked.\n\nIf you're preparing to step into the workforce, consider the practical skills and qualifications that might be required beyond your degree. Internships can be a valuable way to gain insight into these expectations early on, allowing you to better tailor your preparations and increase your employability. Source: HR Grapevine.",
+          "hashtags": [
+            "#ukjobs",
+            "#careertips",
+            "#jobmarket",
+            "#internships",
+            "#graduates"
+          ],
+          "captions": {
+            "ig-fb": "Royal Mail, one of the UK's major employers, is reportedly rejecting 15,000 applicants each year simply because they lack a valid driving licence. This requirement is particularly relevant due to the ageing workforce within the logistics and postal sectors, which may be increasing the demand for new drivers.\n\nFor students and recent graduates, this highlights an important consideration when entering the job market. Many roles, even those that don't necessarily involve driving as a primary duty, might still require a valid driving licence. It's a factor that can unexpectedly limit your options if overlooked.\n\nIf you're preparing to step into the workforce, consider the practical skills and qualifications that might be required beyond your degree. Internships can be a valuable way to gain insight into these expectations early on, allowing you to better tailor your preparations and increase your employability. Source: HR Grapevine.",
+            "linkedin": "A recent report reveals that Royal Mail turns away 15,000 applicants annually because they do not possess a valid driving licence. This requirement is becoming more pressing as the company's workforce ages, driving the need for new, licenced employees in logistics roles.\n\nThis development serves as a crucial reminder for students and recent graduates: possessing practical skills and qualifications beyond academic achievements can significantly impact your job prospects. For roles that might not obviously need a driving licence, it can still be a pivotal requirement.\n\nAs you prepare for your career, consider how internships can help you identify and acquire the necessary skills and qualifications that employers demand. Internships provide a platform to understand industry standards, giving you a competitive edge. Source: HR Grapevine.",
+            "x": "Royal Mail rejects 15,000 applicants yearly due to lack of driving licences, highlighting a key job market barrier. Students and grads, consider acquiring practical skills like a licence to boost job prospects. Internships can help you understand industry needs. (Source: HR Grapevine)",
+            "threads": "Royal Mail turns away 15,000 applicants a year for not having a driving licence. This shows the importance of practical skills for job seekers. Internships help you understand and meet industry requirements early. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#careertips",
+              "#jobmarket",
+              "#internships",
+              "#graduates"
+            ],
+            "linkedin": [
+              "#ukjobmarket",
+              "#careeradvice",
+              "#internships"
+            ],
+            "x": [
+              "#jobsearch",
+              "#ukcareers"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
