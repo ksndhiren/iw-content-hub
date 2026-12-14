@@ -1,0 +1,133 @@
+name: Publish Internwise CV Lab starter graphics
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Preflight verifies media and connected accounts; publish sends the three exact graphics posts.
+        type: choice
+        options: [preflight, publish]
+        default: preflight
+        required: true
+
+permissions: {}
+concurrency:
+  group: iw-cv-lab-20261214-once
+  cancel-in-progress: false
+
+jobs:
+  graphics:
+    if: github.repository == 'ksndhiren/iw-content-hub' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      AYRSHARE_API_KEY: ${{ secrets.AYRSHARE_API_KEY }}
+      PUBLISH_MODE: ${{ inputs.mode }}
+    steps:
+      - name: Verify approved media and publish to confirmed Internwise accounts
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, urllib.request, urllib.error, urllib.parse
+          from datetime import datetime, timezone
+          if datetime.now(timezone.utc).strftime("%Y-%m-%d") != "2026-12-14":
+              raise SystemExit("This one-time pilot expired; no post requests sent.")
+          key = os.environ["AYRSHARE_API_KEY"]
+          if not key:
+              raise SystemExit("Existing Ayrshare connection not configured.")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          api = urllib.request.build_opener(NoRedirect())
+          def ayr(endpoint, body=None):
+              req = urllib.request.Request("https://api.ayrshare.com/api/" + endpoint,
+                  headers={"Authorization": "Bearer " + key, "Content-Type": "application/json",
+                           "User-Agent": "Internwise graphics pilot"},
+                  data=None if body is None else json.dumps(body).encode())
+              try:
+                  with api.open(req, timeout=35) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as err:
+                  try:
+                      obj = json.load(err)
+                      code = obj.get("code")
+                      if not isinstance(code, int): code = None
+                  except Exception:
+                      code = None
+                  return {"http_status": err.code, "code": code, "status": "error"}
+          base = "https://raw.githubusercontent.com/ksndhiren/iw-content-hub/" + os.environ["GITHUB_SHA"] + "/images/cv-lab-20261214/"
+          verified_urls = []
+          for name, digest in [["01-cover.png","cecd2dd257e84525be5850f27f1aefd9699f706f9dd4ee5951913051ab10d661"],["02-before.png","963ca6db480e9de69256d0ffb18407a5523bb896bec27ff15bf82cdd7a4b79b0"],["03-after.png","ad4ac55487a9807982fd3a61cdbc2e94263607ae9a2e77d1a2d775c6de49d4ff"],["04-template.png","7c151c260acabc41c6ab25fa9cc635372c7b221b73ad0cdf0b702febd889f156"],["05-linkedin.png","50b8bc9b69f3c0ec792057019162da9a044d0de4e24d760ccfe0b67783336767"]]:
+              url = base + name
+              with urllib.request.urlopen(url, timeout=15) as response:
+                  data = response.read(150000)
+              if hashlib.sha256(data).hexdigest() != digest:
+                  raise SystemExit("Graphics fingerprint mismatch; no post requests sent.")
+              verified_urls.append(url)
+          profile = ayr("user")
+          if profile.get("http_status"):
+              raise SystemExit("Ayrshare account check rejected: HTTP %s, code %s" % (profile.get("http_status"), profile.get("code")))
+          if profile.get("suspended") or profile.get("status") == "suspended":
+              raise SystemExit("Ayrshare profile is suspended; no post requests sent.")
+          def matches(platform, row):
+              u = urllib.parse.urlparse(row.get("profileUrl") or "")
+              path = u.path.lower().rstrip("/")
+              name = (row.get("username") or row.get("displayName") or "").strip().lower().lstrip("@")
+              ident = str(row.get("externalId") or row.get("id") or "")
+              if platform == "instagram":
+                  return name == "internwiseuk" or (u.hostname in {"instagram.com","www.instagram.com"} and path == "/internwiseuk")
+              if platform == "facebook":
+                  return ident == "151837384841481"
+              if platform == "linkedin":
+                  return u.hostname in {"linkedin.com","www.linkedin.com"} and path == "/company/internwise"
+              return False
+          posts = [
+            ("instagram", "No internship experience? Start with one CV bullet.\n\nSwap ‘Helped organise a university event’ for what you actually did: ‘Coordinated five volunteers and checked in 80 attendees at a university careers event.’\n\nThose numbers are examples. Use your own, or name the task you owned and what happened as a result.\n\nSave this for your next application.\n\n#Internwise #CVTips #UKInternships", verified_urls[:4], "20261214-cv-lab-ig-01"),
+            ("facebook", "Writing your first internship CV? Start with something you actually did, even if it was for a society, a part-time job or a group project.\n\nBefore: ‘Helped organise a university event.’\nAfter: ‘Coordinated five volunteers and checked in 80 attendees at a university careers event.’\n\nUse your own facts. If you don’t have a number, name the task you took responsibility for. What’s one thing you’ve organised that never made it onto your CV?", verified_urls[:4], "20261214-cv-lab-fb-01"),
+            ("linkedin", "When you’re hiring an intern, ‘event volunteer’ tells you less than what the candidate actually did.\n\nTry asking: ‘Which part did you own, and how did you know it went well?’ A society event, a part-time job or a group project can give you a concrete answer. The numbers in the graphic are illustrative; it’s the evidence, not the scale, that matters.\n\nWhat question helps you spot potential in an early-career interview?\n\n#EarlyCareers #Internships", verified_urls[4:], "20261214-cv-lab-li-01")
+          ]
+          active = set(profile.get("activeSocialAccounts") or [])
+          options = {}
+          for platform, *_ in posts:
+              accounts = [r for r in profile.get("accounts", []) if r.get("platform") == platform]
+              displays = [r for r in profile.get("displayNames", []) if r.get("platform") == platform]
+              matching = [r for r in accounts if matches(platform,r)]
+              if not matching and len(accounts) == 1 and len(displays) == 1 and matches(platform,displays[0]):
+                  matching = accounts
+              if platform not in active:
+                  print(platform, "NOT CONNECTED", flush=True)
+              elif len(matching) == 1 and matching[0].get("linkedAccountId"):
+                  options[platform] = {"linkedAccountIds": [matching[0]["linkedAccountId"]]} if len(accounts) > 1 else {}
+              elif len(accounts) <= 1 and len(displays) == 1 and matches(platform,displays[0]):
+                  options[platform] = {}
+              else:
+                  print(platform, "ACCOUNT NOT VERIFIED", flush=True)
+          print("Verified accounts:", ", ".join(options), flush=True)
+          if os.environ.get("PUBLISH_MODE") != "publish":
+              raise SystemExit(0 if options else 1)
+          def native_url(platform, value):
+              u = urllib.parse.urlparse(value or "")
+              allowed = {"instagram":{"www.instagram.com","instagram.com"},
+                         "facebook":{"facebook.com","www.facebook.com","m.facebook.com","fb.com"},
+                         "linkedin":{"linkedin.com","www.linkedin.com"}}[platform]
+              return value if u.scheme == "https" and u.hostname in allowed else None
+          bad = len(options) != len(posts)
+          for platform, caption, urls, identity in posts:
+              if platform not in options:
+                  continue
+              result = ayr("post", {"post": caption, "platforms": [platform],
+                  "mediaUrls":urls, "idempotencyKey": identity, **options[platform]})
+              records = result.get("postIds") or []
+              rec = next((x for x in records if x.get("platform") == platform), {})
+              public = native_url(platform, rec.get("postUrl"))
+              is_live = result.get("status") == "success" and rec.get("status") == "success" and not result.get("errors") and bool(public)
+              safe_id = result.get("id") or ""
+              if not isinstance(safe_id,str) or not re.fullmatch(r"[A-Za-z0-9_-]{5,80}",safe_id):
+                  safe_id = None
+              error = next(iter(result.get("errors") or []), {})
+              code = (error.get("code") if isinstance(error,dict) else None) or result.get("code")
+              print(json.dumps({"platform": platform, "confirmed": is_live, "url": public,
+                  "ayrshare_id":safe_id, "http":result.get("http_status"),
+                  "code":code if isinstance(code,int) else None}), flush=True)
+              bad = bad or not is_live
+          raise SystemExit(1 if bad else 0)
+          PY
