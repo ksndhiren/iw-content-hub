@@ -18197,7 +18197,7 @@
       "id": "week29",
       "label": "Week 29",
       "weekCommencing": "2026-12-14",
-      "builtAt": 1797141218,
+      "builtAt": 1797226344,
       "posts": [
         {
           "id": "week29-mon-news",
@@ -18240,6 +18240,50 @@
             "x": [
               "#jobsearch",
               "#ukcareers"
+            ]
+          }
+        },
+        {
+          "id": "week29-tue-news",
+          "day": "Tue 15 Dec",
+          "lane": "news",
+          "title": "UK Unis Ban Fossil Fuel Recruiters",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "A new survey has revealed that one in eight universities in the UK have decided to ban fossil fuel companies from their recruitment fairs. This change comes as a result of increasing student-led campaigns advocating for environmental responsibility and a push for institutions to divest from big oil.\n\nThis move is significant for students and graduates. It means that there's a growing emphasis on sustainable and eco-friendly career paths. For those entering the job market, aligning personal values with professional choices is becoming increasingly important.\n\nInternships in green and sustainable sectors can be a great way to gain experience and make your CV more appealing to future employers. These opportunities not only provide hands-on experience but also demonstrate a commitment to eco-friendly practices.\n\nSource: The Guardian.",
+          "hashtags": [
+            "#ukjobs",
+            "#greencareers",
+            "#sustainability",
+            "#internships",
+            "#ecofriendly"
+          ],
+          "captions": {
+            "ig-fb": "A new survey has revealed that one in eight universities in the UK have decided to ban fossil fuel companies from their recruitment fairs. This change comes as a result of increasing student-led campaigns advocating for environmental responsibility and a push for institutions to divest from big oil.\n\nThis move is significant for students and graduates. It means that there's a growing emphasis on sustainable and eco-friendly career paths. For those entering the job market, aligning personal values with professional choices is becoming increasingly important.\n\nInternships in green and sustainable sectors can be a great way to gain experience and make your CV more appealing to future employers. These opportunities not only provide hands-on experience but also demonstrate a commitment to eco-friendly practices.\n\nSource: The Guardian.",
+            "linkedin": "A recent survey highlights a major shift in university recruitment practices across the UK. One in eight universities have taken a stand by banning fossil fuel companies from participating in their recruitment fairs. This decision is largely driven by student campaigns advocating for greener, more sustainable practices.\n\nFor students and recent graduates, this indicates a shift in the job market towards sustainability-focused careers. It’s a reminder of the importance of aligning your career with your values, especially in an era where environmental responsibility is becoming a key focus.\n\nGaining experience through internships in environmentally conscious sectors can enhance your employability. These roles not only offer practical experience but also show your commitment to sustainable practices.\n\nSource: The Guardian.",
+            "x": "Survey: 1 in 8 UK universities now bans fossil fuel firms from recruitment fairs. This reflects student-led pushes for green careers. Consider internships in sustainable sectors to align with this trend. (Source: The Guardian)",
+            "threads": "One in eight UK universities now bans fossil fuel companies from recruitment fairs. This reflects a move towards eco-friendly careers, driven by student campaigns. Consider interning in sustainable fields to align with this trend. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#greencareers",
+              "#sustainability",
+              "#internships",
+              "#ecofriendly"
+            ],
+            "linkedin": [
+              "#ukjobs",
+              "#sustainability",
+              "#greencareers"
+            ],
+            "x": [
+              "#ukjobs",
+              "#ecocareers"
             ]
           }
         }
