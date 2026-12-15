@@ -18197,7 +18197,7 @@
       "id": "week29",
       "label": "Week 29",
       "weekCommencing": "2026-12-14",
-      "builtAt": 1797226344,
+      "builtAt": 1797335735,
       "posts": [
         {
           "id": "week29-mon-news",
@@ -18284,6 +18284,50 @@
             "x": [
               "#ukjobs",
               "#ecocareers"
+            ]
+          }
+        },
+        {
+          "id": "week29-wed-news",
+          "day": "Wed 16 Dec",
+          "lane": "news",
+          "title": "Welsh Budget Cuts Affect Young Job Seekers",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "An analysis of the Welsh Government’s draft budget reveals plans for cuts that could close off opportunities for thousands of young people. These reductions might affect their access to vital training and development programmes, which are essential stepping stones into the workforce. \n\nFor students and graduates, this means fewer government-backed options to build the skills needed to succeed. It highlights the importance of seeking alternative routes to gain experience, such as internships.\n\nInternships can provide the hands-on experience and skills development that might otherwise be lost due to these funding cuts. They serve as crucial stepping stones, allowing you to apply what you've learned in real-world settings.\n\nWhile government support may be dwindling, internships remain a practical way to build your career foundation. Keep this in mind as you navigate your early career journey. \n\nSource: FE News.",
+          "hashtags": [
+            "#ukjobs",
+            "#welshbudget",
+            "#internships",
+            "#careerdevelopment",
+            "#youthopportunities"
+          ],
+          "captions": {
+            "ig-fb": "An analysis of the Welsh Government’s draft budget reveals plans for cuts that could close off opportunities for thousands of young people. These reductions might affect their access to vital training and development programmes, which are essential stepping stones into the workforce. \n\nFor students and graduates, this means fewer government-backed options to build the skills needed to succeed. It highlights the importance of seeking alternative routes to gain experience, such as internships.\n\nInternships can provide the hands-on experience and skills development that might otherwise be lost due to these funding cuts. They serve as crucial stepping stones, allowing you to apply what you've learned in real-world settings.\n\nWhile government support may be dwindling, internships remain a practical way to build your career foundation. Keep this in mind as you navigate your early career journey. \n\nSource: FE News.",
+            "linkedin": "The Welsh Government's draft budget is set to make cuts that could significantly impact young people's access to career opportunities. Analysis suggests these cuts may limit the availability of training and development programmes, which are key for students and recent graduates entering the job market.\n\nThis situation underscores the necessity for young people to explore other avenues to gain experience and build their skills. Internships stand out as a critical alternative, offering practical experience and skill-building opportunities that government support might no longer provide.\n\nAs funding from traditional sources shrinks, internships can be a lifeline, helping bridge the gap between education and employment. They offer real-world experience that is invaluable as you start your career.\n\nWith these changes on the horizon, it's essential to proactively seek out internships and other experiential learning opportunities. They remain one of the most effective ways to kickstart your career. \n\nSource: FE News.",
+            "x": "Welsh budget cuts may curtail career opportunities for young people by reducing access to key training programmes. Internships can help bridge the gap by offering practical experience. (Source: FE News)",
+            "threads": "Welsh budget cuts could limit young people's access to key career training. Internships offer a valuable alternative, providing experience and skills development to kickstart careers. Stay proactive and explore internship opportunities. www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#welshbudget",
+              "#internships",
+              "#careerdevelopment",
+              "#youthopportunities"
+            ],
+            "linkedin": [
+              "#ukjobs",
+              "#careerdevelopment",
+              "#internships"
+            ],
+            "x": [
+              "#ukjobs",
+              "#internships"
             ]
           }
         }
