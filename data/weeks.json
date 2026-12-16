@@ -18197,7 +18197,7 @@
       "id": "week29",
       "label": "Week 29",
       "weekCommencing": "2026-12-14",
-      "builtAt": 1797335735,
+      "builtAt": 1797439960,
       "posts": [
         {
           "id": "week29-mon-news",
@@ -18328,6 +18328,50 @@
             "x": [
               "#ukjobs",
               "#internships"
+            ]
+          }
+        },
+        {
+          "id": "week29-thu-news",
+          "day": "Thu 17 Dec",
+          "lane": "news",
+          "title": "UK Celebrates 50 Years of Skills Excellence",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "British manufacturing leaders recently came together in Parliament to celebrate 50 years of excellence in industrial skills. The event brought together government ministers, global manufacturing giants, and leading academics to discuss the success of UK apprenticeship programs. \n\nThis celebration highlights the critical role that practical skills play in the job market. For students and graduates, it's a reminder of the importance of gaining hands-on experience through apprenticeships and similar programs, which can significantly boost employability. \n\nBy participating in internships, you gain crucial real-world experience that complements your academic learning. This can make you stand out in a competitive job market, providing you with the skills that employers value most. \n\nSource: FE News.",
+          "hashtags": [
+            "#ukskills",
+            "#apprenticeships",
+            "#internships",
+            "#jobmarket",
+            "#careergrowth"
+          ],
+          "captions": {
+            "ig-fb": "British manufacturing leaders recently came together in Parliament to celebrate 50 years of excellence in industrial skills. The event brought together government ministers, global manufacturing giants, and leading academics to discuss the success of UK apprenticeship programs. \n\nThis celebration highlights the critical role that practical skills play in the job market. For students and graduates, it's a reminder of the importance of gaining hands-on experience through apprenticeships and similar programs, which can significantly boost employability. \n\nBy participating in internships, you gain crucial real-world experience that complements your academic learning. This can make you stand out in a competitive job market, providing you with the skills that employers value most. \n\nSource: FE News.",
+            "linkedin": "Recently, leaders in British manufacturing convened in Parliament to mark 50 years of industrial skills excellence. This gathering included key figures from government, industry, and academia, all united to celebrate the achievements of UK apprenticeship programs. \n\nThe event underscores the significance of practical skills in the current job market. For students and graduates, it emphasizes the value of apprenticeships, which provide hands-on experience and can enhance employability in today's competitive landscape. \n\nInternships also play a vital role in this journey by offering real-world experience that complements academic credentials. Such experiences can be a game-changer, equipping you with the practical skills employers seek. \n\nSource: FE News.",
+            "x": "British manufacturing leaders celebrated 50 years of industrial skills excellence in Parliament. This highlights the value of apprenticeships for students and grads seeking practical skills. Internships offer vital real-world experience. (Source: FE News)",
+            "threads": "UK manufacturing leaders celebrated 50 years of skills success in Parliament. This underscores the importance of practical experience like apprenticeships, key to employability. Internships complement your studies with real-world skills. Visit www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukskills",
+              "#apprenticeships",
+              "#internships",
+              "#jobmarket",
+              "#careergrowth"
+            ],
+            "linkedin": [
+              "#ukskills",
+              "#apprenticeships",
+              "#careerdevelopment"
+            ],
+            "x": [
+              "#ukskills",
+              "#apprenticeships"
             ]
           }
         }
