@@ -72,3 +72,4 @@ Keep this file updated whenever a new quote-author portrait is added. Quote grap
 | William Wordsworth | `william-wordsworth.jpg` | https://commons.wikimedia.org/wiki/File:Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg | Public domain. Auto-added by quote_topup.py. |
 | William Blake | `william-blake.jpg` | https://commons.wikimedia.org/wiki/File:William_Blake_by_Thomas_Phillips.jpg | Public domain. Auto-added by quote_topup.py. |
 | Jonathan Swift | `jonathan-swift.jpg` | https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg | Public domain. Auto-added by quote_topup.py. |
+| Alexander Pope | `alexander-pope.jpg` | https://commons.wikimedia.org/wiki/File:Alexander_Pope_by_Michael_Dahl.jpg | Public domain. Auto-added by quote_topup.py. |
