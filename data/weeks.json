@@ -18197,7 +18197,7 @@
       "id": "week29",
       "label": "Week 29",
       "weekCommencing": "2026-12-14",
-      "builtAt": 1797439960,
+      "builtAt": 1797511115,
       "posts": [
         {
           "id": "week29-mon-news",
@@ -18372,6 +18372,50 @@
             "x": [
               "#ukskills",
               "#apprenticeships"
+            ]
+          }
+        },
+        {
+          "id": "week29-fri-news",
+          "day": "Fri 18 Dec",
+          "lane": "news",
+          "title": "Welsh Youth Program Needs Support",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "The Jobs Growth Wales+ program, funded by the Welsh Government, is facing some challenges. This initiative is designed to help young people in Wales gain the skills and experience they need to enter the workforce. However, it requires ongoing support to continue its mission.\n\nFor students and recent graduates, this program provides a significant opportunity to gain practical experience and training. In a competitive job market, such programs are invaluable in bridging the gap between education and employment.\n\nIt's important for early-career applicants to seek out opportunities that provide real-world experience, like internships. These positions can complement government initiatives and prepare you for a successful career path. Source: FE News.",
+          "hashtags": [
+            "#welshjobs",
+            "#youthemployment",
+            "#careergrowth",
+            "#internships",
+            "#jobmarket"
+          ],
+          "captions": {
+            "ig-fb": "The Jobs Growth Wales+ program, funded by the Welsh Government, is facing some challenges. This initiative is designed to help young people in Wales gain the skills and experience they need to enter the workforce. However, it requires ongoing support to continue its mission.\n\nFor students and recent graduates, this program provides a significant opportunity to gain practical experience and training. In a competitive job market, such programs are invaluable in bridging the gap between education and employment.\n\nIt's important for early-career applicants to seek out opportunities that provide real-world experience, like internships. These positions can complement government initiatives and prepare you for a successful career path. Source: FE News.",
+            "linkedin": "The Welsh Government's Jobs Growth Wales+ program, aimed at supporting young people in their career development, is currently in need of further backing. This initiative plays a critical role in equipping youth with the necessary skills and job opportunities to thrive in today's job market.\n\nFor students and graduates in Wales, the program offers a pathway to gain invaluable experience and training. As the job market becomes increasingly competitive, such programs help bridge the gap between academic studies and professional life.\n\nEngaging in internships can further enhance your career readiness. They provide practical experience and can act as a stepping stone alongside government programs like Jobs Growth Wales+. Source: FE News.",
+            "x": "Jobs Growth Wales+, a key program for Welsh youth, needs support. It's vital for students/graduates in gaining skills and experience. Seeking internships can complement such programs, offering practical career preparation. (Source: FE News)",
+            "threads": "Jobs Growth Wales+ is vital for Welsh youth, offering skills and job opportunities. Students/grads should seek internships to gain experience and complement these programs. Visit www.internwise.co.uk for more insights."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#welshjobs",
+              "#youthemployment",
+              "#careergrowth",
+              "#internships",
+              "#jobmarket"
+            ],
+            "linkedin": [
+              "#welshjobs",
+              "#youthdevelopment",
+              "#careeropportunities"
+            ],
+            "x": [
+              "#welshjobs",
+              "#youthopportunities"
             ]
           }
         }
