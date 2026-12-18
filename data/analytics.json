@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-17T12:43:53Z",
+  "generatedAt": "2026-12-18T12:20:37Z",
   "windowRecords": 80,
   "platforms": {
     "instagram": {
       "followers": 359,
-      "reach": 9169,
-      "views": 10915,
+      "reach": 9173,
+      "views": 10953,
       "likes": 702,
-      "comments": 118,
+      "comments": 119,
       "shares": 3,
-      "posts": 1014,
+      "posts": 1015,
       "name": "Internwise"
     },
     "facebook": {
-      "followers": 13378,
+      "followers": 13377,
       "reach": null,
       "views": null,
       "likes": null,
@@ -23,10 +23,10 @@
       "name": "Internwise"
     },
     "linkedin": {
-      "followers": 504,
+      "followers": 505,
       "reach": null,
       "views": null,
-      "likes": 213,
+      "likes": 214,
       "comments": null,
       "shares": null,
       "posts": null,
@@ -46,10 +46,6 @@
   "series": {
     "instagram": {
       "reach": [
-        {
-          "d": "2026-09-19",
-          "v": 3
-        },
         {
           "d": "2026-09-20",
           "v": 2
@@ -404,16 +400,16 @@
         },
         {
           "d": "2026-12-17",
-          "v": 13
+          "v": 35
+        },
+        {
+          "d": "2026-12-18",
+          "v": 9
         }
       ]
     },
     "facebook": {
       "views": [
-        {
-          "d": "2026-09-20",
-          "v": 174
-        },
         {
           "d": "2026-09-21",
           "v": 64
@@ -768,14 +764,14 @@
         },
         {
           "d": "2026-12-18",
-          "v": 33
+          "v": 85
+        },
+        {
+          "d": "2026-12-19",
+          "v": 26
         }
       ],
       "engagement": [
-        {
-          "d": "2026-09-20",
-          "v": 0
-        },
         {
           "d": "2026-09-21",
           "v": 0
@@ -1130,16 +1126,16 @@
         },
         {
           "d": "2026-12-18",
+          "v": 1
+        },
+        {
+          "d": "2026-12-19",
           "v": 0
         }
       ]
     },
     "threads": {
       "views": [
-        {
-          "d": "2026-09-18",
-          "v": 17
-        },
         {
           "d": "2026-09-19",
           "v": 4
@@ -1498,7 +1494,11 @@
         },
         {
           "d": "2026-12-17",
-          "v": 21
+          "v": 26
+        },
+        {
+          "d": "2026-12-18",
+          "v": 17
         }
       ]
     }
