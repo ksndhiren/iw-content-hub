@@ -1,23 +1,28 @@
 {
-  "generatedAt": "2026-12-18T12:20:37Z",
+  "generatedAt": "2026-12-19T11:45:50Z",
   "windowRecords": 80,
   "byLane": {
     "news": {
       "posts": 32,
-      "engagement": 5,
+      "engagement": 6,
       "avg": 0.2
     }
   },
   "byDay": {
-    "Fri": {
+    "Sat": {
       "posts": 7,
+      "engagement": 0,
+      "avg": 0.0
+    },
+    "Fri": {
+      "posts": 6,
       "engagement": 0,
       "avg": 0.0
     },
     "Thu": {
       "posts": 14,
-      "engagement": 3,
-      "avg": 0.2
+      "engagement": 4,
+      "avg": 0.3
     },
     "Wed": {
       "posts": 14,
@@ -26,7 +31,7 @@
     },
     "Tue": {
       "posts": 14,
-      "engagement": 1,
+      "engagement": 2,
       "avg": 0.1
     },
     "Mon": {
@@ -38,14 +43,14 @@
       "posts": 6,
       "engagement": 0,
       "avg": 0.0
-    },
-    "Sat": {
-      "posts": 6,
-      "engagement": 0,
-      "avg": 0.0
     }
   },
   "byHour": {
+    "7": {
+      "posts": 6,
+      "engagement": 0,
+      "avg": 0.0
+    },
     "8": {
       "posts": 12,
       "engagement": 1,
@@ -53,8 +58,8 @@
     },
     "12": {
       "posts": 11,
-      "engagement": 3,
-      "avg": 0.3
+      "engagement": 4,
+      "avg": 0.4
     },
     "13": {
       "posts": 6,
@@ -62,14 +67,14 @@
       "avg": 0.0
     },
     "16": {
-      "posts": 20,
+      "posts": 15,
       "engagement": 1,
       "avg": 0.1
     },
     "21": {
       "posts": 6,
-      "engagement": 0,
-      "avg": 0.0
+      "engagement": 1,
+      "avg": 0.2
     },
     "11": {
       "posts": 8,
@@ -90,18 +95,13 @@
       "posts": 2,
       "engagement": 0,
       "avg": 0.0
-    },
-    "18": {
-      "posts": 1,
-      "engagement": 0,
-      "avg": 0.0
     }
   },
   "topPosts": [
     {
       "lane": "news",
       "network": "instagram",
-      "engagement": 2,
+      "engagement": 3,
       "created": "2026-12-17T12:38:41Z",
       "caption": "The Jobs Growth Wales+ program, funded by the Welsh Government, is facing some challenges. This initiative is designed t"
     },
@@ -118,6 +118,13 @@
       "engagement": 1,
       "created": "2026-12-16T16:52:48Z",
       "caption": "British manufacturing leaders recently came together in Parliament to celebrate 50 years of excellence in industrial ski"
+    },
+    {
+      "lane": null,
+      "network": "facebook",
+      "engagement": 1,
+      "created": "2026-12-15T21:44:33Z",
+      "caption": "Startup Founder Work Experience: What It Is and How to Build It\n\nLearn what startup founder work experience means, why i"
     },
     {
       "lane": "news",
@@ -142,23 +149,16 @@
     },
     {
       "lane": null,
-      "network": "gmb",
+      "network": "linkedin",
       "engagement": 0,
-      "created": "2026-12-18T08:21:13Z",
-      "caption": "Founder Internship: How Startups Can Use It Well\n\nLearn what a founder internship is, when it makes sense, what tasks in"
-    },
-    {
-      "lane": null,
-      "network": "facebook",
-      "engagement": 0,
-      "created": "2026-12-18T08:21:13Z",
-      "caption": "Founder Internship: How Startups Can Use It Well\n\nLearn what a founder internship is, when it makes sense, what tasks in"
+      "created": "2026-12-19T07:57:58Z",
+      "caption": "Startup Validation Checklist for First-Time Founders\n\nStartup validation checklist for first-time founders. Learn what t"
     }
   ],
   "insights": [
     "Your strongest topic is News (0.2 avg engagement/post). Make more of it.",
-    "Thu is your best posting day (0.2 avg engagement/post).",
-    "Posts around 12:00 UTC perform best (0.3 avg engagement/post).",
+    "Thu is your best posting day (0.3 avg engagement/post).",
+    "Posts around 12:00 UTC perform best (0.4 avg engagement/post).",
     "News is underperforming (0.2 avg) - rework the angle or post it at a stronger time."
   ],
   "laneLabels": {
