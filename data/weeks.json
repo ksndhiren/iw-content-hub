@@ -18420,6 +18420,583 @@
           }
         }
       ]
+    },
+    {
+      "id": "week30",
+      "label": "Week 30",
+      "weekCommencing": "2026-12-21",
+      "builtAt": 1797685384,
+      "posts": [
+        {
+          "id": "week30-mon-quote",
+          "day": "Mon 21 Dec",
+          "lane": "quote",
+          "title": "Quote: William Blake",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "William Blake once said, 'The true method of knowledge is experiment.' Stepping into the world of internships is your chance to experiment with your future. Every role, task, and challenge is a learning opportunity waiting to unfold. Dive into a internship and see where it takes you. Start your journey at www.internwise.co.uk.",
+          "hashtags": [
+            "#internships",
+            "#careergrowth",
+            "#experimentandlearn",
+            "#paidinternships",
+            "#futureready"
+          ],
+          "captions": {
+            "ig-fb": "William Blake once said, 'The true method of knowledge is experiment.' Stepping into the world of internships is your chance to experiment with your future. Every role, task, and challenge is a learning opportunity waiting to unfold. Dive into a internship and see where it takes you. Start your journey at www.internwise.co.uk.",
+            "linkedin": "William Blake reminds us, 'The true method of knowledge is experiment.' Internships offer the perfect platform to test, learn, and grow. They're not just about work experience - they're your experimental lab for future career paths. Discover internships that suit your interests and ambitions at internwise.co.uk.",
+            "x": "As William Blake said, 'The true method of knowledge is experiment.' Embrace internships as a chance to learn by doing. Explore opportunities at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#internships",
+              "#careergrowth",
+              "#experimentandlearn",
+              "#paidinternships",
+              "#futureready"
+            ],
+            "linkedin": [
+              "#internships",
+              "#careerdevelopment",
+              "#paidexperience"
+            ],
+            "x": [
+              "#internships",
+              "#careergrowth"
+            ]
+          },
+          "quoteId": "q081",
+          "world": "monument"
+        },
+        {
+          "id": "week30-mon-education",
+          "day": "Mon 21 Dec",
+          "lane": "education",
+          "title": "Stand Out with Your CV",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Tired of CV rejections? Let's fix that! Your CV should be more than a formality - it's your chance to shine. Start by tailoring your CV to each specific role. This shows genuine interest and helps you stand out. Customising your CV demonstrates you're serious and have the skills that match the job requirements. Ditch the generic applications - recruiters notice them immediately. Use specific examples and make your CV the one they can't ignore. Start crafting a standout CV today. Visit www.internwise.co.uk",
+          "hashtags": [
+            "#internshiptips",
+            "#cvhelp",
+            "#careeradvice",
+            "#jobsearch",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Tired of CV rejections? Let's fix that! Your CV should be more than a formality - it's your chance to shine. Start by tailoring your CV to each specific role. This shows genuine interest and helps you stand out. Customising your CV demonstrates you're serious and have the skills that match the job requirements. Ditch the generic applications - recruiters notice them immediately. Use specific examples and make your CV the one they can't ignore. Start crafting a standout CV today. Visit www.internwise.co.uk",
+            "linkedin": "Frustrated with CV rejections? It’s time to make your application stand out. The secret is to tailor your CV for each specific role. A customised CV shows genuine interest and aligns your skills with the job requirements. Recruiters are quick to spot generic applications, so avoid them by using specific examples that match you to the role. Personalising your CV not only demonstrates your dedication but also makes you memorable. Make your CV the one they can’t ignore. Start today at internwise.co.uk",
+            "x": "Struggling with CV rejections? Tailor your CV for each role. Show genuine interest and use specific examples. Stand out now. internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#internshiptips",
+              "#cvhelp",
+              "#careeradvice",
+              "#jobsearch",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#internshipadvice",
+              "#cvwriting",
+              "#careertips"
+            ],
+            "x": [
+              "#cvtips",
+              "#internwise"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "CV Tips",
+            "headline": "Stand Out with Your CV",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Customise",
+                "title": "Tailor for Each Role",
+                "body": "Show genuine interest by customising your CV for every application."
+              },
+              {
+                "tag": "Be Specific",
+                "title": "Use Specific Examples",
+                "body": "Match your skills to job requirements with precise examples."
+              },
+              {
+                "tag": "Avoid Generic",
+                "title": "Ditch Generic Applications",
+                "body": "Recruiters spot generic CVs easily. Stand out by being specific."
+              }
+            ],
+            "points": null,
+            "cta": "Tailor your CV and land the internship you want."
+          },
+          "world": "plum",
+          "poses": {
+            "cover": "nuno_cv_5",
+            "cta": "nuno_dothis_4"
+          }
+        },
+        {
+          "id": "week30-tue-quote",
+          "day": "Tue 22 Dec",
+          "lane": "quote",
+          "title": "Quote: Jonathan Swift",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Jonathan Swift reminds us that those often seen as second best have what it takes to be number one. Believe in yourself and aim for the top. Secure that internship and start your journey today at www.internwise.co.uk.",
+          "hashtags": [
+            "#careeradvice",
+            "#internship",
+            "#graduatejobs",
+            "#internwise",
+            "#careergrowth"
+          ],
+          "captions": {
+            "ig-fb": "Jonathan Swift reminds us that those often seen as second best have what it takes to be number one. Believe in yourself and aim for the top. Secure that internship and start your journey today at www.internwise.co.uk.",
+            "linkedin": "Jonathan Swift's words are a great reminder that those who are often considered second best have the potential to be first. Trust your abilities and aim high. At Internwise, we're here to help you find your ideal internship. Start your journey at internwise.co.uk.",
+            "x": "Jonathan Swift's words remind us that being considered second best can mean you're ready for the top. Start aiming higher with internships at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careeradvice",
+              "#internship",
+              "#graduatejobs",
+              "#internwise",
+              "#careergrowth"
+            ],
+            "linkedin": [
+              "#careeradvice",
+              "#internships",
+              "#graduatejobs"
+            ],
+            "x": [
+              "#careeradvice",
+              "#internships"
+            ]
+          },
+          "quoteId": "q082",
+          "world": "prism"
+        },
+        {
+          "id": "week30-tue-education",
+          "day": "Tue 22 Dec",
+          "lane": "education",
+          "title": "Is That Luxury Internship Worth It?",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Thinking about a luxury internship? It's important to know its true value. Start by checking the brand's reputation - a reputable name can give your CV a significant boost. Then, dive into the role content. Does it promise meaningful learning and skill development? Finally, assess the learning opportunities. The tasks you take on should help you gain valuable skills. Ready to make an informed decision about your internship? Head to www.internwise.co.uk to explore your options!",
+          "hashtags": [
+            "#luxuryinternship",
+            "#careergrowth",
+            "#internshiptips",
+            "#futureready",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Thinking about a luxury internship? It's important to know its true value. Start by checking the brand's reputation - a reputable name can give your CV a significant boost. Then, dive into the role content. Does it promise meaningful learning and skill development? Finally, assess the learning opportunities. The tasks you take on should help you gain valuable skills. Ready to make an informed decision about your internship? Head to www.internwise.co.uk to explore your options!",
+            "linkedin": "Considering a luxury internship? Evaluating its worth is crucial. Begin with the company's reputation; a well-regarded brand can enhance your CV. Next, scrutinize the role content. Is there a promise of meaningful learning and skill acquisition? Lastly, assess the learning opportunities offered. The role's tasks should help you build valuable skills. Ready to determine the value of your internship? Visit internwise.co.uk for the tools and guidance you need.",
+            "x": "Assess a luxury internship's value by checking brand reputation, role content, and learning opportunities. Start your evaluation at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#luxuryinternship",
+              "#careergrowth",
+              "#internshiptips",
+              "#futureready",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#luxuryinternships",
+              "#careerdevelopment",
+              "#internwise"
+            ],
+            "x": [
+              "#luxuryinternships",
+              "#internwise"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Education",
+            "headline": "Is That Luxury Internship Worth It?",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Brand Reputation",
+                "title": "Check the Brand's Clout",
+                "body": "A reputable brand boosts your CV. Research their industry standing."
+              },
+              {
+                "tag": "Role Content",
+                "title": "Examine Role Details",
+                "body": "Quality roles offer meaningful learning. Look for skill-building tasks."
+              },
+              {
+                "tag": "Learning Opportunities",
+                "title": "Assess Learning Value",
+                "body": "Role content reflects potential skills gained. Evaluate the learning scope."
+              }
+            ],
+            "points": null,
+            "cta": "Ready to assess that luxury internship? Dive into the details now!"
+          },
+          "world": "tabs",
+          "poses": {
+            "cover": "nuno_thoughtful_2",
+            "cta": "nuno_dothis_2"
+          }
+        },
+        {
+          "id": "week30-wed-quote",
+          "day": "Wed 23 Dec",
+          "lane": "quote",
+          "title": "Quote: Alexander Pope",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Alexander Pope reminds us of the power in living fully in the moment while cherishing our past experiences. How are you making the most of your present? Whether it's through learning, growing, or seizing new opportunities, every moment is a chance to enrich your life. Explore internships that align with your passions at www.internwise.co.uk.",
+          "hashtags": [
+            "#internwise",
+            "#careergrowth",
+            "#livefully",
+            "#internships",
+            "#seizetheday"
+          ],
+          "captions": {
+            "ig-fb": "Alexander Pope reminds us of the power in living fully in the moment while cherishing our past experiences. How are you making the most of your present? Whether it's through learning, growing, or seizing new opportunities, every moment is a chance to enrich your life. Explore internships that align with your passions at www.internwise.co.uk.",
+            "linkedin": "Alexander Pope's wisdom shines through with his words about living twice by making the most of the present and enjoying the past. In your career journey, each experience is a building block. Whether you're a student or a recent graduate, seize those opportunities to learn and grow. Discover internships that align with your goals at internwise.co.uk.",
+            "x": "Alexander Pope inspires us to live fully now and cherish the past. Make every moment count. Find internships that fit your goals at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#internwise",
+              "#careergrowth",
+              "#livefully",
+              "#internships",
+              "#seizetheday"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internships",
+              "#lifelonglearning"
+            ],
+            "x": [
+              "#careergrowth",
+              "#internships"
+            ]
+          },
+          "quoteId": "q083",
+          "world": "horizon"
+        },
+        {
+          "id": "week30-wed-education",
+          "day": "Wed 23 Dec",
+          "lane": "education",
+          "title": "Master English Interviews",
+          "platform": "Multi-Platform",
+          "format": "Carousel",
+          "slides": [
+            "slide_1.png",
+            "slide_2.png",
+            "slide_3.png",
+            "slide_4.png",
+            "slide_5.png"
+          ],
+          "status": "in-review",
+          "caption": "Struggling with English interviews? Fear not! With the right preparation, you can ace them. Focus on speaking clearly and keeping your answers concise. Practicing not only boosts your confidence but also reduces those pesky nerves. Ready to dazzle them with your communication skills? Visit www.internwise.co.uk.",
+          "hashtags": [
+            "#jobinterviewtips",
+            "#clearcommunication",
+            "#interviewconfidence",
+            "#graduatejobs",
+            "#internwiseuk"
+          ],
+          "captions": {
+            "ig-fb": "Struggling with English interviews? Fear not! With the right preparation, you can ace them. Focus on speaking clearly and keeping your answers concise. Practicing not only boosts your confidence but also reduces those pesky nerves. Ready to dazzle them with your communication skills? Visit www.internwise.co.uk.",
+            "linkedin": "English job interviews can be daunting, but effective preparation makes all the difference. Start by practising clear communication to showcase confidence. Keep your answers concise to maintain engagement. Regular practice will help reduce your interview nerves. Ready to make a lasting impression? Visit internwise.co.uk.",
+            "x": "Nervous about English job interviews? Practice clarity, be concise, and watch those nerves fade away. Get ready to shine! internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#jobinterviewtips",
+              "#clearcommunication",
+              "#interviewconfidence",
+              "#graduatejobs",
+              "#internwiseuk"
+            ],
+            "linkedin": [
+              "#interviewskills",
+              "#graduateopportunities",
+              "#internwiseuk"
+            ],
+            "x": [
+              "#interviewtips",
+              "#internwiseuk"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Interview Tips",
+            "headline": "Master English Interviews",
+            "tone": "practical",
+            "slides": [
+              {
+                "tag": "Speak Clearly",
+                "title": "Clarity is Key",
+                "body": "Clear communication shows confidence. Practice speaking slowly."
+              },
+              {
+                "tag": "Be Concise",
+                "title": "Engage with Precision",
+                "body": "Keep your answers short and focused to hold attention."
+              },
+              {
+                "tag": "Practice",
+                "title": "Calm Your Nerves",
+                "body": "Regular practice helps reduce anxiety and boost performance."
+              }
+            ],
+            "points": null,
+            "cta": "Now you're ready to impress in your next interview!"
+          },
+          "world": "teal",
+          "poses": {
+            "cover": "nuno_authority_1",
+            "cta": "nuno_offers_1"
+          }
+        },
+        {
+          "id": "week30-thu-quote",
+          "day": "Thu 24 Dec",
+          "lane": "quote",
+          "title": "Quote: Lewis Carroll",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Lewis Carroll said it best: 'One of the deep secrets of life is that all that is really worth the doing is what we do for others.' Whether you're starting your career or seeking to make an impact, remember that your actions can shape the world. Dive into opportunities that allow you to give back and grow. Find internships that let you make a difference at www.internwise.co.uk.",
+          "hashtags": [
+            "#careergrowth",
+            "#internships",
+            "#lewiscarroll",
+            "#makeadifference",
+            "#bethechange"
+          ],
+          "captions": {
+            "ig-fb": "Lewis Carroll said it best: 'One of the deep secrets of life is that all that is really worth the doing is what we do for others.' Whether you're starting your career or seeking to make an impact, remember that your actions can shape the world. Dive into opportunities that allow you to give back and grow. Find internships that let you make a difference at www.internwise.co.uk.",
+            "linkedin": "Lewis Carroll once shared, 'One of the deep secrets of life is that all that is really worth the doing is what we do for others.' In your career journey, never underestimate the power of contributing to the greater good. Internships can be a fantastic way to start making a positive impact while building your skills. Explore opportunities that align with your values and ambitions at internwise.co.uk.",
+            "x": "Lewis Carroll reminds us: 'what we do for others' is truly valuable. Start your journey by finding meaningful internships at internwise.co.uk."
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#careergrowth",
+              "#internships",
+              "#lewiscarroll",
+              "#makeadifference",
+              "#bethechange"
+            ],
+            "linkedin": [
+              "#careerdevelopment",
+              "#internships",
+              "#professionalgrowth"
+            ],
+            "x": [
+              "#internships",
+              "#careeradvice"
+            ]
+          },
+          "quoteId": "q067",
+          "world": "blueprint"
+        },
+        {
+          "id": "week30-thu-education",
+          "day": "Thu 24 Dec",
+          "lane": "education",
+          "title": "Grow Your LinkedIn Network",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Is your LinkedIn network feeling a bit small? Let's change that. Building a strong LinkedIn network can open doors to new job opportunities and provide valuable insights into your industry. Start by reaching out to alumni - they're often willing to help. Dive into groups that match your interests and engage with posts that resonate with your career goals. Remember to personalise your connection requests; it makes a huge difference. Follow industry leaders to stay updated and inspired. Ready to grow your network? Head over to www.internwise.co.uk to find more tips.",
+          "hashtags": [
+            "#linkedintips",
+            "#careergrowth",
+            "#networking",
+            "#jobopportunities",
+            "#alumniconnections"
+          ],
+          "captions": {
+            "ig-fb": "Is your LinkedIn network feeling a bit small? Let's change that. Building a strong LinkedIn network can open doors to new job opportunities and provide valuable insights into your industry. Start by reaching out to alumni - they're often willing to help. Dive into groups that match your interests and engage with posts that resonate with your career goals. Remember to personalise your connection requests; it makes a huge difference. Follow industry leaders to stay updated and inspired. Ready to grow your network? Head over to www.internwise.co.uk to find more tips.",
+            "linkedin": "Feeling like your LinkedIn network could use a boost? Building a robust network is key to unlocking job opportunities and gaining industry insights. Begin by connecting with alumni who share your background - they’re often eager to help. Join groups that align with your career interests and engage actively. Make sure to personalise your connection requests to stand out. Following industry leaders keeps you informed and inspired. Start growing your LinkedIn network today. Visit internwise.co.uk for more tips.",
+            "x": "Is your LinkedIn network too small? Reach out to alumni and industry contacts to grow it effectively. Start today at internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#linkedintips",
+              "#careergrowth",
+              "#networking",
+              "#jobopportunities",
+              "#alumniconnections"
+            ],
+            "linkedin": [
+              "#linkedinnetworking",
+              "#careerdevelopment",
+              "#professionalgrowth"
+            ],
+            "x": [
+              "#linkedingrowth",
+              "#networkingtips"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Networking",
+            "headline": "Grow Your LinkedIn Network",
+            "tone": "practical",
+            "slides": null,
+            "points": [
+              "Connect with alumni",
+              "Join relevant groups",
+              "Engage with industry posts",
+              "Personalise connection requests",
+              "Follow industry leaders"
+            ],
+            "cta": "Start expanding your LinkedIn network today."
+          },
+          "world": "badge"
+        },
+        {
+          "id": "week30-fri-quote",
+          "day": "Fri 25 Dec",
+          "lane": "quote",
+          "title": "Quote: Alan Turing",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Alan Turing reminds us that even when the path ahead seems unclear, there's still so much we can accomplish. Whether you're diving into coding, launching a startup, or exploring new fields, every step forward counts. Start making a real impact today. Explore internships at www.internwise.co.uk",
+          "hashtags": [
+            "#alanturing",
+            "#internships",
+            "#careergrowth",
+            "#futureleaders",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Alan Turing reminds us that even when the path ahead seems unclear, there's still so much we can accomplish. Whether you're diving into coding, launching a startup, or exploring new fields, every step forward counts. Start making a real impact today. Explore internships at www.internwise.co.uk",
+            "linkedin": "Alan Turing once said, 'We can only see a short distance ahead, but we can see plenty there that needs to be done.' This is true in the world of work, especially for students and graduates. Take the first step towards making a difference. Discover rewarding internships that pay and pave the way for your future. Visit internwise.co.uk",
+            "x": "Alan Turing: 'We can only see a short distance ahead, but we can see plenty there that needs to be done.' Take action today. Find internships at internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#alanturing",
+              "#internships",
+              "#careergrowth",
+              "#futureleaders",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#alanturing",
+              "#careeropportunities",
+              "#internships"
+            ],
+            "x": [
+              "#alanturing",
+              "#internships"
+            ]
+          },
+          "quoteId": "q068",
+          "world": "colorblock"
+        },
+        {
+          "id": "week30-fri-education",
+          "day": "Fri 25 Dec",
+          "lane": "education",
+          "title": "Automate Your Job Search",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "in-review",
+          "caption": "Overwhelmed by endless job applications? You're not alone. Automating your job search can be a game-changer. By using tools to handle repetitive tasks, you free up time to focus on applications that matter most. When you automate, you increase your application rate without sacrificing quality. The key is to personalise those applications that truly count. Streamline your process now and make the most of your job search efforts. To learn more about automation tools, visit www.internwise.co.uk.",
+          "hashtags": [
+            "#jobsearch",
+            "#automation",
+            "#careertips",
+            "#efficiency",
+            "#internwise"
+          ],
+          "captions": {
+            "ig-fb": "Overwhelmed by endless job applications? You're not alone. Automating your job search can be a game-changer. By using tools to handle repetitive tasks, you free up time to focus on applications that matter most. When you automate, you increase your application rate without sacrificing quality. The key is to personalise those applications that truly count. Streamline your process now and make the most of your job search efforts. To learn more about automation tools, visit www.internwise.co.uk.",
+            "linkedin": "Feeling overwhelmed by the sheer volume of job applications? Automating your job search could be the solution you need. By using tools to handle repetitive tasks, you can focus on personalising applications that truly matter. This approach not only saves time but also increases your application rate. Efficient automation allows you to apply smarter, not harder. Discover how you can streamline your job search process today at internwise.co.uk.",
+            "x": "Overwhelmed by job applications? Automate tasks to save time and focus on quality. Apply smarter: internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#jobsearch",
+              "#automation",
+              "#careertips",
+              "#efficiency",
+              "#internwise"
+            ],
+            "linkedin": [
+              "#jobsearchautomation",
+              "#careertips",
+              "#internwise"
+            ],
+            "x": [
+              "#jobsearch",
+              "#automation"
+            ]
+          },
+          "onSlide": {
+            "eyebrow": "Job Hacks",
+            "headline": "Automate Your Job Search",
+            "tone": "practical",
+            "slides": null,
+            "points": [
+              "Save time with automation",
+              "Boost your application rate",
+              "Automate repetitive tasks",
+              "Focus on personalised apps",
+              "Streamline your job hunt"
+            ],
+            "cta": "Automate your search and apply smarter today."
+          },
+          "world": "answerbank"
+        }
+      ]
     }
   ]
 }

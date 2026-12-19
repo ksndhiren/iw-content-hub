@@ -944,6 +944,56 @@
       "lane": "edu_single",
       "week": "week28",
       "world": "message_lab"
+    },
+    {
+      "lane": "quote",
+      "week": "week30",
+      "world": "monument"
+    },
+    {
+      "lane": "quote",
+      "week": "week30",
+      "world": "prism"
+    },
+    {
+      "lane": "quote",
+      "week": "week30",
+      "world": "horizon"
+    },
+    {
+      "lane": "quote",
+      "week": "week30",
+      "world": "blueprint"
+    },
+    {
+      "lane": "quote",
+      "week": "week30",
+      "world": "colorblock"
+    },
+    {
+      "lane": "edu_carousel",
+      "week": "week30",
+      "world": "plum"
+    },
+    {
+      "lane": "edu_carousel",
+      "week": "week30",
+      "world": "tabs"
+    },
+    {
+      "lane": "edu_carousel",
+      "week": "week30",
+      "world": "teal"
+    },
+    {
+      "lane": "edu_single",
+      "week": "week30",
+      "world": "badge"
+    },
+    {
+      "lane": "edu_single",
+      "week": "week30",
+      "world": "answerbank"
     }
   ]
 }
