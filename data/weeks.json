@@ -18425,7 +18425,7 @@
       "id": "week30",
       "label": "Week 30",
       "weekCommencing": "2026-12-21",
-      "builtAt": 1797685384,
+      "builtAt": 1797767316,
       "posts": [
         {
           "id": "week30-mon-quote",
@@ -18995,6 +18995,50 @@
             "cta": "Automate your search and apply smarter today."
           },
           "world": "answerbank"
+        },
+        {
+          "id": "week30-mon-news",
+          "day": "Mon 21 Dec",
+          "lane": "news",
+          "title": "UK Faces Graduate Job Shortage",
+          "platform": "Multi-Platform",
+          "format": "Single",
+          "slides": [
+            "slide_1.png"
+          ],
+          "status": "approved",
+          "caption": "In the UK, there’s a pressing issue: more graduates than there are graduate-level jobs. This imbalance is raising concerns, as the economy isn’t creating enough roles for those with degrees. For students and recent graduates, this means facing a competitive job market where securing a role that matches their qualifications isn't guaranteed.\n\nUnderstanding these dynamics is crucial. It’s essential to be adaptable, exploring various career paths and industries. Graduates might need to consider roles that, while not specifically requiring a degree, offer valuable experience and skill development.\n\nInternships are a vital tool in navigating this landscape. They provide hands-on experience and help build skills that make you more attractive to employers. By engaging in internships, you’re not only applying what you’ve learned but also gaining insights into different sectors, which can be pivotal in finding your place in the job market.\n\nSource: WonkHE.",
+          "hashtags": [
+            "#ukjobs",
+            "#graduatechallenges",
+            "#internships",
+            "#careeradvice",
+            "#jobmarket"
+          ],
+          "captions": {
+            "ig-fb": "In the UK, there’s a pressing issue: more graduates than there are graduate-level jobs. This imbalance is raising concerns, as the economy isn’t creating enough roles for those with degrees. For students and recent graduates, this means facing a competitive job market where securing a role that matches their qualifications isn't guaranteed.\n\nUnderstanding these dynamics is crucial. It’s essential to be adaptable, exploring various career paths and industries. Graduates might need to consider roles that, while not specifically requiring a degree, offer valuable experience and skill development.\n\nInternships are a vital tool in navigating this landscape. They provide hands-on experience and help build skills that make you more attractive to employers. By engaging in internships, you’re not only applying what you’ve learned but also gaining insights into different sectors, which can be pivotal in finding your place in the job market.\n\nSource: WonkHE.",
+            "linkedin": "The UK job market is experiencing a mismatch: an increasing number of graduates and not enough graduate-level jobs. This situation poses a challenge for students and recent graduates looking to secure positions that align with their qualifications.\n\nFor those entering the workforce, it's important to understand the competitive nature of today's job market. Flexibility and openness to diverse roles can be advantageous. While some jobs may not specifically require a degree, they can still offer valuable experience and skill enhancement.\n\nInternships play a critical role in this scenario. They offer practical experience and help develop skills that are highly valued by employers. By undertaking internships, graduates can bridge the gap between academic knowledge and the practical demands of the workplace, enhancing their employability.\n\nSource: WonkHE.",
+            "x": "The UK faces a challenge with more graduates than graduate jobs. Students should understand market dynamics and be open to diverse roles. Internships can boost employability by providing valuable experience. (Source: WonkHE)",
+            "threads": "The UK's job market has more graduates than available roles. This creates challenges for students seeking positions matching their qualifications. To stand out, consider internships for practical experience and skills. Learn more at www.internwise.co.uk"
+          },
+          "hashtagsByPlatform": {
+            "ig-fb": [
+              "#ukjobs",
+              "#graduatechallenges",
+              "#internships",
+              "#careeradvice",
+              "#jobmarket"
+            ],
+            "linkedin": [
+              "#ukjobs",
+              "#graduatemarket",
+              "#internships"
+            ],
+            "x": [
+              "#ukjobs",
+              "#internships"
+            ]
+          }
         }
       ]
     }
