@@ -12,8 +12,9 @@
 set -euo pipefail
 rm -rf .pages-dist
 mkdir -p .pages-dist
-cp index.html app.js style.css logo.svg .pages-dist/
+cp index.html app.js style.css logo.svg calendar.html calendar.css calendar.js .pages-dist/
 cp -R data functions .pages-dist/
+node scripts/calendar-queue.cjs social-media/content/ayrshare_posted.json .pages-dist/data/calendar-queue.json
 [ -d images ] && cp -R images .pages-dist/ || true
 # Build stamp. Both builders set a commit SHA in the environment, so
 # /deploy-check.txt names the commit actually live - the quickest way to tell

@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Calendar · Internwise</title><link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="calendar.css?v=1"><script src="calendar.js?v=1" type="module"></script>
+</head><body>
+<header class="mast"><a href="./" class="brand"><img src="logo.svg" alt="" width="35" height="35"><span>Content Hub</span></a><nav aria-label="Content Hub"><a href="./">Content review</a><a href="./calendar.html" aria-current="page">Calendar</a></nav><span class="zone">UK time · Europe/London</span></header>
+<main>
+<section class="intro"><div class="eyebrow">INTERNWISE SOCIAL</div><h1>Content calendar</h1><p>See what’s planned, what has a queue record and what’s confirmed live.</p></section>
+<section class="board" aria-label="Calendar">
+<div class="tools">
+  <div class="period"><div class="arrows"><button type="button" id="prev" aria-label="Previous period">‹</button><button type="button" id="next" aria-label="Next period">›</button></div><button type="button" id="today">Today</button><input type="date" id="jump" aria-label="Jump to date"></div>
+  <div class="views" role="group" aria-label="Calendar view"><button data-view="week" aria-pressed="true">Week</button><button data-view="month" aria-pressed="false">Month</button><button data-view="agenda" aria-pressed="false">Agenda</button></div>
+</div>
+<div class="listing"><div><h2 id="period-label"></h2><p id="count" role="status">Loading calendar…</p></div>
+<div class="filters"><label>Channel<select id="channel"><option value="">All channels</option></select></label><label>Status<select id="status"><option value="">All statuses</option></select></label><label>Search<input id="search" type="search" placeholder="Find a post"></label></div></div>
+<div id="events"></div><div class="legend"><span class="key draft">Draft</span><span class="key review">In review</span><span class="key approved">Approved</span><span class="key queued">Queue record</span><span class="key live">Published</span><span>Planned dates don’t schedule a post.</span></div>
+<p id="warning" class="warning" hidden></p>
+</section></main>
+<dialog id="details" aria-labelledby="detail-title"><div class="detail-top"><span id="detail-status"></span><form method="dialog"><button aria-label="Close post details">×</button></form></div><h2 id="detail-title"></h2><p id="detail-meta"></p><div id="detail-body"></div><div id="detail-links"></div></dialog>
+</body></html>

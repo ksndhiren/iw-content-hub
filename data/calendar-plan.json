@@ -1,0 +1,110 @@
+{
+  "entries": [
+    {
+      "id": "cv-lab-02",
+      "date": "2026-12-21",
+      "title": "No numbers for your CV?",
+      "format": "Reel",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "body": "A worked before-and-after: show what changed even if you don’t have numbers. 17-second reel ready for editorial approval."
+    },
+    {
+      "id": "employer-first-week",
+      "date": "2026-12-22",
+      "title": "What would a good first week look like for your intern?",
+      "format": "Employer post",
+      "channels": [
+        "linkedin"
+      ],
+      "body": "Give employers a first-week task and an example of a good handover."
+    },
+    {
+      "id": "uk-paid-internship",
+      "date": "2026-12-23",
+      "title": "Verified paid UK internship spotlight",
+      "format": "Graphic / carousel",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "body": "Check the live listing, pay status, location, hours and deadline before release. Use the direct job link on Facebook."
+    },
+    {
+      "id": "interview-three-lines",
+      "date": "2026-12-28",
+      "title": "Your interview example in three lines",
+      "format": "Reel / Short",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "body": "Show the situation, what you did and what changed. YouTube is proposed only if the channel is connected."
+    },
+    {
+      "id": "employer-brief",
+      "date": "2026-12-29",
+      "title": "Give your intern a brief they can actually start",
+      "format": "Employer post",
+      "channels": [
+        "linkedin"
+      ],
+      "body": "Share a copyable three-line brief: task, deadline and what done looks like."
+    },
+    {
+      "id": "listing-checklist",
+      "date": "2026-12-30",
+      "title": "Before you apply, check these three things",
+      "format": "Carousel / graphic",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "body": "Use an example listing to explain location, eligibility and deadline."
+    },
+    {
+      "id": "cv-lab-01-ig",
+      "date": "2026-12-14",
+      "title": "No internship experience? Rewrite one CV bullet",
+      "format": "Carousel",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "body": "An example of making a CV bullet specific. Use your own real figures.",
+      "status": "live",
+      "when": "2026-12-14T12:19:12Z",
+      "links": [
+        {
+          "label": "Instagram post",
+          "url": "https://www.instagram.com/p/Dg7b-_IkXB5/"
+        },
+        {
+          "label": "Facebook post",
+          "url": "https://www.facebook.com/151837384841481/posts/1592935566203589"
+        }
+      ]
+    },
+    {
+      "id": "cv-lab-01-li",
+      "date": "2026-12-14",
+      "title": "Ask about ownership and results in intern interviews",
+      "format": "Employer graphic",
+      "channels": [
+        "linkedin"
+      ],
+      "body": "Ask what the candidate owned and how they knew it went well.",
+      "status": "live",
+      "when": "2026-12-14T12:19:26Z",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7538216077928062977"
+        }
+      ]
+    }
+  ]
+}
