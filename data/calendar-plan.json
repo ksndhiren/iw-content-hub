@@ -105,6 +105,32 @@
           "url": "https://www.linkedin.com/feed/update/urn:li:share:7538216077928062977"
         }
       ]
+    },
+    {
+      "id": "christmas-2026-wish",
+      "date": "2026-12-25",
+      "title": "Merry Christmas: Your next step can wait",
+      "format": "Graphic",
+      "channels": [
+        "instagram",
+        "facebook",
+        "linkedin"
+      ],
+      "status": "draft",
+      "body": "Creative: A festive out-of-office card for the internship search, with a folded CV wrapped like a gift.\n\nCaption: Even your job search can take a day off. Merry Christmas to everyone celebrating, from Internwise. Whatever stage you’re at, we hope you get a proper break."
+    },
+    {
+      "id": "new-year-2027-wish",
+      "date": "2027-01-01",
+      "title": "Happy New Year: Big year. Small first step.",
+      "format": "Graphic",
+      "channels": [
+        "instagram",
+        "facebook",
+        "linkedin"
+      ],
+      "status": "draft",
+      "body": "Creative: An application checklist with just one box ticked: save an internship you’d actually want to do.\n\nCaption: Happy New Year from Internwise. If a first role is on your 2027 list, start small: save one internship you’d actually want to do. Here’s to finding your next step, at your pace."
     }
   ]
 }
