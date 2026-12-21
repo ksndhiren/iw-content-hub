@@ -1,33 +1,33 @@
 {
   "id": "shorts",
   "label": "Shorts / Reels",
-  "generatedAt": "2026-12-14T22:05:50.585591+00:00",
+  "generatedAt": "2026-12-21T12:45:33.348336+00:00",
   "status": "automated-topic-research",
   "posts": [
     {
-      "id": "auto-2026-12-14-auto-conquer-english-job-interviews",
-      "topicId": "auto-conquer-english-job-interviews",
-      "weekId": "auto-2026-12-14",
+      "id": "auto-2026-12-21-auto-cv-without-experience",
+      "topicId": "auto-cv-without-experience",
+      "weekId": "auto-2026-12-21",
       "day": "Auto",
-      "title": "Conquer English Job Interviews",
+      "title": "CV Without Experience",
       "platform": "TikTok / Reels / Shorts",
       "format": "Short/Reel",
       "status": "script-ready",
       "durationTargetSeconds": 52,
       "viralScore": 72.1,
-      "signalScore": 57.9,
-      "scriptPath": "social-media/video/scripts/auto-2026-12-14/auto-conquer-english-job-interviews/script.json",
-      "briefPath": "social-media/video/scripts/auto-2026-12-14/auto-conquer-english-job-interviews/brief.md",
+      "signalScore": 60.0,
+      "scriptPath": "social-media/video/scripts/auto-2026-12-21/auto-cv-without-experience/script.json",
+      "briefPath": "social-media/video/scripts/auto-2026-12-21/auto-cv-without-experience/brief.md",
       "videoPath": null,
       "thumbnailPath": null,
       "heygenStatus": "manual",
-      "spokenScript": "Struggling with English interviews? I will show you how to prepare effectively. First: Clear communication demonstrates confidence. Second: Concise answers keep interviewers engaged. Third: Practicing reduces interview nerves. The rule is simple: Practice speaking clearly and concisely. Master interviews with internwise.co.uk",
+      "spokenScript": "Struggling to fill your CV with no work experience? I will show you how to make your CV stand out without jobs. First: Relevant coursework can show your skills. Second: Volunteer work demonstrates commitment. Third: Soft skills are often transferable. The rule is simple: Highlight relevant coursework and volunteer work. Get started at internwise.co.uk.",
       "scenePlan": [
         {
           "scene": 1,
           "target_seconds": 15,
-          "heygen_voiceover": "Struggling with English interviews? I will show you how to prepare effectively.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Struggling with English interviews? I will show you how to prepare effectively.",
+          "heygen_voiceover": "Struggling to fill your CV with no work experience? I will show you how to make your CV stand out without jobs.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Struggling to fill your CV with no work experience? I will show you how to make your CV stand out without jobs.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow push-in from chest-up to close-up",
           "transition_out": "fast whip pan into the next scene"
@@ -35,8 +35,8 @@
         {
           "scene": 2,
           "target_seconds": 15,
-          "heygen_voiceover": "First: Clear communication demonstrates confidence. Second: Concise answers keep interviewers engaged.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Clear communication demonstrates confidence. Second: Concise answers keep interviewers engaged.",
+          "heygen_voiceover": "First: Relevant coursework can show your skills. Second: Volunteer work demonstrates commitment.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Relevant coursework can show your skills. Second: Volunteer work demonstrates commitment.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "subtle parallax drift with a slow zoom out",
           "transition_out": "blur dissolve into evidence close-up"
@@ -44,8 +44,8 @@
         {
           "scene": 3,
           "target_seconds": 15,
-          "heygen_voiceover": "Third: Practicing reduces interview nerves. The rule is simple: Practice speaking clearly and concisely.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Practicing reduces interview nerves. The rule is simple: Practice speaking clearly and concisely.",
+          "heygen_voiceover": "Third: Soft skills are often transferable. The rule is simple: Highlight relevant coursework and volunteer work.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Soft skills are often transferable. The rule is simple: Highlight relevant coursework and volunteer work.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow lateral slide from CV detail to Nuno's face",
           "transition_out": "match cut on Nuno's hand movement"
@@ -53,8 +53,8 @@
         {
           "scene": 4,
           "target_seconds": 15,
-          "heygen_voiceover": "Master interviews with internwise.co.uk",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Master interviews with internwise.co.uk",
+          "heygen_voiceover": "Get started at internwise.co.uk.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Get started at internwise.co.uk.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow zoom out, slight background music lift",
           "transition_out": "fade to branded end card"
@@ -63,236 +63,12 @@
       "selectionRationale": [
         "Creates an open loop that earns the next few seconds."
       ],
-      "caption": "Struggling with English interviews?\n\nPractice speaking clearly and concisely.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+      "caption": "Struggling to fill your CV with no work experience?\n\nHighlight relevant coursework and volunteer work.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
       "captions": {
-        "instagram": "Struggling with English interviews?\n\nPractice speaking clearly and concisely.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "tiktok": "Struggling with English interviews?\n\nPractice speaking clearly and concisely.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "youtube": "Struggling with English interviews?\n\nPractice speaking clearly and concisely.\n\n#internship #careeradvice #graduatejobs",
-        "linkedin": "Struggling with English interviews?\n\nPractice speaking clearly and concisely.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
-      },
-      "hashtags": [
-        "#internship",
-        "#graduatejobs",
-        "#careeradvice",
-        "#jobsearch",
-        "#internwise"
-      ],
-      "sourceSignals": [
-        {
-          "source": "youtube",
-          "title": "Fresher Job Interview in English | Best Interview Questions & Answers for Freshers \ud83d\udd25 #Shorts",
-          "url": "https://www.youtube.com/watch?v=V3sVjQ8A2i8",
-          "score": 62.0,
-          "meta": {
-            "query": "graduate job interview tips shorts",
-            "views": 450050,
-            "views_per_day": 90010.0
-          }
-        },
-        {
-          "source": "seed_question",
-          "title": "why do I keep failing interviews",
-          "url": "",
-          "score": 44.0,
-          "meta": {
-            "configured": true
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "Grad pro tip: When answering interview questions, keep your answers cocky and super f**king weird",
-          "url": "https://www.youtube.com/watch?v=s1gli2doLc8",
-          "score": 43.92,
-          "meta": {
-            "query": "graduate job interview tips shorts",
-            "views": 1569013,
-            "views_per_day": 7729.1
-          }
-        },
-        {
-          "source": "seed_question",
-          "title": "how to answer tell me about yourself internship",
-          "url": "",
-          "score": 37.0,
-          "meta": {
-            "configured": true
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "Job Interview Manners in Japan\ud83c\uddef\ud83c\uddf5 #shorts",
-          "url": "https://www.youtube.com/watch?v=r5HgMuvz2NM",
-          "score": 22.5,
-          "meta": {
-            "query": "graduate job interview tips shorts",
-            "views": 736321,
-            "views_per_day": 2375.2
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "How to Use Claude AI for Job Application (5 Interview Calls in 1 Week)",
-          "url": "https://www.youtube.com/watch?v=drq2xcrYRIQ",
-          "score": 21.7,
-          "meta": {
-            "query": "linkedin profile job search",
-            "views": 149346,
-            "views_per_day": 675.8
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-14-auto-ace-police-assessment-centres",
-      "topicId": "auto-ace-police-assessment-centres",
-      "weekId": "auto-2026-12-14",
-      "day": "Auto",
-      "title": "Ace Police Assessment Centres",
-      "platform": "TikTok / Reels / Shorts",
-      "format": "Short/Reel",
-      "status": "script-ready",
-      "durationTargetSeconds": 52,
-      "viralScore": 72.1,
-      "signalScore": 56.0,
-      "scriptPath": "social-media/video/scripts/auto-2026-12-14/auto-ace-police-assessment-centres/script.json",
-      "briefPath": "social-media/video/scripts/auto-2026-12-14/auto-ace-police-assessment-centres/brief.md",
-      "videoPath": null,
-      "thumbnailPath": null,
-      "heygenStatus": "manual",
-      "spokenScript": "Nervous about the Police Scotland assessment? I will show you how to prepare with confidence. First: Familiarity with test formats reduces anxiety. Second: Mock tests enhance performance under pressure. Third: Success requires both knowledge and confidence. The rule is simple: Practice situational judgement and aptitude tests. Get tips at internwise.co.uk",
-      "scenePlan": [
-        {
-          "scene": 1,
-          "target_seconds": 15,
-          "heygen_voiceover": "Nervous about the Police Scotland assessment? I will show you how to prepare with confidence.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: assessment-centre. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Nervous about the Police Scotland assessment? I will show you how to prepare with confidence.",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "slow push-in from chest-up to close-up",
-          "transition_out": "fast whip pan into the next scene"
-        },
-        {
-          "scene": 2,
-          "target_seconds": 15,
-          "heygen_voiceover": "First: Familiarity with test formats reduces anxiety. Second: Mock tests enhance performance under pressure.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: assessment-centre. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Familiarity with test formats reduces anxiety. Second: Mock tests enhance performance under pressure.",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "subtle parallax drift with a slow zoom out",
-          "transition_out": "blur dissolve into evidence close-up"
-        },
-        {
-          "scene": 3,
-          "target_seconds": 15,
-          "heygen_voiceover": "Third: Success requires both knowledge and confidence. The rule is simple: Practice situational judgement and aptitude tests.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: assessment-centre. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Success requires both knowledge and confidence. The rule is simple: Practice situational judgement and aptitude tests.",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "slow lateral slide from CV detail to Nuno's face",
-          "transition_out": "match cut on Nuno's hand movement"
-        },
-        {
-          "scene": 4,
-          "target_seconds": 15,
-          "heygen_voiceover": "Get tips at internwise.co.uk",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: assessment-centre. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Get tips at internwise.co.uk",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "slow zoom out, slight background music lift",
-          "transition_out": "fade to branded end card"
-        }
-      ],
-      "selectionRationale": [
-        "Creates an open loop that earns the next few seconds."
-      ],
-      "caption": "Nervous about the Police Scotland assessment?\n\nPractice situational judgement and aptitude tests.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-      "captions": {
-        "instagram": "Nervous about the Police Scotland assessment?\n\nPractice situational judgement and aptitude tests.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "tiktok": "Nervous about the Police Scotland assessment?\n\nPractice situational judgement and aptitude tests.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "youtube": "Nervous about the Police Scotland assessment?\n\nPractice situational judgement and aptitude tests.\n\n#internship #careeradvice #graduatejobs",
-        "linkedin": "Nervous about the Police Scotland assessment?\n\nPractice situational judgement and aptitude tests.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
-      },
-      "hashtags": [
-        "#internship",
-        "#graduatejobs",
-        "#careeradvice",
-        "#jobsearch",
-        "#internwise"
-      ],
-      "sourceSignals": [
-        {
-          "source": "google_trends_serpapi",
-          "title": "police scotland assessment centre",
-          "url": "",
-          "score": 53.0,
-          "meta": {
-            "seed": "assessment centre",
-            "rising_value": 5000.0
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-14-auto-fix-your-internship-cv",
-      "topicId": "auto-fix-your-internship-cv",
-      "weekId": "auto-2026-12-14",
-      "day": "Auto",
-      "title": "Fix Your Internship CV",
-      "platform": "TikTok / Reels / Shorts",
-      "format": "Short/Reel",
-      "status": "script-ready",
-      "durationTargetSeconds": 52,
-      "viralScore": 72.1,
-      "signalScore": 55.3,
-      "scriptPath": "social-media/video/scripts/auto-2026-12-14/auto-fix-your-internship-cv/script.json",
-      "briefPath": "social-media/video/scripts/auto-2026-12-14/auto-fix-your-internship-cv/brief.md",
-      "videoPath": null,
-      "thumbnailPath": null,
-      "heygenStatus": "manual",
-      "spokenScript": "Frustrated with CV rejections? I will show you how to make it stand out. First: Customised CVs show genuine interest in the role. Second: Recruiters can spot generic applications instantly. Third: Specific examples match you to job requirements. The rule is simple: Tailor your CV to each specific role. Get expert advice at internwise.co.uk",
-      "scenePlan": [
-        {
-          "scene": 1,
-          "target_seconds": 15,
-          "heygen_voiceover": "Frustrated with CV rejections? I will show you how to make it stand out.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Frustrated with CV rejections? I will show you how to make it stand out.",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "slow push-in from chest-up to close-up",
-          "transition_out": "fast whip pan into the next scene"
-        },
-        {
-          "scene": 2,
-          "target_seconds": 15,
-          "heygen_voiceover": "First: Customised CVs show genuine interest in the role. Second: Recruiters can spot generic applications instantly.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Customised CVs show genuine interest in the role. Second: Recruiters can spot generic applications instantly.",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "subtle parallax drift with a slow zoom out",
-          "transition_out": "blur dissolve into evidence close-up"
-        },
-        {
-          "scene": 3,
-          "target_seconds": 15,
-          "heygen_voiceover": "Third: Specific examples match you to job requirements. The rule is simple: Tailor your CV to each specific role.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Specific examples match you to job requirements. The rule is simple: Tailor your CV to each specific role.",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "slow lateral slide from CV detail to Nuno's face",
-          "transition_out": "match cut on Nuno's hand movement"
-        },
-        {
-          "scene": 4,
-          "target_seconds": 15,
-          "heygen_voiceover": "Get expert advice at internwise.co.uk",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: cv. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Get expert advice at internwise.co.uk",
-          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
-          "effect": "slow zoom out, slight background music lift",
-          "transition_out": "fade to branded end card"
-        }
-      ],
-      "selectionRationale": [
-        "Creates an open loop that earns the next few seconds."
-      ],
-      "caption": "Frustrated with CV rejections?\n\nTailor your CV to each specific role.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-      "captions": {
-        "instagram": "Frustrated with CV rejections?\n\nTailor your CV to each specific role.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "tiktok": "Frustrated with CV rejections?\n\nTailor your CV to each specific role.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "youtube": "Frustrated with CV rejections?\n\nTailor your CV to each specific role.\n\n#internship #careeradvice #graduatejobs",
-        "linkedin": "Frustrated with CV rejections?\n\nTailor your CV to each specific role.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
+        "instagram": "Struggling to fill your CV with no work experience?\n\nHighlight relevant coursework and volunteer work.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "tiktok": "Struggling to fill your CV with no work experience?\n\nHighlight relevant coursework and volunteer work.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "youtube": "Struggling to fill your CV with no work experience?\n\nHighlight relevant coursework and volunteer work.\n\n#internship #careeradvice #graduatejobs",
+        "linkedin": "Struggling to fill your CV with no work experience?\n\nHighlight relevant coursework and volunteer work.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
       },
       "hashtags": [
         "#internship",
@@ -321,14 +97,24 @@
           }
         },
         {
+          "source": "google_trends_serpapi",
+          "title": "how to write a cv for a job with no experience",
+          "url": "",
+          "score": 37.0,
+          "meta": {
+            "seed": "no experience cv",
+            "rising_value": 40.0
+          }
+        },
+        {
           "source": "youtube",
           "title": "How to make a resume with no experience",
           "url": "https://www.youtube.com/watch?v=neJnyi9lzy0",
           "score": 33.13,
           "meta": {
             "query": "no experience cv graduate",
-            "views": 4211,
-            "views_per_day": 31.7
+            "views": 4437,
+            "views_per_day": 31.9
           }
         },
         {
@@ -338,58 +124,47 @@
           "score": 26.49,
           "meta": {
             "query": "no experience cv graduate",
-            "views": 39181,
-            "views_per_day": 123.2
+            "views": 40013,
+            "views_per_day": 123.1
           }
         },
         {
           "source": "youtube",
           "title": "\ud83d\ude31 HR Only Checks These Things #shorts #telugu #resume #internship #students #hr #job #tips #time",
           "url": "https://www.youtube.com/watch?v=27Hi6i7Uh-I",
-          "score": 26.17,
+          "score": 26.16,
           "meta": {
             "query": "internship cv advice shorts",
-            "views": 8092,
-            "views_per_day": 41.9
-          }
-        },
-        {
-          "source": "youtube",
-          "title": "#unemployment #job #internship #resume #hobby #jobsearch #tips #shorts #explore",
-          "url": "https://www.youtube.com/watch?v=_O9UwHeQnoA",
-          "score": 26.01,
-          "meta": {
-            "query": "internship cv advice shorts",
-            "views": 1069,
-            "views_per_day": 3.2
+            "views": 8095,
+            "views_per_day": 40.5
           }
         }
       ]
     },
     {
-      "id": "auto-2026-12-14-auto-plan-your-2026-job-search",
-      "topicId": "auto-plan-your-2026-job-search",
-      "weekId": "auto-2026-12-14",
+      "id": "auto-2026-12-21-auto-2027-jobs-start-now",
+      "topicId": "auto-2027-jobs-start-now",
+      "weekId": "auto-2026-12-21",
       "day": "Auto",
-      "title": "Plan Your 2026 Job Search",
+      "title": "2027 Jobs: Start Now",
       "platform": "TikTok / Reels / Shorts",
       "format": "Short/Reel",
       "status": "script-ready",
       "durationTargetSeconds": 52,
       "viralScore": 72.1,
-      "signalScore": 50.2,
-      "scriptPath": "social-media/video/scripts/auto-2026-12-14/auto-plan-your-2026-job-search/script.json",
-      "briefPath": "social-media/video/scripts/auto-2026-12-14/auto-plan-your-2026-job-search/brief.md",
+      "signalScore": 54.9,
+      "scriptPath": "social-media/video/scripts/auto-2026-12-21/auto-2027-jobs-start-now/script.json",
+      "briefPath": "social-media/video/scripts/auto-2026-12-21/auto-2027-jobs-start-now/brief.md",
       "videoPath": null,
       "thumbnailPath": null,
       "heygenStatus": "manual",
-      "spokenScript": "Worried about securing a job in 2026? I will show you how to start planning now. First: Early research gives you a head start on your peers. Second: Understanding industry trends helps target efforts. Third: Employers value candidates who show informed interest. The rule is simple: Identify industries and roles of interest early. Start your search at internwise.co.uk",
+      "spokenScript": "You're worried about 2027 graduate jobs already. I will show you how to kickstart your 2027 job prep today. First: Researching early helps identify skill gaps. Second: Networking now builds future connections. Third: Graduate schemes often have long lead times. The rule is simple: Begin researching 2027 graduate schemes and required skills now. Explore opportunities at internwise.co.uk.",
       "scenePlan": [
         {
           "scene": 1,
           "target_seconds": 15,
-          "heygen_voiceover": "Worried about securing a job in 2026? I will show you how to start planning now.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Worried about securing a job in 2026? I will show you how to start planning now.",
+          "heygen_voiceover": "You're worried about 2027 graduate jobs already. I will show you how to kickstart your 2027 job prep today.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: You're worried about 2027 graduate jobs already. I will show you how to kickstart your 2027 job prep today.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow push-in from chest-up to close-up",
           "transition_out": "fast whip pan into the next scene"
@@ -397,8 +172,8 @@
         {
           "scene": 2,
           "target_seconds": 15,
-          "heygen_voiceover": "First: Early research gives you a head start on your peers. Second: Understanding industry trends helps target efforts.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Early research gives you a head start on your peers. Second: Understanding industry trends helps target efforts.",
+          "heygen_voiceover": "First: Researching early helps identify skill gaps. Second: Networking now builds future connections.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Researching early helps identify skill gaps. Second: Networking now builds future connections.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "subtle parallax drift with a slow zoom out",
           "transition_out": "blur dissolve into evidence close-up"
@@ -406,8 +181,8 @@
         {
           "scene": 3,
           "target_seconds": 15,
-          "heygen_voiceover": "Third: Employers value candidates who show informed interest. The rule is simple: Identify industries and roles of interest early.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Employers value candidates who show informed interest. The rule is simple: Identify industries and roles of interest early.",
+          "heygen_voiceover": "Third: Graduate schemes often have long lead times. The rule is simple: Begin researching 2027 graduate schemes and required skills now.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Graduate schemes often have long lead times. The rule is simple: Begin researching 2027 graduate schemes and required skills now.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow lateral slide from CV detail to Nuno's face",
           "transition_out": "match cut on Nuno's hand movement"
@@ -415,8 +190,8 @@
         {
           "scene": 4,
           "target_seconds": 15,
-          "heygen_voiceover": "Start your search at internwise.co.uk",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Start your search at internwise.co.uk",
+          "heygen_voiceover": "Explore opportunities at internwise.co.uk.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: graduate-jobs. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Explore opportunities at internwise.co.uk.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow zoom out, slight background music lift",
           "transition_out": "fade to branded end card"
@@ -425,12 +200,12 @@
       "selectionRationale": [
         "Creates an open loop that earns the next few seconds."
       ],
-      "caption": "Worried about securing a job in 2026?\n\nIdentify industries and roles of interest early.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+      "caption": "You're worried about 2027 graduate jobs already.\n\nBegin researching 2027 graduate schemes and required skills now.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
       "captions": {
-        "instagram": "Worried about securing a job in 2026?\n\nIdentify industries and roles of interest early.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "tiktok": "Worried about securing a job in 2026?\n\nIdentify industries and roles of interest early.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "youtube": "Worried about securing a job in 2026?\n\nIdentify industries and roles of interest early.\n\n#internship #careeradvice #graduatejobs",
-        "linkedin": "Worried about securing a job in 2026?\n\nIdentify industries and roles of interest early.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
+        "instagram": "You're worried about 2027 graduate jobs already.\n\nBegin researching 2027 graduate schemes and required skills now.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "tiktok": "You're worried about 2027 graduate jobs already.\n\nBegin researching 2027 graduate schemes and required skills now.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "youtube": "You're worried about 2027 graduate jobs already.\n\nBegin researching 2027 graduate schemes and required skills now.\n\n#internship #careeradvice #graduatejobs",
+        "linkedin": "You're worried about 2027 graduate jobs already.\n\nBegin researching 2027 graduate schemes and required skills now.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
       },
       "hashtags": [
         "#internship",
@@ -442,12 +217,22 @@
       "sourceSignals": [
         {
           "source": "google_trends_serpapi",
-          "title": "graduate schemes 2027",
+          "title": "2027 graduate jobs",
           "url": "",
           "score": 49.0,
           "meta": {
             "seed": "graduate jobs",
             "rising_value": 5000.0
+          }
+        },
+        {
+          "source": "google_trends_serpapi",
+          "title": "graduate schemes 2027",
+          "url": "",
+          "score": 49.0,
+          "meta": {
+            "seed": "graduate jobs",
+            "rising_value": 3050.0
           }
         },
         {
@@ -464,39 +249,39 @@
           "source": "youtube",
           "title": "RRB NTPC Under-Graduate CEN 07/2026 Short Notice Out | RRB NTPC UG 2026 Notification | Radhika Ma\u2019am",
           "url": "https://www.youtube.com/watch?v=ztSSIP_SeAU",
-          "score": 25.56,
+          "score": 24.54,
           "meta": {
             "query": "graduate job interview tips shorts",
-            "views": 347656,
-            "views_per_day": 4138.8
+            "views": 349637,
+            "views_per_day": 3884.9
           }
         }
       ]
     },
     {
-      "id": "auto-2026-12-14-auto-land-jobs-without-experience",
-      "topicId": "auto-land-jobs-without-experience",
-      "weekId": "auto-2026-12-14",
+      "id": "auto-2026-12-21-auto-stop-failing-interviews",
+      "topicId": "auto-stop-failing-interviews",
+      "weekId": "auto-2026-12-21",
       "day": "Auto",
-      "title": "Land Jobs Without Experience",
+      "title": "Stop Failing Interviews",
       "platform": "TikTok / Reels / Shorts",
       "format": "Short/Reel",
       "status": "script-ready",
       "durationTargetSeconds": 52,
       "viralScore": 72.1,
-      "signalScore": 50.0,
-      "scriptPath": "social-media/video/scripts/auto-2026-12-14/auto-land-jobs-without-experience/script.json",
-      "briefPath": "social-media/video/scripts/auto-2026-12-14/auto-land-jobs-without-experience/brief.md",
+      "signalScore": 50.1,
+      "scriptPath": "social-media/video/scripts/auto-2026-12-21/auto-stop-failing-interviews/script.json",
+      "briefPath": "social-media/video/scripts/auto-2026-12-21/auto-stop-failing-interviews/brief.md",
       "videoPath": null,
       "thumbnailPath": null,
       "heygenStatus": "manual",
-      "spokenScript": "Worried about lacking job experience? I will show you how to leverage what you have. First: Transferable skills apply across industries. Second: Showcasing skills demonstrates adaptability. Third: Employers value problem-solving abilities. The rule is simple: Highlight transferable skills from other areas. Find out more at internwise.co.uk",
+      "spokenScript": "Frustrated by constant interview failures? I will show you a new interview strategy that works. First: Storytelling makes answers memorable. Second: Experiences demonstrate capability. Third: Engaging interviews keep the interviewer interested. The rule is simple: Focus on storytelling to showcase your experiences. Improve your technique at internwise.co.uk.",
       "scenePlan": [
         {
           "scene": 1,
           "target_seconds": 15,
-          "heygen_voiceover": "Worried about lacking job experience? I will show you how to leverage what you have.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Worried about lacking job experience? I will show you how to leverage what you have.",
+          "heygen_voiceover": "Frustrated by constant interview failures? I will show you a new interview strategy that works.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Frustrated by constant interview failures? I will show you a new interview strategy that works.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow push-in from chest-up to close-up",
           "transition_out": "fast whip pan into the next scene"
@@ -504,8 +289,8 @@
         {
           "scene": 2,
           "target_seconds": 15,
-          "heygen_voiceover": "First: Transferable skills apply across industries. Second: Showcasing skills demonstrates adaptability.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Transferable skills apply across industries. Second: Showcasing skills demonstrates adaptability.",
+          "heygen_voiceover": "First: Storytelling makes answers memorable. Second: Experiences demonstrate capability.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Storytelling makes answers memorable. Second: Experiences demonstrate capability.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "subtle parallax drift with a slow zoom out",
           "transition_out": "blur dissolve into evidence close-up"
@@ -513,8 +298,8 @@
         {
           "scene": 3,
           "target_seconds": 15,
-          "heygen_voiceover": "Third: Employers value problem-solving abilities. The rule is simple: Highlight transferable skills from other areas.",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Employers value problem-solving abilities. The rule is simple: Highlight transferable skills from other areas.",
+          "heygen_voiceover": "Third: Engaging interviews keep the interviewer interested. The rule is simple: Focus on storytelling to showcase your experiences.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Engaging interviews keep the interviewer interested. The rule is simple: Focus on storytelling to showcase your experiences.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow lateral slide from CV detail to Nuno's face",
           "transition_out": "match cut on Nuno's hand movement"
@@ -522,8 +307,8 @@
         {
           "scene": 4,
           "target_seconds": 15,
-          "heygen_voiceover": "Find out more at internwise.co.uk",
-          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Find out more at internwise.co.uk",
+          "heygen_voiceover": "Improve your technique at internwise.co.uk.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: interview. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Improve your technique at internwise.co.uk.",
           "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
           "effect": "slow zoom out, slight background music lift",
           "transition_out": "fade to branded end card"
@@ -532,12 +317,150 @@
       "selectionRationale": [
         "Creates an open loop that earns the next few seconds."
       ],
-      "caption": "Worried about lacking job experience?\n\nHighlight transferable skills from other areas.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+      "caption": "Frustrated by constant interview failures?\n\nFocus on storytelling to showcase your experiences.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
       "captions": {
-        "instagram": "Worried about lacking job experience?\n\nHighlight transferable skills from other areas.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "tiktok": "Worried about lacking job experience?\n\nHighlight transferable skills from other areas.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
-        "youtube": "Worried about lacking job experience?\n\nHighlight transferable skills from other areas.\n\n#internship #careeradvice #graduatejobs",
-        "linkedin": "Worried about lacking job experience?\n\nHighlight transferable skills from other areas.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
+        "instagram": "Frustrated by constant interview failures?\n\nFocus on storytelling to showcase your experiences.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "tiktok": "Frustrated by constant interview failures?\n\nFocus on storytelling to showcase your experiences.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "youtube": "Frustrated by constant interview failures?\n\nFocus on storytelling to showcase your experiences.\n\n#internship #careeradvice #graduatejobs",
+        "linkedin": "Frustrated by constant interview failures?\n\nFocus on storytelling to showcase your experiences.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
+      },
+      "hashtags": [
+        "#internship",
+        "#graduatejobs",
+        "#careeradvice",
+        "#jobsearch",
+        "#internwise"
+      ],
+      "sourceSignals": [
+        {
+          "source": "seed_question",
+          "title": "why do I keep failing interviews",
+          "url": "",
+          "score": 44.0,
+          "meta": {
+            "configured": true
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "Grad pro tip: When answering interview questions, keep your answers cocky and super f**king weird",
+          "url": "https://www.youtube.com/watch?v=s1gli2doLc8",
+          "score": 43.03,
+          "meta": {
+            "query": "graduate job interview tips shorts",
+            "views": 1569066,
+            "views_per_day": 7507.5
+          }
+        },
+        {
+          "source": "seed_question",
+          "title": "how to answer tell me about yourself internship",
+          "url": "",
+          "score": 37.0,
+          "meta": {
+            "configured": true
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "Job Interview Manners in Japan\ud83c\uddef\ud83c\uddf5 #shorts",
+          "url": "https://www.youtube.com/watch?v=r5HgMuvz2NM",
+          "score": 22.31,
+          "meta": {
+            "query": "graduate job interview tips shorts",
+            "views": 738012,
+            "views_per_day": 2328.1
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "How to Use Claude AI for Job Application (5 Interview Calls in 1 Week)",
+          "url": "https://www.youtube.com/watch?v=drq2xcrYRIQ",
+          "score": 21.67,
+          "meta": {
+            "query": "linkedin profile job search",
+            "views": 151948,
+            "views_per_day": 666.4
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "Interview Tips: What makes a great application during recruitment process",
+          "url": "https://www.youtube.com/watch?v=MIGRPHO8rN4",
+          "score": 21.36,
+          "meta": {
+            "query": "assessment centre tips",
+            "views": 195766,
+            "views_per_day": 589.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-auto-grad-jobs-without-experience",
+      "topicId": "auto-grad-jobs-without-experience",
+      "weekId": "auto-2026-12-21",
+      "day": "Auto",
+      "title": "Grad Jobs Without Experience",
+      "platform": "TikTok / Reels / Shorts",
+      "format": "Short/Reel",
+      "status": "script-ready",
+      "durationTargetSeconds": 52,
+      "viralScore": 72.1,
+      "signalScore": 50.0,
+      "scriptPath": "social-media/video/scripts/auto-2026-12-21/auto-grad-jobs-without-experience/script.json",
+      "briefPath": "social-media/video/scripts/auto-2026-12-21/auto-grad-jobs-without-experience/brief.md",
+      "videoPath": null,
+      "thumbnailPath": null,
+      "heygenStatus": "manual",
+      "spokenScript": "Worried you can't get a grad job with no experience? I will show you how to land a job even without experience. First: Skills can be as valuable as experience. Second: Adaptability is a key trait for new hires. Third: Employers value potential and willingness to learn. The rule is simple: Emphasize your skills and adaptability in applications. Start your journey at internwise.co.uk.",
+      "scenePlan": [
+        {
+          "scene": 1,
+          "target_seconds": 15,
+          "heygen_voiceover": "Worried you can't get a grad job with no experience? I will show you how to land a job even without experience.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Worried you can't get a grad job with no experience? I will show you how to land a job even without experience.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "slow push-in from chest-up to close-up",
+          "transition_out": "fast whip pan into the next scene"
+        },
+        {
+          "scene": 2,
+          "target_seconds": 15,
+          "heygen_voiceover": "First: Skills can be as valuable as experience. Second: Adaptability is a key trait for new hires.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: Skills can be as valuable as experience. Second: Adaptability is a key trait for new hires.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "subtle parallax drift with a slow zoom out",
+          "transition_out": "blur dissolve into evidence close-up"
+        },
+        {
+          "scene": 3,
+          "target_seconds": 15,
+          "heygen_voiceover": "Third: Employers value potential and willingness to learn. The rule is simple: Emphasize your skills and adaptability in applications.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Employers value potential and willingness to learn. The rule is simple: Emphasize your skills and adaptability in applications.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "slow lateral slide from CV detail to Nuno's face",
+          "transition_out": "match cut on Nuno's hand movement"
+        },
+        {
+          "scene": 4,
+          "target_seconds": 15,
+          "heygen_voiceover": "Start your journey at internwise.co.uk.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: experience. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Start your journey at internwise.co.uk.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "slow zoom out, slight background music lift",
+          "transition_out": "fade to branded end card"
+        }
+      ],
+      "selectionRationale": [
+        "Creates an open loop that earns the next few seconds."
+      ],
+      "caption": "Worried you can't get a grad job with no experience?\n\nEmphasize your skills and adaptability in applications.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+      "captions": {
+        "instagram": "Worried you can't get a grad job with no experience?\n\nEmphasize your skills and adaptability in applications.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "tiktok": "Worried you can't get a grad job with no experience?\n\nEmphasize your skills and adaptability in applications.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "youtube": "Worried you can't get a grad job with no experience?\n\nEmphasize your skills and adaptability in applications.\n\n#internship #careeradvice #graduatejobs",
+        "linkedin": "Worried you can't get a grad job with no experience?\n\nEmphasize your skills and adaptability in applications.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
       },
       "hashtags": [
         "#internship",
@@ -554,6 +477,135 @@
           "score": 47.0,
           "meta": {
             "configured": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-auto-linkedin-profile-basics",
+      "topicId": "auto-linkedin-profile-basics",
+      "weekId": "auto-2026-12-21",
+      "day": "Auto",
+      "title": "LinkedIn Profile Basics",
+      "platform": "TikTok / Reels / Shorts",
+      "format": "Short/Reel",
+      "status": "script-ready",
+      "durationTargetSeconds": 52,
+      "viralScore": 69.1,
+      "signalScore": 36.7,
+      "scriptPath": "social-media/video/scripts/auto-2026-12-21/auto-linkedin-profile-basics/script.json",
+      "briefPath": "social-media/video/scripts/auto-2026-12-21/auto-linkedin-profile-basics/brief.md",
+      "videoPath": null,
+      "thumbnailPath": null,
+      "heygenStatus": "manual",
+      "spokenScript": "Confused about setting up your LinkedIn profile? I will show you how to build a basic LinkedIn profile that works. First: A photo increases profile views. Second: A clear headline attracts relevant connections. Third: Basic profiles can still show professionalism. The rule is simple: Start with a professional photo and clear headline. Build your profile at internwise.co.uk.",
+      "scenePlan": [
+        {
+          "scene": 1,
+          "target_seconds": 15,
+          "heygen_voiceover": "Confused about setting up your LinkedIn profile? I will show you how to build a basic LinkedIn profile that works.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: linkedin. Scene setting: a modern internship interview waiting room with anxious candidates in soft focus behind Nuno. Camera: medium close-up, Nuno seated forward, direct eye contact, documentary realism. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Confused about setting up your LinkedIn profile? I will show you how to build a basic LinkedIn profile that works.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a modern internship interview waiting room with anxious candidates in soft focus behind Nuno, medium close-up, Nuno seated forward, direct eye contact, documentary realism, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "slow push-in from chest-up to close-up",
+          "transition_out": "fast whip pan into the next scene"
+        },
+        {
+          "scene": 2,
+          "target_seconds": 15,
+          "heygen_voiceover": "First: A photo increases profile views. Second: A clear headline attracts relevant connections.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: linkedin. Scene setting: a glass-walled interview room where a recruiter reviews a CV in the blurred background. Camera: over-the-shoulder depth, Nuno half-profile then turns to camera. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: First: A photo increases profile views. Second: A clear headline attracts relevant connections.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a glass-walled interview room where a recruiter reviews a CV in the blurred background, over-the-shoulder depth, Nuno half-profile then turns to camera, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "subtle parallax drift with a slow zoom out",
+          "transition_out": "blur dissolve into evidence close-up"
+        },
+        {
+          "scene": 3,
+          "target_seconds": 15,
+          "heygen_voiceover": "Third: Basic profiles can still show professionalism. The rule is simple: Start with a professional photo and clear headline.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: linkedin. Scene setting: a close-up CV review board with highlighted sections, sticky notes, and recruiter marks. Camera: Nuno beside the board, pointing to the strongest evidence area without readable text overlays. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Third: Basic profiles can still show professionalism. The rule is simple: Start with a professional photo and clear headline.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in a close-up CV review board with highlighted sections, sticky notes, and recruiter marks, Nuno beside the board, pointing to the strongest evidence area without readable text overlays, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "slow lateral slide from CV detail to Nuno's face",
+          "transition_out": "match cut on Nuno's hand movement"
+        },
+        {
+          "scene": 4,
+          "target_seconds": 15,
+          "heygen_voiceover": "Build your profile at internwise.co.uk.",
+          "video_prompt": "Vertical 9:16 cinematic short-form video scene for Internwise. Nuno is the presenter and main face of the scene. Topic context: linkedin. Scene setting: calm office corridor after the interview, warm Internwise navy and amber accents in the environment. Camera: confident close-up, Nuno walking slowly with the camera then stopping for the final line. Natural office lighting, realistic UK early-careers environment, premium but approachable, navy and amber brand accents, no on-screen text, no subtitles, no logos except natural end-card later. Voiceover meaning: Build your profile at internwise.co.uk.",
+          "image_prompt": "Create a vertical 9:16 photorealistic reference image for Gemini: Nuno in calm office corridor after the interview, warm Internwise navy and amber accents in the environment, confident close-up, Nuno walking slowly with the camera then stopping for the final line, Internwise navy and amber accents, realistic office detail, no on-screen text, no captions.",
+          "effect": "slow zoom out, slight background music lift",
+          "transition_out": "fade to branded end card"
+        }
+      ],
+      "selectionRationale": [],
+      "caption": "Confused about setting up your LinkedIn profile?\n\nStart with a professional photo and clear headline.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+      "captions": {
+        "instagram": "Confused about setting up your LinkedIn profile?\n\nStart with a professional photo and clear headline.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "tiktok": "Confused about setting up your LinkedIn profile?\n\nStart with a professional photo and clear headline.\n\nSave this before your next application or interview.\n\n#internship #graduatejobs #careeradvice #jobsearch #internwise",
+        "youtube": "Confused about setting up your LinkedIn profile?\n\nStart with a professional photo and clear headline.\n\n#internship #careeradvice #graduatejobs",
+        "linkedin": "Confused about setting up your LinkedIn profile?\n\nStart with a professional photo and clear headline.\n\nShort, practical, and built for students preparing for the next step.\n\n#careeradvice #earlycareers #graduatejobs"
+      },
+      "hashtags": [
+        "#internship",
+        "#graduatejobs",
+        "#careeradvice",
+        "#jobsearch",
+        "#internwise"
+      ],
+      "sourceSignals": [
+        {
+          "source": "youtube",
+          "title": "\ud83d\udcbc MBA Profile Building Strategy 2026 | Internship, LinkedIn & Networking Tips #mba #shorts",
+          "url": "https://www.youtube.com/watch?v=mbtinpvgz38",
+          "score": 26.01,
+          "meta": {
+            "query": "internship cv advice shorts",
+            "views": 466,
+            "views_per_day": 2.8
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "Linkedin Profile Kaise Banaye | Linkedin Account Kaise Banaye | Linkedin Me Login Kaise Kare",
+          "url": "https://www.youtube.com/watch?v=WqKWWs1itGs",
+          "score": 25.03,
+          "meta": {
+            "query": "linkedin profile job search",
+            "views": 154070,
+            "views_per_day": 1007.0
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "Just be FAKE AF on LinkedIn #jobsearch",
+          "url": "https://www.youtube.com/watch?v=2r2PAhW5Sbc",
+          "score": 21.58,
+          "meta": {
+            "query": "linkedin profile job search",
+            "views": 686459,
+            "views_per_day": 2145.2
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "\ud83d\ude31 ChatGPT KILLED LinkedIn \ud83d\udd25 #shorts",
+          "url": "https://www.youtube.com/watch?v=hDtSuF3gAQc",
+          "score": 18.89,
+          "meta": {
+            "query": "linkedin profile job search",
+            "views": 132586,
+            "views_per_day": 1473.2
+          }
+        },
+        {
+          "source": "youtube",
+          "title": "I literally used Claude (and Apify and LinkedIn) to apply to unlimited jobs",
+          "url": "https://www.youtube.com/watch?v=AOgvN2ePeRM",
+          "score": 16.89,
+          "meta": {
+            "query": "linkedin profile job search",
+            "views": 192465,
+            "views_per_day": 972.0
           }
         }
       ]
