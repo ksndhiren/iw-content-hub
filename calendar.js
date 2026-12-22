@@ -15,7 +15,7 @@ const today = localDay(new Date());
 const valid = s => /^\d{4}-\d{2}-\d{2}$/.test(s||'') && Number.isFinite(+at(s)) && isoDay(at(s))===s;
 const days = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 const months = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-const captions = {draft:'Draft',review:'In review',script:'Script ready',approved:'Approved',declined:'Declined',queued:'Queue record',past:'Delivery unverified',live:'Published'};
+const captions = {draft:'Draft',review:'In review',script:'Script ready',approved:'Approved',declined:'Declined',queued:'Queue record',scheduled:'Scheduled in Meta',past:'Delivery unverified',live:'Published'};
 const labels = {instagram:'Instagram',facebook:'Facebook',linkedin:'LinkedIn',youtube:'YouTube',threads:'Threads',pinterest:'Pinterest',gmb:'Google Business',x:'X',tiktok:'TikTok',multi:'Multi-platform'};
 const q = new URLSearchParams(typeof location==='undefined'?'':location.search);
 let anchor=valid(q.get('date'))?q.get('date'):today;
@@ -60,7 +60,18 @@ function model(weeks,plan,queue,statuses){
   }
   const stage={'in-review':'review','script-ready':'script',approved:'approved',declined:'declined'};
   for(const p of posts.values())if(p.date&&!queued.has(p.id))result.push({id:p.id,date:p.date,title:p.title,format:p.format,channels:channelsFrom(p),status:stage[statuses?.[p.id]||p.status]||'draft',body:p.caption,source:statuses?.[p.id]?'Shared Content Hub status; not a publishing record.':'Content Hub editorial plan; not a publishing record.',week:p.week});
-  for(const p of plan?.entries||[])if(valid(p.date)&&p.title&&Array.isArray(p.channels))result.push({...p,status:p.status==='live'&&p.links?.length?'live':'draft',source:p.status==='live'?'Native publication links.':'Original-content plan for review. No publishing time set.'});
+  for(const p of plan?.entries||[]){
+    if(!valid(p.date)||!p.title||!Array.isArray(p.channels)) continue;
+    const time=Date.parse(p.when);
+    const live=p.status==='live'&&Boolean(p.links?.length);
+    const metaScheduled=p.status==='scheduled'&&p.scheduledVia==='meta-business-suite'&&
+      Number.isFinite(time)&&localDay(new Date(time))===p.date;
+    const status=live?'live':metaScheduled?(time>Date.now()?'scheduled':'past'):'draft';
+    const source=live?'Native publication links.':metaScheduled
+      ?'Scheduled in Meta Business Suite; delivery not yet verified.'
+      :'Original-content plan for review. No publishing time set.';
+    result.push({...p,status,when:(live||metaScheduled)&&Number.isFinite(time)?p.when:undefined,source});
+  }
   return result.sort((a,b)=>a.date.localeCompare(b.date)||String(a.when||'~').localeCompare(String(b.when||'~'))||a.title.localeCompare(b.title));
 }
 function node(tag,cl,txt){const e=document.createElement(tag); if(cl)e.className=cl; if(txt)e.textContent=txt; return e;}

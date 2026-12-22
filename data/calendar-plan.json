@@ -22,6 +22,19 @@
       "body": "Give employers a first-week task and an example of a good handover."
     },
     {
+      "id": "internship-reality-check",
+      "date": "2026-12-23",
+      "title": "Internship Reality Check",
+      "format": "Carousel",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "when": "2026-12-23T12:00:00Z",
+      "scheduledVia": "meta-business-suite"
+    },
+    {
       "id": "interview-three-lines",
       "date": "2026-12-28",
       "title": "Your interview example in three lines",
@@ -102,11 +115,12 @@
       "format": "Graphic",
       "channels": [
         "instagram",
-        "facebook",
-        "linkedin"
+        "facebook"
       ],
-      "status": "draft",
-      "body": "Creative: A festive out-of-office card for the internship search, with a folded CV wrapped like a gift.\n\nCaption: Even your job search can take a day off. Merry Christmas to everyone celebrating, from Internwise. Whatever stage you’re at, we hope you get a proper break."
+      "status": "scheduled",
+      "body": "Creative: A festive out-of-office card for the internship search, with a folded CV wrapped like a gift.\n\nCaption: Even your job search can take a day off. Merry Christmas to everyone celebrating, from Internwise. Whatever stage you’re at, we hope you get a proper break.",
+      "when": "2026-12-25T09:00:00Z",
+      "scheduledVia": "meta-business-suite"
     },
     {
       "id": "new-year-2027-wish",
@@ -115,11 +129,12 @@
       "format": "Graphic",
       "channels": [
         "instagram",
-        "facebook",
-        "linkedin"
+        "facebook"
       ],
-      "status": "draft",
-      "body": "Creative: “The Next Chapter,” a bold 2027 ticket design with the transparent Internwise logo and www.internwise.co.uk.\n\nCaption: Happy New Year from Internwise. If a first role is on your 2027 list, start small: save one internship you’d actually want to do. Here’s to finding your next step, at your pace."
+      "status": "scheduled",
+      "body": "Creative: “The Next Chapter,” a bold 2027 ticket design with the transparent Internwise logo and www.internwise.co.uk.\n\nCaption: Happy New Year from Internwise. If a first role is on your 2027 list, start small: save one internship you’d actually want to do. Here’s to finding your next step, at your pace.",
+      "when": "2027-01-01T10:00:00Z",
+      "scheduledVia": "meta-business-suite"
     }
   ]
 }
