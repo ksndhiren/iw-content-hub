@@ -54,6 +54,7 @@
   ------------------------------------------------------------------------- */
   let allWeeks        = [];      // Full weeks array from JSON
   let currentDayLabel = null;    // when set, the day-grid is drilled into that day
+  let featuredLoading = true;
   let featuredWeek    = null;    // Featured Jobs pseudo-week (from featured.json)
   let shortsWeek      = null;    // Shorts/Reels pseudo-week (from shorts.json)
   let analyticsData   = null;    // Ayrshare analytics summary (from analytics.json)
@@ -373,8 +374,13 @@
       console.error('[IW Content Hub] Failed to load featured.json:', err);
       featuredWeek = null;
     }
+    featuredLoading = false;
     computeFeaturedNew();
     updateFeaturedBadge();
+    if (currentMode === 'featured') {
+      renderFeatured();
+      markFeaturedSeen();
+    }
   }
 
   /* -------------------------------------------------------------------------
@@ -664,7 +670,9 @@
   }
 
   function renderFeatured() {
+    const emptyMessage = elEmptyState.querySelector('p');
     if (!featuredWeek) {
+      emptyMessage.textContent = featuredLoading ? 'Checking the Featured Jobs queue…' : 'The Featured Jobs queue could not load. Try refreshing this page.';
       elWeekMeta.innerHTML = '<span class="week-meta__label">Featured Jobs</span>';
       elPostGrid.innerHTML = '';
       elEmptyState.hidden = false;
@@ -681,11 +689,27 @@
     });
 
     const count = posts.length;
+    const refresh = featuredWeek.refresh || {};
+    const checkedAt = new Date(refresh.checkedAt || '');
+    const lastChecked = Number.isFinite(checkedAt.getTime())
+      ? ' · Last checked ' + checkedAt.toLocaleString('en-GB', {
+        day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit',
+        timeZone: 'Europe/London', timeZoneName: 'short'
+      })
+      : '';
+    const countLabel = `${count} ${count === 1 ? 'graphic' : 'graphics'} in queue`;
     elWeekMeta.innerHTML = `
       <span class="week-meta__label">${escapeHtml(featuredWeek.label)}</span>
-      <span class="week-meta__date">${count} open ${count === 1 ? 'role' : 'roles'}</span>
+      <span class="week-meta__date">${escapeHtml(countLabel + lastChecked)}</span>
     `;
 
+    if (refresh.listingsFound > 0 && refresh.alreadyRecorded === refresh.listingsFound) {
+      emptyMessage.textContent = `No new Featured Jobs. The latest check found ${refresh.listingsFound} ${refresh.listingsFound === 1 ? 'listing already in the posting history' : 'listings already in the posting history'}.`;
+    } else if (refresh.listingsFound === 0) {
+      emptyMessage.textContent = 'The latest check did not find any listings marked Featured. No graphics were added.';
+    } else {
+      emptyMessage.textContent = 'No Featured Job graphics are waiting. New listings marked Featured will appear here for review.';
+    }
     renderPostGrid(posts);
   }
 
@@ -693,6 +717,7 @@
   function setMode(mode) {
     if (['weekly', 'shorts', 'featured', 'analytics'].indexOf(mode) === -1) return;
     currentMode = mode;
+    elEmptyState.querySelector('p').textContent = 'No posts found for this week.';
 
     const isWeekly    = (mode === 'weekly');
     const isShorts    = (mode === 'shorts');

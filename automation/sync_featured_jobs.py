@@ -301,6 +301,12 @@ def load_featured():
         return json.load(f)
 
 
+def save_featured(data):
+    with open(FEATURED_JSON, "w") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
 def render_featured_graphic(job, post_id):
     out_dir = os.path.join(IMAGES_DIR, post_id)
     os.makedirs(out_dir, exist_ok=True)
@@ -334,20 +340,23 @@ def main():
     print(f"Hub: {HUB_DIR}")
     scraped = scrape_featured()
     print(f"Scraped {len(scraped)} featured jobs: " + ", ".join(j['id'] for j in scraped))
+    now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    data = load_featured()
+    data["refresh"] = {
+        "checkedAt": now_iso, "listingsFound": len(scraped), "alreadyRecorded": 0,
+    }
     if not scraped:
-        print("No featured jobs found - leaving featured.json untouched.")
+        print("No featured jobs found - preserving existing graphics.")
+        save_featured(data)
         return 0
 
-    data = load_featured()
     existing = data.get("posts", [])
     manual   = [p for p in existing if not p.get("sourceId")]
     existing_auto = {p["sourceId"]: p for p in existing if p.get("sourceId")}
 
     statuses  = fetch_statuses()
     published = seed_published_from_statuses(statuses, load_published())
-    print(f"Published (already approved): {len(published['ids'])} ids, {len(published['keys'])} keys")
-
-    now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"Already in posting history: {len(published['ids'])} ids, {len(published['keys'])} keys")
 
     fj._load_logos()
     auto_posts, new_count = [], 0
@@ -355,7 +364,8 @@ def main():
     for job in scraped:
         sid = job["id"]
         if is_published(published, sid, job.get("title", ""), job.get("company", "")):
-            # Already approved/published (by id OR title+company) - never re-add.
+            # Already recorded (by id OR title+company) - never re-add.
+            data["refresh"]["alreadyRecorded"] += 1
             leftover = os.path.join(IMAGES_DIR, f"job-{sid}")
             if os.path.isdir(leftover):
                 shutil.rmtree(leftover, ignore_errors=True)
@@ -429,9 +439,7 @@ def main():
     pruned = prune_approved(data, statuses, published)
     save_published(published)
 
-    with open(FEATURED_JSON, "w") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
-        f.write("\n")
+    save_featured(data)
 
     print(f"Done. New: {new_count}, kept auto: {len(auto_posts)-new_count}, "
           f"removed stale: {removed}, pruned approved: {pruned}, "

@@ -1,5 +1,10 @@
 {
   "id": "featured",
   "label": "Featured Jobs",
-  "posts": []
+  "posts": [],
+  "refresh": {
+    "checkedAt": "2026-12-22T13:45:43Z",
+    "listingsFound": 6,
+    "alreadyRecorded": 6
+  }
 }
