@@ -704,7 +704,7 @@
     `;
 
     if (refresh.listingsFound > 0 && refresh.alreadyRecorded === refresh.listingsFound) {
-      emptyMessage.textContent = `No new Featured Jobs. The latest check found ${refresh.listingsFound} ${refresh.listingsFound === 1 ? 'listing already in the posting history' : 'listings already in the posting history'}.`;
+      emptyMessage.textContent = `No new Featured Jobs. The latest check found ${refresh.listingsFound} ${refresh.listingsFound === 1 ? 'listing already in the Featured Jobs history' : 'listings already in the Featured Jobs history'}.`;
     } else if (refresh.listingsFound === 0) {
       emptyMessage.textContent = 'The latest check did not find any listings marked Featured. No graphics were added.';
     } else {
