@@ -1,11 +1,69 @@
 {
-  "generatedAt": "2026-12-22T13:45:44Z",
+  "generatedAt": "2026-12-23T13:27:02Z",
   "windowRecords": 80,
   "byLane": {},
-  "byDay": {},
-  "byHour": {},
-  "topPosts": [],
-  "insights": [],
+  "byDay": {
+    "Wed": {
+      "posts": 6,
+      "engagement": 0,
+      "avg": 0.0
+    }
+  },
+  "byHour": {
+    "8": {
+      "posts": 6,
+      "engagement": 0,
+      "avg": 0.0
+    }
+  },
+  "topPosts": [
+    {
+      "lane": null,
+      "network": "linkedin",
+      "engagement": 0,
+      "created": "2026-12-23T08:50:22Z",
+      "caption": "How to Test a Startup Idea: Validate Before You Build Anything\n\nNot sure if your startup idea will work? Learn how to va"
+    },
+    {
+      "lane": null,
+      "network": "gmb",
+      "engagement": 0,
+      "created": "2026-12-23T08:50:23Z",
+      "caption": "How to Test a Startup Idea: Validate Before You Build Anything\n\nNot sure if your startup idea will work? Learn how to va"
+    },
+    {
+      "lane": null,
+      "network": "facebook",
+      "engagement": 0,
+      "created": "2026-12-23T08:50:22Z",
+      "caption": "How to Test a Startup Idea: Validate Before You Build Anything\n\nNot sure if your startup idea will work? Learn how to va"
+    },
+    {
+      "lane": null,
+      "network": "facebook",
+      "engagement": 0,
+      "created": "2026-12-23T08:50:21Z",
+      "caption": "Building an MVP for Startups: Idea to Launch, Step by Step\n\nBuilding an MVP for startups, step by step: what to cut, how"
+    },
+    {
+      "lane": null,
+      "network": "gmb",
+      "engagement": 0,
+      "created": "2026-12-23T08:50:22Z",
+      "caption": "Building an MVP for Startups: Idea to Launch, Step by Step\n\nBuilding an MVP for startups, step by step: what to cut, how"
+    },
+    {
+      "lane": null,
+      "network": "linkedin",
+      "engagement": 0,
+      "created": "2026-12-23T08:50:21Z",
+      "caption": "Building an MVP for Startups: Idea to Launch, Step by Step\n\nBuilding an MVP for startups, step by step: what to cut, how"
+    }
+  ],
+  "insights": [
+    "Wed is your best posting day (0.0 avg engagement/post).",
+    "Posts around 08:00 UTC perform best (0.0 avg engagement/post)."
+  ],
   "laneLabels": {
     "education": "Education",
     "news": "News",
