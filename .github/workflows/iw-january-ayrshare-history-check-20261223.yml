@@ -1,0 +1,43 @@
+name: Check Ayrshare upcoming history (read only)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/iw-january-ayrshare-history-check-20261223.yml']
+permissions: {}
+jobs:
+  check:
+    if: github.repository == 'ksndhiren/iw-content-hub' && github.event.head_commit.message == 'Check Ayrshare upcoming history for January organic drafts' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      AYRSHARE_API_KEY: ${{ secrets.AYRSHARE_API_KEY }}
+    steps:
+      - name: Inspect response status without exposing history content
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error,urllib.parse,re
+          key=os.environ['AYRSHARE_API_KEY']
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):return None
+          opener=urllib.request.build_opener(NoRedirect())
+          qs=[('future',{'status':'pending','limit':100,'startDate':'2027-01-05T00:00:00Z','endDate':'2027-01-08T00:00:00Z'}),
+              ('pending',{'status':'pending','lastDays':0,'limit':100}),
+              ('recent',{'limit':25})]
+          for name,q in qs:
+              req=urllib.request.Request('https://api.ayrshare.com/api/history?'+urllib.parse.urlencode(q),headers={'Authorization':'Bearer '+key})
+              try:
+                  with opener.open(req,timeout=20) as res: status=res.status; obj=json.load(res)
+              except urllib.error.HTTPError as ex:
+                  status=ex.code
+                  try:obj=json.load(ex)
+                  except Exception:obj={}
+              except Exception:
+                  print(name,'transport unavailable');continue
+              if not isinstance(obj,dict):print(name,'HTTP',status,'list response',isinstance(obj,list));continue
+              rows=obj.get('history')
+              prefix=['Summer 2027 might feel far away','First internship interview and not sure what to wear','Not sure what to wear to your first UK internship interview']
+              exact=sum(1 for x in rows if isinstance(x,dict) and any((x.get('post') or '').startswith(y) for y in prefix)) if isinstance(rows,list) else None
+              msg=str(obj.get('message') or obj.get('error') or '').lower()
+              print(json.dumps({'check':name,'http':status,'response_status':obj.get('status') if isinstance(obj.get('status'),str) else None,'code':obj.get('code') if isinstance(obj.get('code'),int) else None,'history_rows':len(rows) if isinstance(rows,list) else None,'matching_drafts':exact,'no_history':('history not found' in msg or 'no history' in msg or 'no posts found' in msg),'keys':sorted(k for k in obj if k in {'history','posts','status','code','message','count','error','errors'})}),flush=True)
+          PY
