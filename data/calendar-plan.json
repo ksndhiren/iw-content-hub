@@ -37,13 +37,13 @@
     {
       "id": "interview-three-lines",
       "date": "2026-12-28",
-      "title": "Don’t say “I’m a problem solver.” Show it.",
+      "title": "This answer sounds like everyone else’s.",
       "format": "Carousel",
       "channels": [
         "instagram",
         "facebook"
       ],
-      "body": "Interview practice in three lines: what got stuck, what you personally did, and what changed. Use a fictional student society sign-up example and end by inviting candidates to practise one answer out loud. Instagram uses the link in bio; Facebook uses the direct internship-search link. The Reel version is on hold.",
+      "body": "Photo-led interview carousel: contrast a generic answer with a three-line problem, action and result example; invite candidates to practise out loud. The Reel version is on hold.",
       "status": "draft"
     },
     {
@@ -59,13 +59,14 @@
     {
       "id": "listing-checklist",
       "date": "2026-12-30",
-      "title": "Before you apply, check these three things",
-      "format": "Carousel / graphic",
+      "title": "Before You Hit Apply",
+      "format": "Graphic",
       "channels": [
         "instagram",
         "facebook"
       ],
-      "body": "Use an example listing to explain location, eligibility and deadline."
+      "body": "Annotated fictional listing, not a vacancy: check pay, hours and commute, and eligibility and closing date.",
+      "status": "draft"
     },
     {
       "id": "cv-lab-01-ig",
