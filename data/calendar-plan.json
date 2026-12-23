@@ -37,14 +37,14 @@
     {
       "id": "interview-three-lines",
       "date": "2026-12-28",
-      "title": "Your interview example in three lines",
-      "format": "Reel / Short",
+      "title": "Don’t say “I’m a problem solver.” Show it.",
+      "format": "Carousel",
       "channels": [
         "instagram",
-        "facebook",
-        "youtube"
+        "facebook"
       ],
-      "body": "Show the situation, what you did and what changed. YouTube is proposed only if the channel is connected."
+      "body": "Interview practice in three lines: what got stuck, what you personally did, and what changed. Use a fictional student society sign-up example and end by inviting candidates to practise one answer out loud. Instagram uses the link in bio; Facebook uses the direct internship-search link. The Reel version is on hold.",
+      "status": "draft"
     },
     {
       "id": "employer-brief",
