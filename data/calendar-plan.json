@@ -140,6 +140,46 @@
       "body": "Creative: “The Next Chapter,” a bold 2027 ticket design with the transparent Internwise logo and www.internwise.co.uk.\n\nCaption: Happy New Year from Internwise. If a first role is on your 2027 list, start small: save one internship you’d actually want to do. Here’s to finding your next step, at your pace.",
       "when": "2027-01-01T10:00:00Z",
       "scheduledVia": "meta-business-suite"
+    },
+    {
+      "id": "summer-2027-starts-now",
+      "date": "2027-01-05",
+      "title": "Summer 2027 starts now",
+      "format": "Graphic",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "body": "A timely UK summer-internship reminder: start researching opportunities and application deadlines before summer, and check the employer’s individual requirements.",
+      "status": "scheduled",
+      "when": "2027-01-05T12:00:00Z",
+      "scheduledVia": "ayrshare",
+      "links": [
+        {
+          "label": "View artwork",
+          "url": "https://raw.githubusercontent.com/ksndhiren/iw-content-hub/0314efdaf04648894cf56063aa878c4b88f5c885/images/iw-january-202701/summer-2027-starts-now.png"
+        }
+      ]
+    },
+    {
+      "id": "interview-outfits",
+      "date": "2027-01-07",
+      "title": "What to wear to a UK internship interview",
+      "format": "Graphic",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "body": "Three looks from your own wardrobe for a formal office, smart casual workplace or video interview. Employer dress code comes first; no need to buy new clothes.",
+      "status": "scheduled",
+      "when": "2027-01-07T12:00:00Z",
+      "scheduledVia": "ayrshare",
+      "links": [
+        {
+          "label": "View artwork",
+          "url": "https://raw.githubusercontent.com/ksndhiren/iw-content-hub/0314efdaf04648894cf56063aa878c4b88f5c885/images/iw-january-202701/interview-outfits.png"
+        }
+      ]
     }
   ]
 }

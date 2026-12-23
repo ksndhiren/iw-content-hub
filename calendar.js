@@ -15,7 +15,7 @@ const today = localDay(new Date());
 const valid = s => /^\d{4}-\d{2}-\d{2}$/.test(s||'') && Number.isFinite(+at(s)) && isoDay(at(s))===s;
 const days = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 const months = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-const captions = {draft:'Draft',review:'In review',script:'Script ready',approved:'Approved',declined:'Declined',queued:'Queue record',scheduled:'Scheduled in Meta',past:'Delivery unverified',live:'Published'};
+const captions = {draft:'Draft',review:'In review',script:'Script ready',approved:'Approved',declined:'Declined',queued:'Queue record',scheduled:'Scheduled',past:'Delivery unverified',live:'Published'};
 const labels = {instagram:'Instagram',facebook:'Facebook',linkedin:'LinkedIn',youtube:'YouTube',threads:'Threads',pinterest:'Pinterest',gmb:'Google Business',x:'X',tiktok:'TikTok',multi:'Multi-platform'};
 const q = new URLSearchParams(typeof location==='undefined'?'':location.search);
 let anchor=valid(q.get('date'))?q.get('date'):today;
@@ -64,13 +64,14 @@ function model(weeks,plan,queue,statuses){
     if(!valid(p.date)||!p.title||!Array.isArray(p.channels)) continue;
     const time=Date.parse(p.when);
     const live=p.status==='live'&&Boolean(p.links?.length);
-    const metaScheduled=p.status==='scheduled'&&p.scheduledVia==='meta-business-suite'&&
+    const scheduler=p.scheduledVia==='meta-business-suite'?'Meta Business Suite':p.scheduledVia==='ayrshare'?'Ayrshare':null;
+    const confirmedScheduled=p.status==='scheduled'&&Boolean(scheduler)&&
       Number.isFinite(time)&&localDay(new Date(time))===p.date;
-    const status=live?'live':metaScheduled?(time>Date.now()?'scheduled':'past'):'draft';
-    const source=live?'Native publication links.':metaScheduled
-      ?'Scheduled in Meta Business Suite; delivery not yet verified.'
+    const status=live?'live':confirmedScheduled?(time>Date.now()?'scheduled':'past'):'draft';
+    const source=live?'Native publication links.':confirmedScheduled
+      ?`Scheduled in ${scheduler}; delivery not yet verified.`
       :'Original-content plan for review. No publishing time set.';
-    result.push({...p,status,when:(live||metaScheduled)&&Number.isFinite(time)?p.when:undefined,source});
+    result.push({...p,status,when:(live||confirmedScheduled)&&Number.isFinite(time)?p.when:undefined,source});
   }
   return result.sort((a,b)=>a.date.localeCompare(b.date)||String(a.when||'~').localeCompare(String(b.when||'~'))||a.title.localeCompare(b.title));
 }
@@ -123,6 +124,8 @@ function draw(){
 }
 async function read(url){const r=await fetch(url,{cache:'no-store'}); if(!r.ok)throw Error(String(r.status));return r.json();}
 async function init(){
+  const scheduledKey=document.querySelector('.legend .key.scheduled');
+  if(scheduledKey)scheduledKey.textContent=captions.scheduled;
   Object.entries(labels).forEach(([k,v])=>{$('channel').append(new Option(v,k));});
   Object.entries(captions).forEach(([k,v])=>{$('status').append(new Option(v,k));});
   function step(n){anchor=view==='month'?moveMonth(anchor,n):shift(anchor,n*7);draw();}
