@@ -1,0 +1,123 @@
+name: Render two January Internwise graphics (one time)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/iw-january-graphics-render-20261223.yml'
+permissions:
+  contents: write
+concurrency:
+  group: iw-january-graphics-render-20261223
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'ksndhiren/iw-content-hub' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event.head_commit.message == 'Render two approved January Internwise educational graphics'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /automation/branding/PNG/Internwise.Com-Horizontal logo.png
+            /images/iw-january-202701/
+      - name: Render two brand graphics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 -m pip install --quiet Pillow
+          curl -fsSL --max-time 15 'https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/PlusJakartaSans%5Bwght%5D.ttf' -o "${RUNNER_TEMP}/jakarta.ttf"
+          python3 - <<'PY'
+          import base64,json,urllib.request,os
+          from pathlib import Path
+          from datetime import datetime,timezone
+          from PIL import Image,ImageDraw,ImageFont,ImageOps
+          if datetime.now(timezone.utc).date().isoformat() != '2026-12-23':
+              raise SystemExit('One-time artwork build expired.')
+          tmp=Path(os.environ['RUNNER_TEMP'])
+          out=Path('images/iw-january-202701')
+          out.mkdir(parents=True,exist_ok=True)
+          for name,sha in [('outfit','56f69899e6784fcef09fe33e7352d119d3cef632'),('summer','89f4c2568b7e04eb01e18e1ba536a5e374797b48')]:
+              req=urllib.request.Request('https://api.github.com/repos/ksndhiren/iw-content-hub/git/blobs/'+sha,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=25) as res: obj=json.load(res)
+              if obj.get('sha')!=sha or obj.get('encoding')!='base64': raise SystemExit('Source blob changed')
+              (tmp/(name+'.png')).write_bytes(base64.b64decode(obj['content']))
+          logo=Image.open('automation/branding/PNG/Internwise.Com-Horizontal logo.png').convert('RGBA')
+          logo=logo.crop(logo.getbbox())
+          BLUE='#264D7E';TEAL='#5B9291';AMBER='#FFB120';DARK='#173450';CREAM='#F7F5F0';WHITE='#FFFFFF'
+          FONT=str(tmp/'jakarta.ttf')
+          def f(sz,wt=400):
+              q=ImageFont.truetype(FONT,sz)
+              q.set_variation_by_axes([wt]);return q
+          def t(d,x,y,s,sz,wt=400,c=DARK,anchor='lt',maxw=None):
+              ff=f(sz,wt)
+              if maxw:
+                  while d.textlength(s,font=ff)>maxw and sz>18:
+                      sz-=1;ff=f(sz,wt)
+              d.text((x,y),s,font=ff,fill=c,anchor=anchor)
+          def lg(im,x,y,w=235):
+              p=logo.copy();p.thumbnail((w,80),Image.Resampling.LANCZOS);im.paste(p,(x,y),p)
+          def arr(d,x,y,c=BLUE):
+              d.line((x,y,x+45,y,x+32,y-12),fill=c,width=4);d.line((x+45,y,x+32,y+12),fill=c,width=4)
+          # Outfit board: editorial photography occupies a full-height window.
+          im=Image.new('RGB',(1080,1350),CREAM); d=ImageDraw.Draw(im)
+          d.rounded_rectangle((44,45,74,75),radius=5,fill=AMBER);t(d,87,45,'INTERVIEW STYLE  /  THE UK EDIT',22,700,BLUE)
+          lg(im,810,39,225)
+          t(d,44,111,'What to wear to a',67,750,BLUE,maxw=990)
+          t(d,44,187,'UK internship interview',65,750,BLUE,maxw=990)
+          t(d,46,277,'3 looks from your own wardrobe.',33,500,DARK)
+          d.line((45,329,1035,329),fill='#B9C5C8',width=2)
+          p=Image.open(tmp/'outfit.png').convert('RGB')
+          p=ImageOps.fit(p,(610,762),method=Image.Resampling.LANCZOS)
+          im.paste(p,(46,351))
+          for x,n,c,tc in [(61,'1',BLUE,WHITE),(339,'2',TEAL,WHITE),(503,'3',AMBER,BLUE)]:
+              d.rounded_rectangle((x,364,x+43,407),radius=8,fill=c);t(d,x+21,386,n,25,750,tc,'mm')
+          for y,num,title,lines,c in [(355,'01','Formal office',['Blazer or suit,','smart shirt, tailored','trousers or skirt.'],BLUE),(605,'02','Smart casual',['Neat knit or shirt,','smart separates,','clean shoes.'],TEAL),(855,'03','Video interview',['Solid-colour top,','tidy background.','Dress fully.'],AMBER)]:
+              d.rectangle((681,y,688,y+202),fill=c);t(d,706,y,num,25,750,BLUE);t(d,706,y+43,title,31,750,BLUE,maxw=325)
+              for i,line in enumerate(lines):t(d,706,y+99+i*37,line,25,500,DARK,maxw=325)
+              if y<855:d.line((681,y+225,1033,y+225),fill='#D2D9DA',width=2)
+          d.rectangle((0,1142,1080,1350),fill=BLUE); d.rectangle((45,1167,100,1174),fill=AMBER)
+          t(d,45,1190,'Employer dress code comes first.',30,700,WHITE)
+          t(d,45,1236,'No need to buy anything new.',25,500,WHITE)
+          t(d,45,1293,'Find UK internships  →  www.internwise.co.uk',26,650,WHITE)
+          im.save(out/'interview-outfits.png',optimize=True)
+          # Seasonal story: deep-blue lettering above warm amber editorial moment.
+          photo=Image.open(tmp/'summer.png').convert('RGB')
+          im=ImageOps.fit(photo,(1080,1350),method=Image.Resampling.LANCZOS)
+          d=ImageDraw.Draw(im)
+          # Opaque cream shape isolates copy, leaving the person on right visible.
+          d.polygon([(0,0),(490,0),(490,530),(0,610)],fill=CREAM)
+          lg(im,47,35,248)
+          d.rounded_rectangle((45,125,390,175),radius=24,fill=TEAL)
+          t(d,70,137,'JANUARY SEARCH PLAN',25,750,WHITE)
+          t(d,43,205,'SUMMER',70,800,BLUE,maxw=421)
+          t(d,42,277,'2027',122,800,BLUE,maxw=421)
+          t(d,45,406,'STARTS NOW',48,800,BLUE,maxw=421)
+          d.rectangle((43,473,356,483),fill=AMBER)
+          t(d,46,504,'Don’t wait until summer.',28,650,DARK,maxw=420)
+          # Wide lower timeline, magazine typography and graphic date motifs.
+          d.polygon([(0,894),(1080,850),(1080,1350),(0,1350)],fill=CREAM)
+          t(d,45,908,'YOUR NEXT THREE STEPS',27,800,BLUE)
+          for i,(lead,sub) in enumerate([('Check sector deadlines','Application dates differ by employer.'),('Shortlist real vacancies','Focus on the roles you actually want.'),('Prepare CV + check eligibility','Keep checking: roles can close early.')]):
+              y=961+i*93;col=[TEAL,AMBER,BLUE][i]
+              d.rounded_rectangle((44,y,99,y+55),radius=13,fill=col)
+              t(d,71,y+28,f'{i+1:02d}',24,800,BLUE if i==1 else WHITE,'mm')
+              t(d,119,y,lead,35,750,BLUE,maxw=890)
+              t(d,119,y+41,sub,25,500,DARK,maxw=890)
+              if i<2:d.line((71,y+55,71,y+91),fill=TEAL,width=3)
+          d.rectangle((0,1263,1080,1350),fill=BLUE)
+          t(d,45,1286,'Find UK internships  →  www.internwise.co.uk',30,700,WHITE,maxw=1000)
+          im.save(out/'summer-2027-starts-now.png',optimize=True)
+          for p in out.glob('*.png'):
+              with Image.open(p) as a: assert a.size==(1080,1350)
+          PY
+      - name: Save exactly two rendered graphics
+        shell: bash
+        run: |
+          git config user.name "internwise-content-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- images/iw-january-202701/interview-outfits.png images/iw-january-202701/summer-2027-starts-now.png
+          git commit -m "Render approved January organic graphics"
+          git pull --rebase origin main
+          git push origin HEAD:main
