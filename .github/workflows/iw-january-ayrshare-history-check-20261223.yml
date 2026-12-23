@@ -6,7 +6,7 @@ on:
 permissions: {}
 jobs:
   check:
-    if: github.repository == 'ksndhiren/iw-content-hub' && github.event.head_commit.message == 'Check Ayrshare upcoming history for January organic drafts' && github.run_attempt == 1
+    if: github.repository == 'ksndhiren/iw-content-hub' && github.event.head_commit.message == 'Confirm empty Ayrshare future history representation' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 3
     env:
@@ -39,5 +39,5 @@ jobs:
               prefix=['Summer 2027 might feel far away','First internship interview and not sure what to wear','Not sure what to wear to your first UK internship interview']
               exact=sum(1 for x in rows if isinstance(x,dict) and any((x.get('post') or '').startswith(y) for y in prefix)) if isinstance(rows,list) else None
               msg=str(obj.get('message') or obj.get('error') or '').lower()
-              print(json.dumps({'check':name,'http':status,'response_status':obj.get('status') if isinstance(obj.get('status'),str) else None,'code':obj.get('code') if isinstance(obj.get('code'),int) else None,'history_rows':len(rows) if isinstance(rows,list) else None,'matching_drafts':exact,'no_history':('history not found' in msg or 'no history' in msg or 'no posts found' in msg),'keys':sorted(k for k in obj if k in {'history','posts','status','code','message','count','error','errors'})}),flush=True)
+              print(json.dumps({'check':name,'http':status,'response_status':obj.get('status') if isinstance(obj.get('status'),str) else None,'code':obj.get('code') if isinstance(obj.get('code'),int) else None,'history_type':type(rows).__name__,'provider_count':obj.get('count') if isinstance(obj.get('count'),int) else None,'history_rows':len(rows) if isinstance(rows,list) else None,'matching_drafts':exact,'no_history':('history not found' in msg or 'no history' in msg or 'no posts found' in msg),'keys':sorted(k for k in obj if k in {'history','posts','status','code','message','count','error','errors'})}),flush=True)
           PY
