@@ -1,0 +1,110 @@
+name: Schedule two approved January Internwise graphics (one time)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/iw-january-graphics-schedule-20261223.yml'
+permissions: {}
+concurrency:
+  group: iw-january-graphics-schedule-20261223-once
+  cancel-in-progress: false
+jobs:
+  schedule:
+    if: github.repository == 'ksndhiren/iw-content-hub' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event.head_commit.message == 'Schedule approved January Internwise graphics via Ayrshare'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      AYRSHARE_API_KEY: ${{ secrets.AYRSHARE_API_KEY }}
+    steps:
+      - name: Verify exact account and media then schedule fixed future dates
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,urllib.request,urllib.error,urllib.parse,re,time,datetime
+          UTC=datetime.timezone.utc
+          if datetime.datetime.now(UTC).date().isoformat()!='2026-12-23':raise SystemExit('One-time schedule expired.')
+          key=os.environ.get('AYRSHARE_API_KEY')
+          if not key:raise SystemExit('Existing publishing connection not configured.')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):return None
+          opener=urllib.request.build_opener(NoRedirect())
+          def api(endpoint,body=None):
+              req=urllib.request.Request('https://api.ayrshare.com/api/'+endpoint,headers={'Authorization':'Bearer '+key,'Content-Type':'application/json','User-Agent':'Internwise approved January graphics'},data=None if body is None else json.dumps(body).encode())
+              try:
+                  with opener.open(req,timeout=25) as res:return json.load(res)
+              except urllib.error.HTTPError as err:
+                  try:
+                      obj=json.load(err); code=obj.get('code');code=code if isinstance(code,int) else None
+                  except Exception:code=None
+                  return {'http_status':err.code,'code':code,'status':'error'}
+              except Exception:
+                  raise SystemExit('Provider outcome unknown. Check history before attempting another request.')
+          base='https://raw.githubusercontent.com/ksndhiren/iw-content-hub/0314efdaf04648894cf56063aa878c4b88f5c885/images/iw-january-202701/'
+          files=[('summer-2027-starts-now.png','8cd76dc3731234addb7bf61c8ecd116f62f614eb'),('interview-outfits.png','0a3dd36cb4c775d8a49c99df605d02f965ab7528')]
+          urls=[]
+          for name,want in files:
+              u=base+name
+              with urllib.request.urlopen(u,timeout=20) as res: b=res.read(3000000)
+              actual=hashlib.sha1(('blob '+str(len(b))+'\0').encode()+b).hexdigest()
+              if actual!=want or not b.startswith(b'\x89PNG\r\n\x1a\n'):raise SystemExit('Approved media fingerprint mismatch; nothing scheduled.')
+              urls.append(u)
+          profile=api('user')
+          if not isinstance(profile,dict) or profile.get('status') in ('error','suspended') or profile.get('http_status') or profile.get('suspended'):raise SystemExit('Ayrshare profile check rejected; nothing scheduled.')
+          def matches(platform,r):
+              u=urllib.parse.urlparse(r.get('profileUrl') or '')
+              path=u.path.lower().rstrip('/')
+              name=(r.get('username') or r.get('displayName') or '').strip().lower().lstrip('@')
+              ident=str(r.get('externalId') or r.get('id') or '')
+              if platform=='instagram':return name=='internwiseuk' or (u.hostname in {'instagram.com','www.instagram.com'} and path=='/internwiseuk')
+              if platform=='facebook':return ident=='151837384841481'
+              return False
+          options={}
+          active=set(profile.get('activeSocialAccounts') or [])
+          for plat in ('instagram','facebook'):
+              accounts=[r for r in profile.get('accounts',[]) if r.get('platform')==plat]
+              displays=[r for r in profile.get('displayNames',[]) if r.get('platform')==plat]
+              matched=[r for r in accounts if matches(plat,r)]
+              if not matched and len(accounts)==1 and len(displays)==1 and matches(plat,displays[0]):matched=accounts
+              if plat in active and len(matched)==1 and matched[0].get('linkedAccountId'):
+                  options[plat]={'linkedAccountIds':[matched[0]['linkedAccountId']]} if len(accounts)>1 else {}
+              elif plat in active and len(accounts)<=1 and len(displays)==1 and matches(plat,displays[0]):
+                  options[plat]={}
+              else:raise SystemExit(plat+' exact Internwise account not verified; nothing scheduled.')
+          print('Verified both intended accounts; both exact images match.',flush=True)
+          posts=[
+              ('summer','instagram','2027-01-05T12:00:00Z',urls[0],"Summer 2027 might feel far away, but applications don’t all wait until summer. ☀️ Start with the sectors you’re interested in, make a shortlist of real vacancies, check eligibility and get your CV ready. Closing dates vary by employer, and some schemes may close early.\n\nSave this checklist and start exploring internships via the link in our bio.\n\n#SummerInternships #UKInternships #InternshipSearch #StudentCareers"),
+              ('summer','facebook','2027-01-05T12:00:00Z',urls[0],"Summer 2027 might feel far away, but applications don’t all wait until summer. ☀️ Start with the sectors you’re interested in, make a shortlist of real vacancies, check eligibility and get your CV ready. Closing dates vary by employer, and some schemes may close early.\n\nSave this checklist and start exploring UK internships: https://www.internwise.co.uk/internship-search"),
+              ('outfits','instagram','2027-01-07T12:00:00Z',urls[1],"First internship interview and not sure what to wear? Start with what you already own. 👔 For formal offices, try a blazer or suit with smart separates. Creative workplaces may allow smart casual. On video, keep your top and surroundings simple, and dress fully. If the employer gives you a dress code, follow it; if not, ask.\n\nSave this for interview day. Find UK internships via the link in our bio.\n\n#InternshipUK #InternshipInterview #InterviewTips #StudentCareers #Internwise"),
+              ('outfits','facebook','2027-01-07T12:00:00Z',urls[1],"Not sure what to wear to your first UK internship interview? Here are three outfits you can put together from clothes you already own. Match the employer’s dress code first; ask if it’s unclear. A blazer and smart separates suit formal offices, neat knitwear and clean shoes work where smart casual is appropriate, and a solid top with an uncluttered background keeps the focus on you on video.\n\nSave this for interview day. Explore UK internships: https://www.internwise.co.uk/internship-search"),
+          ]
+          hist=api('history?'+urllib.parse.urlencode({'status':'pending','limit':100,'startDate':'2027-01-05T00:00:00Z','endDate':'2027-01-08T00:00:00Z'}))
+          if hist.get('http_status') or hist.get('status')=='error' or not isinstance(hist.get('history'),list) or len(hist['history'])>=100:raise SystemExit('Upcoming history not reliably available. Nothing scheduled.')
+          def clean(s):return re.sub(r'\s+',' ',s or '').strip()
+          def dt(v):
+              if isinstance(v,dict):v=v.get('utc') or v.get('date')
+              if not isinstance(v,str):return None
+              try:return datetime.datetime.fromisoformat(v.replace('Z','+00:00')).astimezone(UTC)
+              except ValueError:return None
+          verified=[]
+          for ident,plat,when,url,caption in posts:
+              due=dt(when)
+              if due is None or due<=datetime.datetime.now(UTC):raise SystemExit('Unsafe date. No immediate posts.')
+              existing=[h for h in hist['history'] if plat in (h.get('platforms') or []) and dt(h.get('scheduleDate'))==due and (clean(h.get('post'))==clean(caption) or url in (h.get('mediaUrls') or []))]
+              if len(existing)>1:raise SystemExit('Duplicate existing matches; stop.')
+              if existing:
+                  pid=existing[0].get('id'); print('Found existing exact scheduled '+ident+' '+plat,flush=True)
+              else:
+                  obj=api('post',{'post':caption,'platforms':[plat],'mediaUrls':[url],'scheduleDate':when,'idempotencyKey':'iw-202701-'+ident+'-'+plat,**options[plat]})
+                  pid=obj.get('id')
+                  if obj.get('status')!='scheduled' or not isinstance(pid,str) or dt(obj.get('scheduleDate'))!=due:
+                      print(json.dumps({'topic':ident,'platform':plat,'status':obj.get('status'),'http':obj.get('http_status'),'code':obj.get('code') if isinstance(obj.get('code'),int) else None}),flush=True)
+                      raise SystemExit('Schedule not confirmed; check history before any retry.')
+              if not isinstance(pid,str) or not re.fullmatch(r'[A-Za-z0-9_-]{5,100}',pid):raise SystemExit('Unrecognized receipt; check history.')
+              detail=api('post/'+pid)
+              ok=detail.get('status') in ('pending','scheduled') and set(detail.get('platforms') or [])=={plat} and dt(detail.get('scheduleDate'))==due and clean(detail.get('post'))==clean(caption) and not detail.get('errors')
+              print(json.dumps({'topic':ident,'platform':plat,'date':when,'id':pid,'status':detail.get('status'),'verified':ok}),flush=True)
+              if not ok:raise SystemExit('Readback not confirmed; stop and check provider history before retry.')
+              verified.append(pid)
+          if len(verified)!=4 or len(set(verified))!=4:raise SystemExit('Schedule incomplete.')
+          print('All four future placements verified; no immediate publication.',flush=True)
+          PY
