@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   schedule:
-    if: github.repository == 'ksndhiren/iw-content-hub' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event.head_commit.message == 'Schedule approved January Internwise graphics via Ayrshare'
+    if: github.repository == 'ksndhiren/iw-content-hub' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event.head_commit.message == 'Schedule approved January graphics after empty-history verification'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -77,8 +77,18 @@ jobs:
               ('outfits','instagram','2027-01-07T12:00:00Z',urls[1],"First internship interview and not sure what to wear? Start with what you already own. 👔 For formal offices, try a blazer or suit with smart separates. Creative workplaces may allow smart casual. On video, keep your top and surroundings simple, and dress fully. If the employer gives you a dress code, follow it; if not, ask.\n\nSave this for interview day. Find UK internships via the link in our bio.\n\n#InternshipUK #InternshipInterview #InterviewTips #StudentCareers #Internwise"),
               ('outfits','facebook','2027-01-07T12:00:00Z',urls[1],"Not sure what to wear to your first UK internship interview? Here are three outfits you can put together from clothes you already own. Match the employer’s dress code first; ask if it’s unclear. A blazer and smart separates suit formal offices, neat knitwear and clean shoes work where smart casual is appropriate, and a solid top with an uncluttered background keeps the focus on you on video.\n\nSave this for interview day. Explore UK internships: https://www.internwise.co.uk/internship-search"),
           ]
-          hist=api('history?'+urllib.parse.urlencode({'status':'pending','limit':100,'startDate':'2027-01-05T00:00:00Z','endDate':'2027-01-08T00:00:00Z'}))
-          if hist.get('http_status') or hist.get('status')=='error' or not isinstance(hist.get('history'),list) or len(hist['history'])>=100:raise SystemExit('Upcoming history not reliably available. Nothing scheduled.')
+          # Read-only diagnostic run confirmed that this account represents empty history as a dictionary with count=0. Only an HTTP 200 count=0 or a complete list satisfies the check.
+          hist=None
+          for query in ({'status':'pending','lastDays':0,'limit':100},{'status':'pending','limit':100,'startDate':'2027-01-05T00:00:00Z','endDate':'2027-01-08T00:00:00Z'}):
+              h=api('history?'+urllib.parse.urlencode(query))
+              if h.get('http_status') or h.get('status')=='error': continue
+              rows=h.get('history')
+              if h.get('count')==0 and isinstance(rows,(dict,list)) and not rows:
+                  h['history']=[];hist=h;break
+              if isinstance(rows,list) and len(rows)<100 and h.get('count',len(rows))==len(rows):
+                  hist=h;break
+          if hist is None: raise SystemExit('Upcoming history not reliably available. Nothing scheduled.')
+          print('Upcoming history verified:',len(hist['history']),'pending entries.',flush=True)
           def clean(s):return re.sub(r'\s+',' ',s or '').strip()
           def dt(v):
               if isinstance(v,dict):v=v.get('utc') or v.get('date')
