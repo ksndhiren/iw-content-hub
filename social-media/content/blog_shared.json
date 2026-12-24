@@ -1104,5 +1104,21 @@
       "linkedin"
     ],
     "at": "2026-12-23T08:50:22.613492"
+  },
+  "https://www.internwise.com/blog/startup-validation/validate-startup-idea": {
+    "networks": [
+      "facebook",
+      "gmb",
+      "linkedin"
+    ],
+    "at": "2026-12-24T08:55:03.369174"
+  },
+  "https://www.internwise.com/blog/startup-validation/validate-before-launch": {
+    "networks": [
+      "facebook",
+      "gmb",
+      "linkedin"
+    ],
+    "at": "2026-12-24T08:55:05.774907"
   }
 }
