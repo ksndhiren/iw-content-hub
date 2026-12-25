@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-24T13:34:08Z",
+  "generatedAt": "2026-12-25T13:24:55Z",
   "windowRecords": 80,
   "byLane": {},
   "byDay": {
+    "Fri": {
+      "posts": 3,
+      "engagement": 0,
+      "avg": 0.0
+    },
     "Thu": {
       "posts": 6,
       "engagement": 0,
@@ -10,15 +15,20 @@
     },
     "Wed": {
       "posts": 6,
-      "engagement": 1,
-      "avg": 0.2
+      "engagement": 2,
+      "avg": 0.3
     }
   },
   "byHour": {
+    "9": {
+      "posts": 3,
+      "engagement": 0,
+      "avg": 0.0
+    },
     "8": {
       "posts": 12,
-      "engagement": 1,
-      "avg": 0.1
+      "engagement": 2,
+      "avg": 0.2
     }
   },
   "topPosts": [
@@ -26,8 +36,36 @@
       "lane": null,
       "network": "linkedin",
       "engagement": 1,
+      "created": "2026-12-23T08:50:22Z",
+      "caption": "How to Test a Startup Idea: Validate Before You Build Anything\n\nNot sure if your startup idea will work? Learn how to va"
+    },
+    {
+      "lane": null,
+      "network": "linkedin",
+      "engagement": 1,
       "created": "2026-12-23T08:50:21Z",
       "caption": "Building an MVP for Startups: Idea to Launch, Step by Step\n\nBuilding an MVP for startups, step by step: what to cut, how"
+    },
+    {
+      "lane": null,
+      "network": "linkedin",
+      "engagement": 0,
+      "created": "2026-12-25T09:04:19Z",
+      "caption": "Top Startup Idea Validation Methods Every Founder Should Know\n\nValidate your startup idea using proven methods like user"
+    },
+    {
+      "lane": null,
+      "network": "gmb",
+      "engagement": 0,
+      "created": "2026-12-25T09:04:20Z",
+      "caption": "Top Startup Idea Validation Methods Every Founder Should Know\n\nValidate your startup idea using proven methods like user"
+    },
+    {
+      "lane": null,
+      "network": "facebook",
+      "engagement": 0,
+      "created": "2026-12-25T09:04:19Z",
+      "caption": "Top Startup Idea Validation Methods Every Founder Should Know\n\nValidate your startup idea using proven methods like user"
     },
     {
       "lane": null,
@@ -49,39 +87,11 @@
       "engagement": 0,
       "created": "2026-12-24T08:55:05Z",
       "caption": "How to Validate Your Startup Idea Before Launch\n\nThe order to validate a startup idea in before you launch: who to talk "
-    },
-    {
-      "lane": null,
-      "network": "facebook",
-      "engagement": 0,
-      "created": "2026-12-24T08:55:03Z",
-      "caption": "How to Validate a Startup Idea Using Proven Methods\n\nLearn how to validate a startup idea using proven methods like user"
-    },
-    {
-      "lane": null,
-      "network": "gmb",
-      "engagement": 0,
-      "created": "2026-12-24T08:55:04Z",
-      "caption": "How to Validate a Startup Idea Using Proven Methods\n\nLearn how to validate a startup idea using proven methods like user"
-    },
-    {
-      "lane": null,
-      "network": "linkedin",
-      "engagement": 0,
-      "created": "2026-12-24T08:55:03Z",
-      "caption": "How to Validate a Startup Idea Using Proven Methods\n\nLearn how to validate a startup idea using proven methods like user"
-    },
-    {
-      "lane": null,
-      "network": "linkedin",
-      "engagement": 0,
-      "created": "2026-12-23T08:50:22Z",
-      "caption": "How to Test a Startup Idea: Validate Before You Build Anything\n\nNot sure if your startup idea will work? Learn how to va"
     }
   ],
   "insights": [
-    "Wed is your best posting day (0.2 avg engagement/post).",
-    "Posts around 08:00 UTC perform best (0.1 avg engagement/post)."
+    "Wed is your best posting day (0.3 avg engagement/post).",
+    "Posts around 08:00 UTC perform best (0.2 avg engagement/post)."
   ],
   "laneLabels": {
     "education": "Education",
