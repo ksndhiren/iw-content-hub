@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:24:55Z",
+  "generatedAt": "2026-12-26T12:43:35Z",
   "windowRecords": 80,
   "byLane": {},
   "byDay": {
@@ -10,13 +10,13 @@
     },
     "Thu": {
       "posts": 6,
-      "engagement": 0,
-      "avg": 0.0
+      "engagement": 1,
+      "avg": 0.2
     },
     "Wed": {
       "posts": 6,
-      "engagement": 2,
-      "avg": 0.3
+      "engagement": 4,
+      "avg": 0.7
     }
   },
   "byHour": {
@@ -27,24 +27,31 @@
     },
     "8": {
       "posts": 12,
-      "engagement": 2,
-      "avg": 0.2
+      "engagement": 5,
+      "avg": 0.4
     }
   },
   "topPosts": [
     {
       "lane": null,
       "network": "linkedin",
-      "engagement": 1,
+      "engagement": 2,
       "created": "2026-12-23T08:50:22Z",
       "caption": "How to Test a Startup Idea: Validate Before You Build Anything\n\nNot sure if your startup idea will work? Learn how to va"
     },
     {
       "lane": null,
       "network": "linkedin",
-      "engagement": 1,
+      "engagement": 2,
       "created": "2026-12-23T08:50:21Z",
       "caption": "Building an MVP for Startups: Idea to Launch, Step by Step\n\nBuilding an MVP for startups, step by step: what to cut, how"
+    },
+    {
+      "lane": null,
+      "network": "linkedin",
+      "engagement": 1,
+      "created": "2026-12-24T08:55:05Z",
+      "caption": "How to Validate Your Startup Idea Before Launch\n\nThe order to validate a startup idea in before you launch: who to talk "
     },
     {
       "lane": null,
@@ -80,18 +87,11 @@
       "engagement": 0,
       "created": "2026-12-24T08:55:06Z",
       "caption": "How to Validate Your Startup Idea Before Launch\n\nThe order to validate a startup idea in before you launch: who to talk "
-    },
-    {
-      "lane": null,
-      "network": "linkedin",
-      "engagement": 0,
-      "created": "2026-12-24T08:55:05Z",
-      "caption": "How to Validate Your Startup Idea Before Launch\n\nThe order to validate a startup idea in before you launch: who to talk "
     }
   ],
   "insights": [
-    "Wed is your best posting day (0.3 avg engagement/post).",
-    "Posts around 08:00 UTC perform best (0.2 avg engagement/post)."
+    "Wed is your best posting day (0.7 avg engagement/post).",
+    "Posts around 08:00 UTC perform best (0.4 avg engagement/post)."
   ],
   "laneLabels": {
     "education": "Education",
